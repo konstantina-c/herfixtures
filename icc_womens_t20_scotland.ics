@@ -3,75 +3,32 @@ VERSION:2.0
 PRODID:-//HerFixtures//ICC Women's T20 WC 2026 Scotland//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALDESC:Scotland ICC Women's T20 World Cup 2026 fixtures. Updated aut
- omatically by HerFixtures.com
-X-WR-CALNAME:Scotland — ICC Women's T20 WC 2026 — HerFixtures
+NAME:Stumps: ICC Women's T20 World Cup 2026 is over. You can remove this ca
+ lendar
+X-WR-CALNAME:Stumps: ICC Women's T20 World Cup 2026 is over. You can remove
+  this calendar
+DESCRIPTION:Stumps. Australia won the ICC Women's T20 World Cup 2026\, beat
+ ing hosts England by seven wickets in the final at Lord's on July 5\, thei
+ r seventh title. This calendar is no longer updated\, so you can remove it
+ . Next in women's cricket: the first ICC Women's Champions Trophy\, a T20 
+ tournament in India\, February 14–28\, 2027. More women's competitions a
+ t herfixtures.com.
+X-WR-CALDESC:Stumps. Australia won the ICC Women's T20 World Cup 2026\, bea
+ ting hosts England by seven wickets in the final at Lord's on July 5\, the
+ ir seventh title. This calendar is no longer updated\, so you can remove i
+ t. Next in women's cricket: the first ICC Women's Champions Trophy\, a T20
+  tournament in India\, February 14–28\, 2027. More women's competitions 
+ at herfixtures.com.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:UTC
-BEGIN:VEVENT
-SUMMARY:🏏 Ireland Women v Scotland Women (121 (19.1/20 ov\, target 162)
-  / 161/5)
-DTSTART:20260613T093000Z
-DTEND:20260613T133000Z
-DTSTAMP:20261113T223230Z
-UID:espn-icc-womens-t20-1490678@herfixtures.com
-DESCRIPTION:ICC Women's T20 World Cup 2026 · Scotland\nIreland Women v Sc
- otland Women\nStatus: Result\nVenue: Old Trafford\, Manchester\, Mancheste
- r\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
-URL:https://www.espn.in/cricket/series/8634/scorecard/1490678/ireland-wome
- n-vs-scotland-women-2nd-match-group-2-icc-womens-t20-world-cup-2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏏 Scotland Women v West Indies Women (146 (20 ov\, target 154) 
- / 153/6)
-DTSTART:20260618T173000Z
-DTEND:20260618T213000Z
-DTSTAMP:20261113T223230Z
-UID:espn-icc-womens-t20-1490688@herfixtures.com
-DESCRIPTION:ICC Women's T20 World Cup 2026 · Scotland\nScotland Women v W
- est Indies Women\nStatus: Result\nVenue: Headingley\, Leeds\, Leeds\n\nFix
- tures by HerFixtures.com — Women's Sports on Your Calendar
-URL:https://www.espn.in/cricket/series/8634/scorecard/1490688/scotland-wom
- en-vs-west-indies-women-12th-match-group-2-icc-womens-t20-world-cup-2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏏 England Women v Scotland Women (200/5 / 162/7 (20 ov\, target
-  201))
-DTSTART:20260620T173000Z
-DTEND:20260620T213000Z
-DTSTAMP:20261113T223230Z
-UID:espn-icc-womens-t20-1490692@herfixtures.com
-DESCRIPTION:ICC Women's T20 World Cup 2026 · Scotland\nEngland Women v Sc
- otland Women\nStatus: Result\nVenue: Headingley\, Leeds\, Leeds\n\nFixture
- s by HerFixtures.com — Women's Sports on Your Calendar
-URL:https://www.espn.in/cricket/series/8634/scorecard/1490692/england-wome
- n-vs-scotland-women-16th-match-group-2-icc-womens-t20-world-cup-2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏏 New Zealand Women v Scotland Women (132/4 (18.2/20 ov\, targe
- t 132) / 131/7)
-DTSTART:20260623T093000Z
-DTEND:20260623T133000Z
-DTSTAMP:20261113T223230Z
-UID:espn-icc-womens-t20-1490695@herfixtures.com
-DESCRIPTION:ICC Women's T20 World Cup 2026 · Scotland\nNew Zealand Women 
- v Scotland Women\nStatus: Result\nVenue: County Ground\, Bristol\, Bristol
- \n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
-URL:https://www.espn.in/cricket/series/8634/scorecard/1490695/new-zealand-
- women-vs-scotland-women-19th-match-group-2-icc-womens-t20-world-cup-2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏏 Scotland Women v Sri Lanka Women (151/6 / 154/7 (19.5/20 ov\,
-  target 152))
-DTSTART:20260626T173000Z
-DTEND:20260626T213000Z
-DTSTAMP:20261113T223230Z
-UID:espn-icc-womens-t20-1490701@herfixtures.com
-DESCRIPTION:ICC Women's T20 World Cup 2026 · Scotland\nScotland Women v S
- ri Lanka Women\nStatus: Result\nVenue: Old Trafford\, Manchester\, Manches
- ter\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
-URL:https://www.espn.in/cricket/series/8634/scorecard/1490701/scotland-wom
- en-vs-sri-lanka-women-25th-match-group-2-icc-womens-t20-world-cup-2026
-END:VEVENT
+BEGIN:VTIMEZONE
+TZID:UTC
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0000
+TZNAME:UTC
+END:STANDARD
+END:VTIMEZONE
 END:VCALENDAR
