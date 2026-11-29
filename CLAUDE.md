@@ -17,7 +17,8 @@ There is **no build system**. Deployment is on **Vercel** (`vercel.json`: `text/
 - `*.ics`: the feeds, committed to the repo, served statically.
 - **`fetch_espn_feeds.py` + `feeds/espn_leagues.json`: the shared feed engine.** 2 competitions still come from ESPN: WSL (held until API-Football's December times catch up; its API-Football mapping is saved under `_api_football_ready`) and NCAA WBB (needs API-Basketball). 8 come from **API-Football**: Eredivisie Women, Serie A Women, UEFA Women's Champions League, Liga F, Liga MX Femenil, NWSL, A-League Women, Première Ligue (`"source": "api-football"`, adapter `apifootball.py`, licensed paid plan on Konstantina's account): one request per league per run, same calendar building and shrink guard.
 - Other sources: `fetch_frauen_bundesliga.py` (+ `_teams`, OpenLigaDB; it has no TBC flag, so unfinished games at its Sunday 15:30 Berlin placeholder become all-day "(time TBC)" events; hand-checked DFB kick-offs for games OpenLigaDB has wrong go in `feeds/frauen_bl_overrides.json`, never edit OpenLigaDB itself. A correction stops applying, with a warning in the refresh log, once OpenLigaDB edits that game again); `generate_euroleague_women_ics.py` + `scripts/update_euroleague_fixtures.py` (hand-maintained from FIBA's site, scheduled Claude runs).
-- **Frozen** (files kept for subscribers, not refreshed): WNBA 2026 (re-add to the engine with the 2027 schedule), FIBA WWC 2026, ICC T20 2026.
+- **Frozen** (files kept for subscribers, not refreshed): WNBA 2026 (re-add to the engine with the 2027 schedule), FIBA WWC 2026.
+- **Farewell** (ICC T20 2026, since Nov 30 2026): its 13 files (`icc_womens_t20.ics` + 12 `icc_womens_t20_*.ics`) are empty calendars with a farewell name and description, listed under `"retired"` in `feeds/manifest.json`. They are deleted in ICC step 2 (due early March 2027), which also removes that manifest entry.
 - `feeds/manifest.json`: every competition's season dates/status. It drives the health check, badges, and auto-publish paths.
 - `.github/workflows/refresh.yml`: runs 06:00 + 18:00 UTC: engine → Frauen-BL → Scores Strip → badges → sitemap → commit → health check. `.github/workflows/pr-checks.yml`: Repo check on every PR.
 
@@ -50,6 +51,12 @@ The `api/subscribe.js` endpoint only works when deployed to Vercel (it uses `pro
 - **Light/dark theme** — controlled by `data-theme` on `<html>`. CSS custom properties (`--bg`, `--text`, `--brand-fg`, etc.) handle all theming. The `toggleTheme()` function (button `#theme-icon-btn`) handles the toggle and saves the choice to `localStorage` (`theme` key); an inline script in `<head>` reads it back on load.
 - **UCL Final card** — a special celebrated card (`#ucl-final-card`) that auto-hides after May 23 2026 via an inline script. The `#ucl-badge` dynamically updates with a countdown.
 - **Email capture** calls `POST /api/subscribe` which proxies to Beehiiv's subscriptions API. The Beehiiv publication ID is hardcoded in `api/subscribe.js`.
+
+### Calendar addresses never change (one exception)
+
+A moved or deleted `.ics` file silently stops updating for every subscriber, so a feed's file name and address never change, including the `vercel.json` rewrite for the FIBA feed.
+
+**The one exception (decided by Konstantina, Nov 29 2026): ICC Women's T20 World Cup 2026**, a finished tournament we no longer cover. Deleting a file alone would leave old matches stuck in fans' calendars, so it is retired in two steps. Step 1 (Nov 30 2026) replaces all 13 files, at the same addresses, with valid calendars that have 0 events and the approved farewell name and description. Step 2 (about early March 2027) deletes the 13 files and the `"retired"` entry in `feeds/manifest.json`. This is not a precedent: any other retirement needs its own written decision.
 
 ## Required secrets
 
