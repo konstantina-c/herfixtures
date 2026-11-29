@@ -278,7 +278,7 @@
         "icc_womens_t20_*.ics (12 team files)"
       ],
       "status": "farewell",
-      "farewell_since": "2026-11-30",
+      "farewell_since": "2026-11-29",
       "delete_due": "2027-03-01",
       "note": "Replaced with empty farewell calendars (0 events, farewell name and description) so subscribers' old matches disappear on their next refresh. One-time exception to the 'calendar addresses never change' rule, decided by Konstantina Nov 29 2026. Not read by any script. Step 2 (delete the 13 files) is due about early March 2027: Notion card 'ICC step 2'. Remove this entry in ICC step 2."
     }
