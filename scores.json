@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T15:23:41Z",
+  "updated": "2026-11-29T18:46:16Z",
   "version": 2,
   "rules": {
     "results_days": 3,
@@ -89,6 +89,22 @@
       "short": "NCAA",
       "sport": "basketball",
       "results": [
+        {
+          "kickoff": "2026-11-29T16:00:00Z",
+          "date": "2026-11-29",
+          "tbc": false,
+          "top": {
+            "name": "#20 Illinois",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
+            "score": 73
+          },
+          "bottom": {
+            "name": "Saint Joseph's",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2603.png",
+            "score": 59
+          },
+          "winner": "top"
+        },
         {
           "kickoff": "2026-11-29T01:00:00Z",
           "date": "2026-11-29",
@@ -232,95 +248,9 @@
             "score": 69
           },
           "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-11-28T00:00:00Z",
-          "date": "2026-11-28",
-          "tbc": false,
-          "top": {
-            "name": "Army",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
-            "score": 65
-          },
-          "bottom": {
-            "name": "#24 North Carolina",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
-            "score": 85
-          },
-          "winner": "bottom"
         }
       ],
       "upcoming": [
-        {
-          "kickoff": "2026-11-29T16:00:00Z",
-          "date": "2026-11-29",
-          "tbc": false,
-          "top": {
-            "name": "#20 Illinois",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png"
-          },
-          "bottom": {
-            "name": "Saint Joseph's",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2603.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-11-29T17:00:00Z",
-          "date": "2026-11-29",
-          "tbc": false,
-          "top": {
-            "name": "East Tennessee State",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2193.png"
-          },
-          "bottom": {
-            "name": "#3 Louisville",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-11-29T18:00:00Z",
-          "date": "2026-11-29",
-          "tbc": false,
-          "top": {
-            "name": "Georgia State",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2247.png"
-          },
-          "bottom": {
-            "name": "#12 Vanderbilt",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-11-29T18:00:00Z",
-          "date": "2026-11-29",
-          "tbc": false,
-          "top": {
-            "name": "Massachusetts",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/113.png"
-          },
-          "bottom": {
-            "name": "#16 Washington",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-11-29T18:30:00Z",
-          "date": "2026-11-29",
-          "tbc": false,
-          "top": {
-            "name": "Iowa State",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/66.png"
-          },
-          "bottom": {
-            "name": "#4 USC",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png"
-          },
-          "winner": null
-        },
         {
           "kickoff": "2026-11-29T19:30:00Z",
           "date": "2026-11-29",
@@ -388,6 +318,76 @@
           "bottom": {
             "name": "#10 UCLA",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-01T00:00:00Z",
+          "date": "2026-12-01",
+          "tbc": false,
+          "top": {
+            "name": "Coppin State",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2154.png"
+          },
+          "bottom": {
+            "name": "#22 West Virginia",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-01T00:00:00Z",
+          "date": "2026-12-01",
+          "tbc": false,
+          "top": {
+            "name": "Southern Indiana",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/88.png"
+          },
+          "bottom": {
+            "name": "#2 Michigan",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-01T23:30:00Z",
+          "date": "2026-12-01",
+          "tbc": false,
+          "top": {
+            "name": "Ball State",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2050.png"
+          },
+          "bottom": {
+            "name": "#18 Maryland",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/120.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-02T00:00:00Z",
+          "date": "2026-12-02",
+          "tbc": false,
+          "top": {
+            "name": "#8 Iowa",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png"
+          },
+          "bottom": {
+            "name": "Drake",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2181.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-02T01:00:00Z",
+          "date": "2026-12-02",
+          "tbc": false,
+          "top": {
+            "name": "Omaha",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2437.png"
+          },
+          "bottom": {
+            "name": "#23 Nebraska",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png"
           },
           "winner": null
         }
@@ -535,6 +535,21 @@
         {
           "league": "NCAA",
           "home": {
+            "name": "#20 Illinois",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
+            "score": 73
+          },
+          "away": {
+            "name": "Saint Joseph's",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2603.png",
+            "score": 59
+          },
+          "winner": "home",
+          "kickoff": "2026-11-29T16:00:00Z"
+        },
+        {
+          "league": "NCAA",
+          "home": {
             "name": "#25 Baylor",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
             "score": 70
@@ -561,21 +576,6 @@
           },
           "winner": "away",
           "kickoff": "2026-11-29T00:00:00Z"
-        },
-        {
-          "league": "NCAA",
-          "home": {
-            "name": "#9 LSU",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
-            "score": 82
-          },
-          "away": {
-            "name": "NC State",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/152.png",
-            "score": 60
-          },
-          "winner": "home",
-          "kickoff": "2026-11-28T21:30:00Z"
         }
       ],
       "livegame": [],
@@ -583,26 +583,50 @@
         {
           "league": "NCAA",
           "home": {
-            "name": "#20 Illinois",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png"
+            "name": "Alabama A&M",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2010.png"
           },
           "away": {
-            "name": "Saint Joseph's",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2603.png"
+            "name": "#1 South Carolina",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png"
           },
-          "kickoff": "2026-11-29T16:00:00Z"
+          "kickoff": "2026-11-29T19:30:00Z"
         },
         {
           "league": "NCAA",
           "home": {
-            "name": "East Tennessee State",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2193.png"
+            "name": "#6 Texas",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png"
           },
           "away": {
-            "name": "#3 Louisville",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png"
+            "name": "Southeast Missouri State",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2546.png"
           },
-          "kickoff": "2026-11-29T17:00:00Z"
+          "kickoff": "2026-11-29T20:00:00Z"
+        },
+        {
+          "league": "EuroLeague",
+          "home": {
+            "name": "Emlak Konut",
+            "logo": ""
+          },
+          "away": {
+            "name": "USK Praha",
+            "logo": ""
+          },
+          "kickoff": "2026-12-02T16:00:00Z"
+        },
+        {
+          "league": "EuroLeague",
+          "home": {
+            "name": "Kibirkstis",
+            "logo": ""
+          },
+          "away": {
+            "name": "Zaragoza",
+            "logo": ""
+          },
+          "kickoff": "2026-12-02T17:00:00Z"
         }
       ]
     }
