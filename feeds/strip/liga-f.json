@@ -1,1 +1,52 @@
-{}
+{
+ "af-liga-f-1573656@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/17168.png",
+   "name": "Alavés"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1905.png",
+   "name": "Athletic Club"
+  }
+ },
+ "af-liga-f-1573657@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1913.png",
+   "name": "CD Tenerife"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1910.png",
+   "name": "Atlético Madrid"
+  }
+ },
+ "af-liga-f-1573658@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1909.png",
+   "name": "Valencia"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/19896.png",
+   "name": "FC Badalona"
+  }
+ },
+ "af-liga-f-1573659@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1919.png",
+   "name": "Espanyol"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1918.png",
+   "name": "Barcelona"
+  }
+ },
+ "af-liga-f-1573662@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1921.png",
+   "name": "Madrid CFF"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/15224.png",
+   "name": "Real Madrid"
+  }
+ }
+}
