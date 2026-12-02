@@ -1,1 +1,22 @@
-{}
+{
+ "af-liga-mx-femenil-1650224@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/14879.png",
+   "name": "Monterrey"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/14876.png",
+   "name": "Guadalajara"
+  }
+ },
+ "af-liga-mx-femenil-1650225@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/14868.png",
+   "name": "América"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/14870.png",
+   "name": "Pumas UNAM"
+  }
+ }
+}
