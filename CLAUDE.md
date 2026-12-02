@@ -8,6 +8,14 @@ HerFixtures (herfixtures.com) is a women's sports calendar subscription service:
 
 **Full architecture (plain-language + reference): Notion → HerFixtures HQ → Knowledge Base → "HerFixtures Architecture".** Keep it in sync: any change to how feeds are built, published or checked must update that page in the same session.
 
+## Calendar addresses never change (one exception)
+
+A moved or deleted `.ics` file silently stops updating for every subscriber, so a feed's file name and address never change, including the `vercel.json` rewrite for the FIBA feed.
+
+**The one exception (decided by Konstantina, Nov 29 2026): ICC Women's T20 World Cup 2026**, a finished tournament we no longer cover. Deleting a file alone would leave old matches stuck in fans' calendars, so it is retired in two steps. Step 1 (Nov 29 2026) replaces all 13 files, at the same addresses, with valid calendars that have 0 events and the approved farewell name and description. Step 2 (about early March 2027) deletes the 13 files and the `"retired"` entry in `feeds/manifest.json`. This is not a precedent: any other retirement needs its own written decision.
+
+**Enforced by `scripts/check_repo.py`** (Repo check, every PR): it fails if any `.ics` path that exists on main is removed or renamed, or if a `vercel.json` rewrite serving a `.ics` (the FIBA feed) changes. The 13 ICC files are its only listed exception. ICC step 2 deletes the 13 files and keeps that list (the check compares against main, where the files still exist); a follow-up PR removes the list once the files are gone from main.
+
 ## Architecture (summary)
 
 There is **no build system**. Deployment is on **Vercel** (`vercel.json`: `text/calendar` + 12h cache for `.ics`).
@@ -51,12 +59,6 @@ The `api/subscribe.js` endpoint only works when deployed to Vercel (it uses `pro
 - **Light/dark theme** — controlled by `data-theme` on `<html>`. CSS custom properties (`--bg`, `--text`, `--brand-fg`, etc.) handle all theming. The `toggleTheme()` function (button `#theme-icon-btn`) handles the toggle and saves the choice to `localStorage` (`theme` key); an inline script in `<head>` reads it back on load.
 - **UCL Final card** — a special celebrated card (`#ucl-final-card`) that auto-hides after May 23 2026 via an inline script. The `#ucl-badge` dynamically updates with a countdown.
 - **Email capture** calls `POST /api/subscribe` which proxies to Beehiiv's subscriptions API. The Beehiiv publication ID is hardcoded in `api/subscribe.js`.
-
-### Calendar addresses never change (one exception)
-
-A moved or deleted `.ics` file silently stops updating for every subscriber, so a feed's file name and address never change, including the `vercel.json` rewrite for the FIBA feed.
-
-**The one exception (decided by Konstantina, Nov 29 2026): ICC Women's T20 World Cup 2026**, a finished tournament we no longer cover. Deleting a file alone would leave old matches stuck in fans' calendars, so it is retired in two steps. Step 1 (Nov 29 2026) replaces all 13 files, at the same addresses, with valid calendars that have 0 events and the approved farewell name and description. Step 2 (about early March 2027) deletes the 13 files and the `"retired"` entry in `feeds/manifest.json`. This is not a precedent: any other retirement needs its own written decision.
 
 ## Required secrets
 
