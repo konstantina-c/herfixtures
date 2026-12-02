@@ -138,4 +138,5 @@ if problems:
         print("  ✗", p)
     sys.exit(1)
 print(f"Repo check passed: {len(patterns)} git add paths, configs, Python files OK, "
-      f"{len(protected)} calendar addresses protected")
+      f"{len(set(protected) - ICC_FAREWELL)} calendar addresses protected "
+      f"(+{len(set(protected) & ICC_FAREWELL)} ICC farewell exception)")
