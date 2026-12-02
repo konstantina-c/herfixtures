@@ -9,6 +9,8 @@ Catches mistakes that YAML validation and a local test run don't:
      (competition + team files) is covered by that `git add` line
   3. every Python file compiles
   4. the JSON config files parse (and Frauen-BL corrections are complete)
+  5. calendar addresses never change: no .ics path that exists on main disappears or
+     moves, and the vercel.json rewrites that serve a .ics (the FIBA feed) stay as they are
 Exit 1 with a list of problems, so scripts/merge_pr.sh refuses the merge.
 """
 
@@ -16,6 +18,7 @@ from __future__ import annotations
 
 import fnmatch
 import json
+import os
 import py_compile
 import re
 import subprocess
@@ -83,9 +86,56 @@ for py in sorted(ROOT.glob("*.py")) + sorted((ROOT / "scripts").glob("*.py")):
     except py_compile.PyCompileError as e:
         problems.append(f"{py.relative_to(ROOT)} does not compile: {e.msg.strip().splitlines()[-1]}")
 
+# 5. Calendar addresses never change (CLAUDE.md). No .ics path that exists on main may
+#    disappear or move, and every vercel.json rewrite serving a .ics stays exactly as it is.
+#    The one written exception (Konstantina, Nov 29 2026): the 13 ICC T20 2026 farewell files.
+#    ICC step 2 (~early March 2027) deletes the 13 files and KEEPS this list (this check
+#    compares against main, where the files still exist). A follow-up PR removes the list
+#    once the files are gone from main.
+ICC_FAREWELL = {"icc_womens_t20.ics"} | {f"icc_womens_t20_{t}.ics" for t in (
+    "australia", "bangladesh", "england", "india", "ireland", "netherlands", "new_zealand",
+    "pakistan", "scotland", "south_africa", "sri_lanka", "west_indies")}
+
+
+def git(*args: str) -> subprocess.CompletedProcess:
+    return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True)
+
+
+def ics_rewrites(vercel_text: str) -> dict[str, str]:
+    try:
+        rewrites = json.loads(vercel_text or "{}").get("rewrites", [])
+    except ValueError:
+        return {}
+    return {r.get("source", ""): r.get("destination", "") for r in rewrites if r.get("source", "").endswith(".ics")}
+
+
+main_ref = f"origin/{os.environ.get('GITHUB_BASE_REF') or 'main'}"
+mb = git("merge-base", "HEAD", main_ref)  # local: where this branch left main
+base = mb.stdout.strip() if mb.returncode == 0 else main_ref  # CI (shallow): HEAD is the merge commit
+protected: list[str] = []
+if git("rev-parse", "--verify", "--quiet", f"{base}^{{commit}}").returncode != 0:
+    problems.append(f"calendar addresses: can't find {main_ref} to compare against "
+                    "(run: git fetch origin main); refusing to pass without it")
+else:
+    protected = [f for f in git("ls-tree", "-r", "--name-only", base).stdout.splitlines() if f.endswith(".ics")]
+    for f in protected:
+        if f not in ICC_FAREWELL and not (ROOT / f).is_file():
+            problems.append(f"calendar address removed or renamed: {f} "
+                            "(every subscriber would silently stop getting updates; see CLAUDE.md)")
+    try:
+        current_rw = ics_rewrites((ROOT / "vercel.json").read_text(encoding="utf-8"))
+    except OSError:
+        current_rw = {}
+    for src, dest in ics_rewrites(git("show", f"{base}:vercel.json").stdout).items():
+        if current_rw.get(src) != dest:
+            problems.append(f"vercel.json rewrite {src} -> {dest} changed or removed (it serves a subscribed calendar)")
+        elif not (ROOT / dest.lstrip("/")).is_file():
+            problems.append(f"vercel.json rewrite {src} points to {dest}, which no longer exists")
+
 if problems:
     print("Repo check FAILED:")
     for p in problems:
         print("  ✗", p)
     sys.exit(1)
-print(f"Repo check passed: {len(patterns)} git add paths, configs, Python files OK")
+print(f"Repo check passed: {len(patterns)} git add paths, configs, Python files OK, "
+      f"{len(protected)} calendar addresses protected")

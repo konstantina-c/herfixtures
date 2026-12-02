@@ -12,5 +12,7 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.11'
+      - name: Fetch main (the calendar-address check compares against it)
+        run: git fetch --no-tags --depth=1 origin main
       - name: Consistency check (refresh paths, feed configs, Python compiles)
         run: python scripts/check_repo.py
