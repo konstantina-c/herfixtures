@@ -1,1 +1,22 @@
-{}
+{
+ "af-a-league-women-1632132@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1968.png",
+   "name": "Sydney FC"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1972.png",
+   "name": "Adelaide United"
+  }
+ },
+ "af-a-league-women-1632133@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1975.png",
+   "name": "Newcastle Jets"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1974.png",
+   "name": "Western Sydney Wanderers"
+  }
+ }
+}
