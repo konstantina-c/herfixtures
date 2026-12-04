@@ -18,5 +18,25 @@
    "logo": "https://media.api-sports.io/football/teams/1974.png",
    "name": "Western Sydney Wanderers"
   }
+ },
+ "af-a-league-women-1632134@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/17905.png",
+   "name": "Wellington Phoenix"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1970.png",
+   "name": "Canberra United"
+  }
+ },
+ "af-a-league-women-1632135@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1971.png",
+   "name": "Melbourne City"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1969.png",
+   "name": "Perth Glory"
+  }
  }
 }

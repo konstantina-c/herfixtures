@@ -1,1 +1,62 @@
-{}
+{
+ "af-premiere-ligue-1580959@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/14006.png",
+   "name": "Le Havre"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1677.png",
+   "name": "FC Fleury 91"
+  }
+ },
+ "af-premiere-ligue-1580960@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/24514.png",
+   "name": "Strasbourg"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1675.png",
+   "name": "Montpellier"
+  }
+ },
+ "af-premiere-ligue-1580961@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1674.png",
+   "name": "OL Lyonnes"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/24513.png",
+   "name": "Nantes"
+  }
+ },
+ "af-premiere-ligue-1580962@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1673.png",
+   "name": "Marseille"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1676.png",
+   "name": "Paris FC"
+  }
+ },
+ "af-premiere-ligue-1581017@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1667.png",
+   "name": "Paris Saint-Germain"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/27933.png",
+   "name": "Toulouse"
+  }
+ },
+ "af-premiere-ligue-1585119@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/26234.png",
+   "name": "Lens"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/27932.png",
+   "name": "Saint-Malo"
+  }
+ }
+}
