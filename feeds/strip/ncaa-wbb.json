@@ -131,12 +131,12 @@
  },
  "espn-ncaa-wbb-401911743@herfixtures.com": {
   "away": {
-   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
-   "name": "#6 UConn"
-  },
-  "home": {
    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/120.png",
    "name": "#18 Maryland"
+  },
+  "home": {
+   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
+   "name": "#6 UConn"
   }
  },
  "espn-ncaa-wbb-401911744@herfixtures.com": {
@@ -701,12 +701,12 @@
  },
  "espn-ncaa-wbb-401927072@herfixtures.com": {
   "away": {
-   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
-   "name": "#2 Michigan"
-  },
-  "home": {
    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
    "name": "#14 Oklahoma"
+  },
+  "home": {
+   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
+   "name": "#2 Michigan"
   }
  },
  "espn-ncaa-wbb-401927073@herfixtures.com": {

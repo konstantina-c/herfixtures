@@ -1522,7 +1522,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Guadalajara vs Monterrey
 DTSTART:20261209T210000Z
 DTEND:20261209T230000Z
-DTSTAMP:20261205T152712Z
+DTSTAMP:20261205T235637Z
 UID:af-liga-mx-femenil-1650224@herfixtures.com
 DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nGuada
  lajara vs Monterrey\nStatus: Not Started\nVenue: Estadio Akron\, Zapopan\n
@@ -1533,7 +1533,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Pumas UNAM vs América
 DTSTART:20261209T210000Z
 DTEND:20261209T230000Z
-DTSTAMP:20261205T152712Z
+DTSTAMP:20261205T235637Z
 UID:af-liga-mx-femenil-1650225@herfixtures.com
 DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nPumas
   UNAM vs América\nStatus: Not Started\n\nFixtures by HerFixtures.com — 
@@ -1541,29 +1541,25 @@ DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nPumas
 URL:https://herfixtures.com
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ América vs Pumas UNAM (time TBC)
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-DTSTAMP:20261205T152712Z
+SUMMARY:⚽ América vs Pumas UNAM
+DTSTART:20261212T210000Z
+DTEND:20261212T230000Z
+DTSTAMP:20261205T235637Z
 UID:af-liga-mx-femenil-1650226@herfixtures.com
 DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAmér
- ica vs Pumas UNAM\nStatus: Not Started\nKick-off time not confirmed yet. Y
- our calendar updates automatically once it is.\nVenue: Estadio Banorte\, M
- exico City\n\nFixtures by HerFixtures.com — Women's Sports on Your Calen
- dar
+ ica vs Pumas UNAM\nStatus: Not Started\nVenue: Estadio Banorte\, Mexico Ci
+ ty\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
 URL:https://herfixtures.com
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Monterrey vs Guadalajara (time TBC)
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-DTSTAMP:20261205T152712Z
+SUMMARY:⚽ Monterrey vs Guadalajara
+DTSTART:20261212T210000Z
+DTEND:20261212T230000Z
+DTSTAMP:20261205T235637Z
 UID:af-liga-mx-femenil-1650227@herfixtures.com
 DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nMonte
- rrey vs Guadalajara\nStatus: Not Started\nKick-off time not confirmed yet.
-  Your calendar updates automatically once it is.\nVenue: Cancha El Barrial
- \, Santiago\n\nFixtures by HerFixtures.com — Women's Sports on Your Cale
- ndar
+ rrey vs Guadalajara\nStatus: Not Started\nVenue: Cancha El Barrial\, Santi
+ ago\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
 URL:https://herfixtures.com
 END:VEVENT
 END:VCALENDAR

@@ -193,7 +193,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Guadalajara vs Monterrey
 DTSTART:20261209T210000Z
 DTEND:20261209T230000Z
-DTSTAMP:20261205T152712Z
+DTSTAMP:20261205T235637Z
 UID:af-liga-mx-femenil-1650224@herfixtures.com
 DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nGuada
  lajara vs Monterrey\nStatus: Not Started\nVenue: Estadio Akron\, Zapopan\n
@@ -201,16 +201,14 @@ DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nGuada
 URL:https://herfixtures.com
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Monterrey vs Guadalajara (time TBC)
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-DTSTAMP:20261205T152712Z
+SUMMARY:⚽ Monterrey vs Guadalajara
+DTSTART:20261212T210000Z
+DTEND:20261212T230000Z
+DTSTAMP:20261205T235637Z
 UID:af-liga-mx-femenil-1650227@herfixtures.com
 DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nMonte
- rrey vs Guadalajara\nStatus: Not Started\nKick-off time not confirmed yet.
-  Your calendar updates automatically once it is.\nVenue: Cancha El Barrial
- \, Santiago\n\nFixtures by HerFixtures.com — Women's Sports on Your Cale
- ndar
+ rrey vs Guadalajara\nStatus: Not Started\nVenue: Cancha El Barrial\, Santi
+ ago\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
 URL:https://herfixtures.com
 END:VEVENT
 END:VCALENDAR
