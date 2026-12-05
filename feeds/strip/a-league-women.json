@@ -38,5 +38,15 @@
    "logo": "https://media.api-sports.io/football/teams/1969.png",
    "name": "Perth Glory"
   }
+ },
+ "af-a-league-women-1632136@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1973.png",
+   "name": "Brisbane Roar"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/22292.png",
+   "name": "Central Coast Mariners"
+  }
  }
 }

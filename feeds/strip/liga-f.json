@@ -78,5 +78,85 @@
    "logo": "https://media.api-sports.io/football/teams/1920.png",
    "name": "Sevilla"
   }
+ },
+ "af-liga-f-1573664@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/15224.png",
+   "name": "Real Madrid"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/17168.png",
+   "name": "Alavés"
+  }
+ },
+ "af-liga-f-1573665@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/15225.png",
+   "name": "Eibar"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1913.png",
+   "name": "CD Tenerife"
+  }
+ },
+ "af-liga-f-1573666@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/6376.png",
+   "name": "Deportivo"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1923.png",
+   "name": "Dux Logroño"
+  }
+ },
+ "af-liga-f-1573667@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1920.png",
+   "name": "Sevilla"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1919.png",
+   "name": "Espanyol"
+  }
+ },
+ "af-liga-f-1573668@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1905.png",
+   "name": "Athletic Club"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/22018.png",
+   "name": "Granada"
+  }
+ },
+ "af-liga-f-1573669@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/19896.png",
+   "name": "FC Badalona"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1921.png",
+   "name": "Madrid CFF"
+  }
+ },
+ "af-liga-f-1573670@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1910.png",
+   "name": "Atlético Madrid"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1912.png",
+   "name": "Real Sociedad"
+  }
+ },
+ "af-liga-f-1573671@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1918.png",
+   "name": "Barcelona"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1909.png",
+   "name": "Valencia"
+  }
  }
 }

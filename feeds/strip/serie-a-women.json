@@ -19,6 +19,16 @@
    "name": "Roma"
   }
  },
+ "af-serie-a-women-1601298@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/19748.png",
+   "name": "Parma"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/27960.png",
+   "name": "Como 1907"
+  }
+ },
  "af-serie-a-women-1601299@herfixtures.com": {
   "away": {
    "logo": "https://media.api-sports.io/football/teams/19747.png",
@@ -27,6 +37,26 @@
   "home": {
    "logo": "https://media.api-sports.io/football/teams/1886.png",
    "name": "Juventus"
+  }
+ },
+ "af-serie-a-women-1601300@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/23669.png",
+   "name": "Ternana"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/14432.png",
+   "name": "Napoli"
+  }
+ },
+ "af-serie-a-women-1601301@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/17369.png",
+   "name": "Lazio"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1889.png",
+   "name": "Sassuolo"
   }
  }
 }
