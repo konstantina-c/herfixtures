@@ -50,6 +50,18 @@
   /* Accessible blue for dark mode text/outlines (4.5:1 on #0C0C18) */
   --brand-fg:   #5E86FF;
   --purple:     #7C3AED;
+
+  /* Status colours (competition badges), decided 5 Dec 2026: Figma Design System v1,
+     page "Status colours — direction A". Green is for status only, never brand.
+     "mark" = the small shape next to the label (status is never shown by colour alone). */
+  --status-active-fg:    #7BE3A6;
+  --status-active-bg:    rgba(22,163,74,0.18);
+  --status-active-mark:  #7BE3A6;
+  --status-final-fg:     #F5C842;
+  --status-final-bg:     rgba(245,200,66,0.14);
+  --status-final-mark:   #F5C842;
+  --status-neutral-fg:   #A3A3C7;
+  --status-neutral-mark: #8A8AB0;
 }
 
 [data-theme="light"] {
@@ -64,6 +76,15 @@
   --border2:    rgba(7,62,227,0.16);
   --grid:       rgba(7,62,227,0.04);
   --brand-fg:   #073EE3;
+
+  --status-active-fg:    #0B6B3A;
+  --status-active-bg:    rgba(22,163,74,0.12);
+  --status-active-mark:  #15803D;
+  --status-final-fg:     #6B4E00;
+  --status-final-bg:     rgba(245,200,66,0.28);
+  --status-final-mark:   #6B4E00;
+  --status-neutral-fg:   #55557A;
+  --status-neutral-mark: #7878A8;
 }
 
 *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
@@ -358,21 +379,43 @@ body {
   #live-page .feed-meta { font-size: 13px; color: var(--muted); transition: color 0.4s; }
 
   #live-page .feed-badge {
-    display: inline-block;
+    display: inline-flex; align-items: center; gap: 6px;
     font-size: 10px; font-weight: 700; letter-spacing: 0.08em;
     text-transform: uppercase; border-radius: 20px;
     padding: 3px 8px; margin-bottom: 5px;
+    border: 1px solid transparent;
   }
+  #live-page .feed-badge::before { content: ''; flex: none; width: 8px; height: 8px; }
   #live-page .badge-live {
-    background: rgba(34, 197, 94, 0.12);
-    color: #22c55e;
-    border: 1px solid rgba(34, 197, 94, 0.25);
+    --mark: var(--status-active-mark);
+    background: var(--status-active-bg);
+    color: var(--status-active-fg);
   }
   #live-page .badge-offseason {
+    --mark: var(--status-neutral-mark);
     background: var(--bg3);
-    color: var(--muted);
-    border: 1px solid var(--border);
+    color: var(--status-neutral-fg);
   }
+  #live-page .badge-final {
+    --mark: var(--status-final-mark);
+    background: var(--status-final-bg);
+    color: var(--status-final-fg);
+  }
+  #live-page .feed-badge[data-shape="trophy"]::before { width: 10px; height: 10px; }
+
+  /* Status shapes, shared by card badges and map pins (data-shape, set from the
+     feed_status.json rule): dot = in season · ring = starting soon · half = break ·
+     dash = off-season · tick = finished · trophy = final day · star = featured pin. */
+  .feed-badge::before, .mhero__pin::before { background: var(--mark); border-radius: 50%; }
+  [data-shape="ring"]::before { background: transparent; box-shadow: inset 0 0 0 1.6px var(--mark); }
+  [data-shape="half"]::before { background: linear-gradient(90deg, var(--mark) 50%, transparent 50%); box-shadow: inset 0 0 0 1.4px var(--mark); }
+  [data-shape="dash"]::before { border-radius: 2px; -webkit-mask: linear-gradient(transparent 35%, #000 35%, #000 65%, transparent 65%); mask: linear-gradient(transparent 35%, #000 35%, #000 65%, transparent 65%); }
+  [data-shape="tick"]::before, [data-shape="trophy"]::before, .mhero__pin.is-featured:not([data-shape="trophy"])::before {
+    border-radius: 0; -webkit-mask: var(--shape-mask) center / contain no-repeat; mask: var(--shape-mask) center / contain no-repeat;
+  }
+  [data-shape="tick"]::before { --shape-mask: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 12 12%22%3E%3Cpath d=%22M2 6.4 4.8 9 10 3.2%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E"); }
+  [data-shape="trophy"]::before { --shape-mask: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 10 10%22%3E%3Cpath fill-rule=%22evenodd%22 d=%22M1.66667 0H8.33333V1.11111H10V2.77778C10 4.33333 9.05556 5.33333 7.61111 5.55556C7.11111 6.16667 6.38889 6.55556 5.55556 6.66667V8.33333H7.22222L8.33333 10H1.66667L2.77778 8.33333H4.44444V6.66667C3.61111 6.55556 2.88889 6.16667 2.38889 5.55556C0.944445 5.33333 0 4.33333 0 2.77778V1.11111H1.66667V0ZM1.11111 2.22222V2.77778C1.11111 3.55556 1.44444 4.05556 1.88889 4.27778C1.72222 3.77778 1.66667 3.27778 1.66667 2.77778V2.22222H1.11111ZM8.33333 2.22222V2.77778C8.33333 3.27778 8.27778 3.77778 8.11111 4.27778C8.55556 4.05556 8.88889 3.55556 8.88889 2.77778V2.22222H8.33333Z%22/%3E%3C/svg%3E"); }
+  .mhero__pin.is-featured:not([data-shape="trophy"])::before { --shape-mask: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 10 10%22%3E%3Cpolygon points=%225.00,0.30 6.47,3.28 9.76,3.75 7.38,6.07 7.94,9.35 5.00,7.80 2.06,9.35 2.62,6.07 0.24,3.75 3.53,3.28%22 stroke=%22%23000%22 stroke-width=%22.6%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E"); box-shadow: none; background: var(--mark); }
 
   #live-page .filter-pills {
     display: flex; gap: 8px; flex-wrap: wrap;
@@ -805,11 +848,15 @@ body {
 ══════════════════════════════════════════════════ */
 .mhero {
   --map-bg: #EEF0FD; --map-dot: #073EE3; --map-dot-op: 0.28;
-  --map-border: rgba(7,62,227,0.10); --pin-off: #A3A3C7;
+  --map-border: rgba(7,62,227,0.10);
+  /* Pins: brand coral in season (coral-dim on the light map for 3:1), grey otherwise,
+     gold trophy on a final day with a dark-gold edge on the light map. */
+  --pin-live: var(--coral-dim); --pin-off: #7878A8; --pin-final: #F5C842; --pin-final-edge: #6B4E00;
 }
 [data-theme="dark"] .mhero {
   --map-bg: #11112A; --map-dot: #5E86FF; --map-dot-op: 0.42;
-  --map-border: rgba(255,255,255,0.08); --pin-off: #4A4A70;
+  --map-border: rgba(255,255,255,0.08);
+  --pin-live: var(--coral); --pin-off: #8A8AB0; --pin-final: #F5C842; --pin-final-edge: transparent;
 }
 #live-page .hero-slot.mhero { max-width: 1280px; margin: 0 auto; padding: 12px 20px 48px; text-align: center; overflow-x: clip; }
 @media (min-width: 768px)  { #live-page .hero-slot.mhero { padding: 32px 48px 56px; } }
@@ -941,13 +988,17 @@ body {
           mask: url(/assets/worldmap.svg) center / 100% 100% no-repeat;
 }
 .mhero__dots { position: absolute; inset: 0; }
-.mhero__pin { position: absolute; width: 8px; height: 8px; margin: -4px 0 0 -4px; border-radius: 50%; background: var(--pin-off); transition: all 0.4s; }
-.mhero__pin.is-live { background: var(--coral); opacity: 0.65; }
-.mhero__pin.is-featured {
-  width: 14px; height: 14px; margin: -7px 0 0 -7px; opacity: 1; background: var(--coral); z-index: 2;
-  box-shadow: 0 0 0 6px rgba(255,77,77,0.18), 0 0 18px rgba(255,77,77,0.55);
-}
-.mhero__pin.is-featured::after { content: ''; position: absolute; inset: -9px; border-radius: 50%; border: 1.5px solid var(--coral); animation: mhero-ring 2s ease-out infinite; }
+/* Pin shape lives on ::before (see "Status shapes"); the ripple is ::after. */
+.mhero__pin { --mark: var(--pin-off); position: absolute; width: 10px; height: 10px; margin: -5px 0 0 -5px; transition: all 0.4s; }
+.mhero__pin::before { content: ''; position: absolute; inset: 0; }
+.mhero__pin.is-live { --mark: var(--pin-live); }
+.mhero__pin.is-final { --mark: var(--pin-final); width: 14px; height: 14px; margin: -7px 0 0 -7px;
+  filter: drop-shadow(0.6px 0 0 var(--pin-final-edge)) drop-shadow(-0.6px 0 0 var(--pin-final-edge)) drop-shadow(0 0.6px 0 var(--pin-final-edge)) drop-shadow(0 -0.6px 0 var(--pin-final-edge)); }
+/* Featured (the tour): a star, ~1.35x the dot so it matches optically; no halo or glow. */
+.mhero__pin.is-featured { width: 19px; height: 19px; margin: -9.5px 0 0 -9.5px; z-index: 2; }
+.mhero__pin.is-featured.is-final { width: 18px; height: 18px; margin: -9px 0 0 -9px; }
+/* Ripple only while the tour is moving (not paused, not reduce-motion). */
+.mhero__map.is-touring .mhero__pin.is-featured::after { content: ''; position: absolute; inset: -6px; border-radius: 50%; border: 1.5px solid var(--mark); animation: mhero-ring 2s ease-out infinite; }
 @keyframes mhero-ring { from { transform: scale(0.6); opacity: 0.9; } to { transform: scale(1.9); opacity: 0; } }
 
 /* Caption chip: centred under the pin, theme colours, with an action */
@@ -987,7 +1038,7 @@ body {
   .mhero__search, .mhero__go, .mhero__clear { transition: none; }
   .mhero__search.is-arriving::before { animation: none; }
   .mhero__world { transition: none; }
-  .mhero__pin.is-featured::after { display: none; animation: none; }
+  .mhero__map.is-touring .mhero__pin.is-featured::after { display: none; animation: none; }
 }
 
 </style>
@@ -1094,6 +1145,7 @@ body {
           <div class="mhero__world" id="mhero-world" aria-hidden="true">
             <div class="mhero__dots" id="mhero-dots"></div>
           </div>
+          <ul class="mhero__sr" id="mhero-pin-list" aria-label="Competitions on the map"></ul>
           <div class="mhero__caption" id="mhero-caption" hidden>
             <div class="mhero__cap-text" aria-live="polite">
               <span class="mhero__cap-label" id="mhero-cap-label"></span>
@@ -1136,7 +1188,7 @@ body {
           <div class="feed-header">
             <div class="feed-icon">⚽</div>
             <div class="feed-info">
-              <div class="feed-badge badge-live" data-feed="frauen-bundesliga">Season in progress</div>
+              <div class="feed-badge badge-live" data-shape="dot" data-feed="frauen-bundesliga">Season in progress</div>
               <div class="feed-name">Frauen-Bundesliga</div>
               <div class="feed-meta">Soccer · Germany · 2026/27 season</div>
             </div>
@@ -1154,7 +1206,7 @@ body {
           <div class="feed-header">
             <div class="feed-icon">⚽</div>
             <div class="feed-info">
-              <div class="feed-badge badge-live" data-feed="liga-f">Season in progress</div>
+              <div class="feed-badge badge-live" data-shape="dot" data-feed="liga-f">Season in progress</div>
               <div class="feed-name">Liga F</div>
               <div class="feed-meta">Soccer · Spain · 2026/27 season</div>
             </div>
@@ -1172,7 +1224,7 @@ body {
           <div class="feed-header">
             <div class="feed-icon">⚽</div>
             <div class="feed-info">
-              <div class="feed-badge badge-live" data-feed="wsl">Season in progress</div>
+              <div class="feed-badge badge-live" data-shape="dot" data-feed="wsl">Season in progress</div>
               <div class="feed-name">Women's Super League</div>
               <div class="feed-meta">Soccer · England · 2026/27 season</div>
             </div>
@@ -1190,7 +1242,7 @@ body {
           <div class="feed-header">
             <div class="feed-icon">⚽</div>
             <div class="feed-info">
-              <div class="feed-badge badge-live" data-feed="premiere-ligue">Season in progress</div>
+              <div class="feed-badge badge-live" data-shape="dot" data-feed="premiere-ligue">Season in progress</div>
               <div class="feed-name">Première Ligue</div>
               <div class="feed-meta">Soccer · France · 2026/27 season</div>
             </div>
@@ -1208,7 +1260,7 @@ body {
           <div class="feed-header">
             <div class="feed-icon">⚽</div>
             <div class="feed-info">
-              <div class="feed-badge badge-live" data-feed="a-league-women">Season in progress</div>
+              <div class="feed-badge badge-live" data-shape="dot" data-feed="a-league-women">Season in progress</div>
               <div class="feed-name">A-League Women</div>
               <div class="feed-meta">Soccer · Australia &amp; NZ · 2026/27 season</div>
             </div>
@@ -1226,7 +1278,7 @@ body {
           <div class="feed-header">
             <div class="feed-icon">⚽</div>
             <div class="feed-info">
-              <div class="feed-badge badge-live" data-feed="liga-mx-femenil">Season in progress</div>
+              <div class="feed-badge badge-live" data-shape="dot" data-feed="liga-mx-femenil">Season in progress</div>
               <div class="feed-name">Liga MX Femenil</div>
               <div class="feed-meta">Soccer · Mexico · Apertura 2026 / Clausura 2027</div>
             </div>
@@ -1244,7 +1296,7 @@ body {
           <div class="feed-header">
             <div class="feed-icon">⚽</div>
             <div class="feed-info">
-              <div class="feed-badge badge-live" data-feed="eredivisie-women">Season in progress</div>
+              <div class="feed-badge badge-live" data-shape="dot" data-feed="eredivisie-women">Season in progress</div>
               <div class="feed-name">Eredivisie Women</div>
               <div class="feed-meta">Soccer · Netherlands · 2026/27 season</div>
             </div>
@@ -1262,7 +1314,7 @@ body {
           <div class="feed-header">
             <div class="feed-icon">⚽</div>
             <div class="feed-info">
-              <div class="feed-badge badge-live" data-feed="serie-a-women">Season in progress</div>
+              <div class="feed-badge badge-live" data-shape="dot" data-feed="serie-a-women">Season in progress</div>
               <div class="feed-name">Serie A Women</div>
               <div class="feed-meta">Soccer · Italy · 2026/27 season</div>
             </div>
@@ -1280,7 +1332,7 @@ body {
           <div class="feed-header">
             <div class="feed-icon">🏀</div>
             <div class="feed-info">
-              <div class="feed-badge badge-offseason" data-feed="fiba-wwc-2026">Tournament complete</div>
+              <div class="feed-badge badge-offseason" data-shape="tick" data-feed="fiba-wwc-2026">Tournament complete</div>
               <div class="feed-name">FIBA Women's World Cup</div>
               <div class="feed-meta">Basketball · Berlin · 4–13 September 2026</div>
             </div>
@@ -1296,7 +1348,7 @@ body {
           <div class="feed-header">
             <div class="feed-icon">🏀</div>
             <div class="feed-info">
-              <div class="feed-badge badge-live" data-feed="ncaa-wbb">Season in progress</div>
+              <div class="feed-badge badge-live" data-shape="dot" data-feed="ncaa-wbb">Season in progress</div>
               <div class="feed-name">NCAA Women's Basketball</div>
               <div class="feed-meta">Basketball · USA · Top 25 + 16 programmes</div>
             </div>
@@ -1314,7 +1366,7 @@ body {
           <div class="feed-header">
             <div class="feed-icon">🏀</div>
             <div class="feed-info">
-              <div class="feed-badge badge-offseason" data-feed="wnba">Off-season</div>
+              <div class="feed-badge badge-offseason" data-shape="dash" data-feed="wnba">Off-season</div>
               <div class="feed-name">WNBA</div>
               <div class="feed-meta">Basketball · USA · 2026 Season</div>
             </div>
@@ -1332,7 +1384,7 @@ body {
           <div class="feed-header">
             <div class="feed-icon">⚽</div>
             <div class="feed-info">
-              <div class="feed-badge badge-live" data-feed="nwsl">Playoffs · Final 21 Nov</div>
+              <div class="feed-badge badge-live" data-shape="dot" data-feed="nwsl">Playoffs · Final 21 Nov</div>
               <div class="feed-name">NWSL</div>
               <div class="feed-meta">Soccer · USA · 2026 Season</div>
             </div>
@@ -1350,7 +1402,7 @@ body {
           <div class="feed-header">
             <div class="feed-icon">⚽</div>
             <div class="feed-info">
-              <div class="feed-badge badge-live" data-feed="ucl-women" id="ucl-feed-badge">Season in progress</div>
+              <div class="feed-badge badge-live" data-shape="dot" data-feed="ucl-women" id="ucl-feed-badge">Season in progress</div>
               <div class="feed-name">Women's Champions League</div>
               <div class="feed-meta" id="ucl-feed-meta">UEFA · Europe · 2026/27 season</div>
             </div>
@@ -1370,7 +1422,7 @@ body {
           <div class="feed-header">
             <div class="feed-icon">🏀</div>
             <div class="feed-info">
-              <div class="feed-badge badge-live" data-feed="euroleague-women">Season in progress</div>
+              <div class="feed-badge badge-live" data-shape="dot" data-feed="euroleague-women">Season in progress</div>
               <div class="feed-name">EuroLeague Women</div>
               <div class="feed-meta">Basketball · Europe · 2026/27 season</div>
             </div>
@@ -2663,6 +2715,15 @@ function positionLabels() {
 document.getElementById('strip-scroll').addEventListener('scroll', positionLabels);
 window.addEventListener('resize', positionLabels);
 
+/* Status shape for a feed_status.json entry, shared by card badges and map pins
+   (decided 5 Dec 2026, Figma "Status colours — direction A"). Never colour alone. */
+function statusShape(f) {
+  if (f.rule === 'highlight') return f.style === 'final' ? 'trophy' : f.style === 'live' ? 'dot' : 'dash';
+  return { 'in-season': 'dot', 'before-season': 'ring', 'break': 'half', 'off-season': 'dash', 'after-tournament': 'tick' }[f.rule] || 'dot';
+}
+// "Something to follow now": in season, starting soon, a live highlight or a final day.
+function isActiveStatus(f) { return f.style === 'live' || f.style === 'final'; }
+
 /* ── Hero: search + world map ─────────────────────────────
    Pins: one per competition, coloured from /feed_status.json (same source as the
    badges). Rotation: in-season competitions every 4.5s; the caption shows that
@@ -2896,6 +2957,7 @@ window.addEventListener('resize', positionLabels);
     userPaused = p;
     pauseBtn.classList.toggle('is-paused', p);
     pauseBtn.setAttribute('aria-label', p ? 'Play examples' : 'Pause examples');
+    map.classList.toggle('is-touring', !p);   // the featured pin's ripple shows only while touring
   }
   $('mhero-prev').onclick = () => { show(idx - 1); tick(); };
   $('mhero-next').onclick = () => { show(idx + 1); tick(); };
@@ -2909,10 +2971,19 @@ window.addEventListener('resize', positionLabels);
     if (!feeds) return;                       // no status: muted pins, no rotation
     const leagues = {};
     if (sc.status === 'fulfilled' && sc.value && sc.value.leagues) sc.value.leagues.forEach(l => { leagues[l.id] = l; });
+    const pinList = $('mhero-pin-list');
     COMPS.forEach(c => {
       const f = feeds[c.id];
-      if (f && f.style === 'live') pins[c.id].classList.add('is-live');
-      if (!f || f.style !== 'live') return;
+      if (f) {
+        // Shape + colour from the same status as the card badge; the map itself is
+        // aria-hidden, so screen readers get the hidden list below instead.
+        const pin = pins[c.id];
+        pin.dataset.shape = statusShape(f);
+        pin.classList.toggle('is-live', f.style === 'live');
+        pin.classList.toggle('is-final', f.style === 'final');
+        if (f.text) { const li = document.createElement('li'); li.textContent = `${c.name}: ${f.text}`; pinList.appendChild(li); }
+      }
+      if (!f || !isActiveStatus(f)) return;
       // Caption: where it is + the next game (this week, from scores.json) or the next matchday.
       const g = nextGame(leagues[c.id]);
       const where = COUNTRY[c.id] || '';
@@ -3095,8 +3166,10 @@ fetch('/feed_status.json', { cache: 'no-cache' })
       const f = status.feeds[el.dataset.feed];
       if (!f || !f.text) return;
       el.textContent = f.text;
+      el.dataset.shape = statusShape(f);
       el.classList.toggle('badge-live', f.style === 'live');
-      el.classList.toggle('badge-offseason', f.style !== 'live');
+      el.classList.toggle('badge-final', f.style === 'final');
+      el.classList.toggle('badge-offseason', !isActiveStatus(f));
     });
     orderCompetitionCards(status.feeds);
   })
@@ -3139,7 +3212,7 @@ function orderCompetitionCards(feeds) {
   const key = card => {
     const id = (card.querySelector('.feed-badge[data-feed]') || {}).dataset?.feed || '';
     const f = feeds[id] || {};
-    const status = f.style === 'live' ? 0 : f.rule === 'after-tournament' ? 2 : 1;
+    const status = isActiveStatus(f) ? 0 : f.rule === 'after-tournament' ? 2 : 1;
     const [region, country] = CARD_PLACE[id] || [9, 'zz'];
     const name = (card.querySelector('.feed-name') || {}).textContent || '';
     return [status, region, country, name];
