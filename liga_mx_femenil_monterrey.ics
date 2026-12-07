@@ -189,9 +189,9 @@ URL:https://herfixtures.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⚽ Guadalajara vs Monterrey
-DTSTART:20261209T210000Z
-DTEND:20261209T230000Z
-DTSTAMP:20261207T000158Z
+DTSTART:20261210T020700Z
+DTEND:20261210T040700Z
+DTSTAMP:20261207T185750Z
 UID:af-liga-mx-femenil-1650224@herfixtures.com
 DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nGuada
  lajara vs Monterrey\nStatus: Not Started\nVenue: Estadio Akron\, Zapopan\n
@@ -202,7 +202,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Monterrey vs Guadalajara
 DTSTART:20261212T210000Z
 DTEND:20261212T230000Z
-DTSTAMP:20261207T000158Z
+DTSTAMP:20261207T185750Z
 UID:af-liga-mx-femenil-1650227@herfixtures.com
 DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nMonte
  rrey vs Guadalajara\nStatus: Not Started\nVenue: Cancha El Barrial\, Santi
