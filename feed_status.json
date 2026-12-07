@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T15:29:32+00:00",
-  "for_date": "2026-12-06",
+  "generated": "2026-12-07T00:02:08+00:00",
+  "for_date": "2026-12-07",
   "feeds": {
     "euroleague-women": {
       "next_game": null,
@@ -80,8 +80,8 @@
       "rule": "off-season"
     },
     "ncaa-wbb": {
-      "next_game": "2026-12-06",
-      "upcoming_games": 441,
+      "next_game": "2026-12-07",
+      "upcoming_games": 428,
       "text": "Season in progress",
       "style": "live",
       "rule": "in-season"
