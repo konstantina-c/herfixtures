@@ -142,21 +142,21 @@ DESCRIPTION:Spanish Liga F 2026/27\nAthletic Club at Barcelona\nStatus: Ma
 URL:https://herfixtures.com
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Alavés @ Athletic Club
+SUMMARY:⚽ Alavés @ Athletic Club (2–2)
 DTSTART:20261208T110000Z
 DTEND:20261208T130000Z
-DTSTAMP:20261207T185736Z
+DTSTAMP:20261208T175927Z
 UID:af-liga-f-1573656@herfixtures.com
-DESCRIPTION:Spanish Liga F 2026/27\nAlavés at Athletic Club\nStatus: Not 
- Started\nVenue: Instalaciones de Lezama\, Lezama\n\nFixtures by HerFixture
- s.com — Women's Sports on Your Calendar
+DESCRIPTION:Spanish Liga F 2026/27\nAlavés at Athletic Club\nStatus: Matc
+ h Finished\nVenue: Instalaciones de Lezama\, Lezama\n\nFixtures by HerFixt
+ ures.com — Women's Sports on Your Calendar
 URL:https://herfixtures.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⚽ Athletic Club @ Granada
-DTSTART:20261213T160000Z
-DTEND:20261213T180000Z
-DTSTAMP:20261207T185736Z
+DTSTART:20261213T110000Z
+DTEND:20261213T130000Z
+DTSTAMP:20261208T175927Z
 UID:af-liga-f-1573668@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nAthletic Club at Granada\nStatus: Not 
  Started\nVenue: Ciudad Deportiva del Granada\n\nFixtures by HerFixtures.co
@@ -167,7 +167,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Deportivo @ Athletic Club (time TBC)
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-DTSTAMP:20261207T185736Z
+DTSTAMP:20261208T175927Z
 UID:af-liga-f-1573672@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nDeportivo at Athletic Club\nStatus: No
  t Started\nKick-off time not confirmed yet. Your calendar updates automati
@@ -179,7 +179,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Athletic Club @ Espanyol (time TBC)
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-DTSTAMP:20261207T185736Z
+DTSTAMP:20261208T175927Z
 UID:af-liga-f-1573685@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nAthletic Club at Espanyol\nStatus: Not
   Started\nKick-off time not confirmed yet. Your calendar updates automatic
@@ -191,7 +191,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ CD Tenerife @ Athletic Club (time TBC)
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-DTSTAMP:20261207T185736Z
+DTSTAMP:20261208T175927Z
 UID:af-liga-f-1573688@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nCD Tenerife at Athletic Club\nStatus: 
  Not Started\nKick-off time not confirmed yet. Your calendar updates automa
@@ -203,7 +203,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Athletic Club @ Valencia (time TBC)
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-DTSTAMP:20261207T185736Z
+DTSTAMP:20261208T175927Z
 UID:af-liga-f-1573703@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nAthletic Club at Valencia\nStatus: Not
   Started\nKick-off time not confirmed yet. Your calendar updates automatic
@@ -215,7 +215,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Athletic Club @ Real Madrid (time TBC)
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-DTSTAMP:20261207T185736Z
+DTSTAMP:20261208T175927Z
 UID:af-liga-f-1573710@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nAthletic Club at Real Madrid\nStatus: 
  Not Started\nKick-off time not confirmed yet. Your calendar updates automa
@@ -227,7 +227,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Real Sociedad @ Athletic Club (time TBC)
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-DTSTAMP:20261207T185736Z
+DTSTAMP:20261208T175927Z
 UID:af-liga-f-1573713@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nReal Sociedad at Athletic Club\nStatus
  : Not Started\nKick-off time not confirmed yet. Your calendar updates auto
@@ -239,7 +239,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Athletic Club @ FC Badalona (time TBC)
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
-DTSTAMP:20261207T185736Z
+DTSTAMP:20261208T175927Z
 UID:af-liga-f-1573721@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nAthletic Club at FC Badalona\nStatus: 
  Not Started\nKick-off time not confirmed yet. Your calendar updates automa
@@ -251,7 +251,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Dux Logroño @ Athletic Club (time TBC)
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-DTSTAMP:20261207T185736Z
+DTSTAMP:20261208T175927Z
 UID:af-liga-f-1573728@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nDux Logroño at Athletic Club\nStatus:
   Not Started\nKick-off time not confirmed yet. Your calendar updates autom
@@ -263,7 +263,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Barcelona @ Athletic Club (time TBC)
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
-DTSTAMP:20261207T185736Z
+DTSTAMP:20261208T175927Z
 UID:af-liga-f-1573737@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nBarcelona at Athletic Club\nStatus: No
  t Started\nKick-off time not confirmed yet. Your calendar updates automati
@@ -275,7 +275,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Athletic Club @ Deportivo (time TBC)
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
-DTSTAMP:20261207T185736Z
+DTSTAMP:20261208T175927Z
 UID:af-liga-f-1573747@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nAthletic Club at Deportivo\nStatus: No
  t Started\nKick-off time not confirmed yet. Your calendar updates automati
@@ -287,7 +287,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Athletic Club @ Sevilla (time TBC)
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-DTSTAMP:20261207T185736Z
+DTSTAMP:20261208T175927Z
 UID:af-liga-f-1573758@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nAthletic Club at Sevilla\nStatus: Not 
  Started\nKick-off time not confirmed yet. Your calendar updates automatica
@@ -299,7 +299,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Granada @ Athletic Club (time TBC)
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-DTSTAMP:20261207T185736Z
+DTSTAMP:20261208T175927Z
 UID:af-liga-f-1573760@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nGranada at Athletic Club\nStatus: Not 
  Started\nKick-off time not confirmed yet. Your calendar updates automatica
@@ -311,7 +311,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Athletic Club @ Alavés (time TBC)
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
-DTSTAMP:20261207T185736Z
+DTSTAMP:20261208T175927Z
 UID:af-liga-f-1573768@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nAthletic Club at Alavés\nStatus: Not 
  Started\nKick-off time not confirmed yet. Your calendar updates automatica
@@ -323,7 +323,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Eibar @ Athletic Club (time TBC)
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
-DTSTAMP:20261207T185736Z
+DTSTAMP:20261208T175927Z
 UID:af-liga-f-1573776@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nEibar at Athletic Club\nStatus: Not St
  arted\nKick-off time not confirmed yet. Your calendar updates automaticall
@@ -335,7 +335,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Athletic Club @ Atlético Madrid (time TBC)
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
-DTSTAMP:20261207T185736Z
+DTSTAMP:20261208T175927Z
 UID:af-liga-f-1573785@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nAthletic Club at Atlético Madrid\nSta
  tus: Not Started\nKick-off time not confirmed yet. Your calendar updates a
@@ -347,7 +347,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Madrid CFF @ Athletic Club (time TBC)
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-DTSTAMP:20261207T185736Z
+DTSTAMP:20261208T175927Z
 UID:af-liga-f-1573792@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nMadrid CFF at Athletic Club\nStatus: N
  ot Started\nKick-off time not confirmed yet. Your calendar updates automat

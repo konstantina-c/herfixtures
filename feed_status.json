@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T18:58:06+00:00",
-  "for_date": "2026-12-07",
+  "generated": "2026-12-08T18:00:10+00:00",
+  "for_date": "2026-12-08",
   "feeds": {
     "euroleague-women": {
       "next_game": null,
@@ -38,7 +38,7 @@
       "rule": "in-season"
     },
     "premiere-ligue": {
-      "next_game": "2026-12-12",
+      "next_game": "2026-12-11",
       "upcoming_games": 73,
       "text": "Season in progress",
       "style": "live",
@@ -80,8 +80,8 @@
       "rule": "off-season"
     },
     "ncaa-wbb": {
-      "next_game": "2026-12-07",
-      "upcoming_games": 428,
+      "next_game": "2026-12-08",
+      "upcoming_games": 429,
       "text": "Season in progress",
       "style": "live",
       "rule": "in-season"
