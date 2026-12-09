@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T03:38:12+00:00",
+  "generated": "2026-12-09T20:28:33+00:00",
   "for_date": "2026-12-09",
   "feeds": {
     "euroleague-women": {
@@ -52,7 +52,7 @@
       "rule": "in-season"
     },
     "liga-mx-femenil": {
-      "next_game": "2026-12-09",
+      "next_game": "2026-12-10",
       "upcoming_games": 4,
       "text": "Final 16–20 Dec",
       "style": "live",
