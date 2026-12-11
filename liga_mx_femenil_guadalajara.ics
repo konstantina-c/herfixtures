@@ -193,7 +193,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Guadalajara vs Monterrey (1–1)
 DTSTART:20261210T020700Z
 DTEND:20261210T040700Z
-DTSTAMP:20261210T221812Z
+DTSTAMP:20261211T231053Z
 UID:af-liga-mx-femenil-1650224@herfixtures.com
 DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nGuada
  lajara vs Monterrey\nStatus: Match Finished\nVenue: Estadio Akron\, Guadal
@@ -204,11 +204,11 @@ BEGIN:VEVENT
 SUMMARY:⚽ Monterrey vs Guadalajara
 DTSTART:20261213T010000Z
 DTEND:20261213T030000Z
-DTSTAMP:20261210T221812Z
+DTSTAMP:20261211T231053Z
 UID:af-liga-mx-femenil-1650227@herfixtures.com
 DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nMonte
- rrey vs Guadalajara\nStatus: Not Started\nVenue: Cancha El Barrial\, Santi
- ago\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+ rrey vs Guadalajara\nStatus: Not Started\nVenue: Estadio BBVA\, Monterrey
+ \n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
 URL:https://herfixtures.com
 END:VEVENT
 END:VCALENDAR

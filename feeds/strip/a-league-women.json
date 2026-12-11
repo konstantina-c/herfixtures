@@ -48,5 +48,35 @@
    "logo": "https://media.api-sports.io/football/teams/22292.png",
    "name": "Central Coast Mariners"
   }
+ },
+ "af-a-league-women-1632137@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1975.png",
+   "name": "Newcastle Jets"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1970.png",
+   "name": "Canberra United"
+  }
+ },
+ "af-a-league-women-1632138@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1976.png",
+   "name": "Melbourne Victory"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1971.png",
+   "name": "Melbourne City"
+  }
+ },
+ "af-a-league-women-1632139@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1974.png",
+   "name": "Western Sydney Wanderers"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1969.png",
+   "name": "Perth Glory"
+  }
  }
 }

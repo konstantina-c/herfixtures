@@ -39,6 +39,36 @@
    "name": "Paris FC"
   }
  },
+ "af-premiere-ligue-1580963@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1677.png",
+   "name": "FC Fleury 91"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1674.png",
+   "name": "OL Lyonnes"
+  }
+ },
+ "af-premiere-ligue-1580964@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1675.png",
+   "name": "Montpellier"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1673.png",
+   "name": "Marseille"
+  }
+ },
+ "af-premiere-ligue-1580965@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1667.png",
+   "name": "Paris Saint-Germain"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/24514.png",
+   "name": "Strasbourg"
+  }
+ },
  "af-premiere-ligue-1581017@herfixtures.com": {
   "away": {
    "logo": "https://media.api-sports.io/football/teams/1667.png",
@@ -49,6 +79,26 @@
    "name": "Toulouse"
   }
  },
+ "af-premiere-ligue-1581018@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/27933.png",
+   "name": "Toulouse"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/14006.png",
+   "name": "Le Havre"
+  }
+ },
+ "af-premiere-ligue-1581019@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/27932.png",
+   "name": "Saint-Malo"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/24513.png",
+   "name": "Nantes"
+  }
+ },
  "af-premiere-ligue-1585119@herfixtures.com": {
   "away": {
    "logo": "https://media.api-sports.io/football/teams/26234.png",
@@ -57,6 +107,16 @@
   "home": {
    "logo": "https://media.api-sports.io/football/teams/27932.png",
    "name": "Saint-Malo"
+  }
+ },
+ "af-premiere-ligue-1585120@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1676.png",
+   "name": "Paris FC"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/26234.png",
+   "name": "Lens"
   }
  }
 }

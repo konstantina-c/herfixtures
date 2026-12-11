@@ -145,7 +145,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Dux Logroño @ Eibar (1–0)
 DTSTART:20261209T180000Z
 DTEND:20261209T200000Z
-DTSTAMP:20261210T221755Z
+DTSTAMP:20261211T231041Z
 UID:af-liga-f-1573661@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nDux Logroño at Eibar\nStatus: Match F
  inished\nVenue: Unbe Sports Complex\, Eibar\n\nFixtures by HerFixtures.com
@@ -156,18 +156,18 @@ BEGIN:VEVENT
 SUMMARY:⚽ Deportivo @ Dux Logroño
 DTSTART:20261213T173000Z
 DTEND:20261213T193000Z
-DTSTAMP:20261210T221755Z
+DTSTAMP:20261211T231041Z
 UID:af-liga-f-1573666@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nDeportivo at Dux Logroño\nStatus: Not
-  Started\nVenue: Estadio Las Gaunas\n\nFixtures by HerFixtures.com — Wom
- en's Sports on Your Calendar
+  Started\nVenue: Estadio Las Gaunas\, Logroño\n\nFixtures by HerFixtures.
+ com — Women's Sports on Your Calendar
 URL:https://herfixtures.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⚽ Dux Logroño @ Real Madrid (time TBC)
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-DTSTAMP:20261210T221755Z
+DTSTAMP:20261211T231041Z
 UID:af-liga-f-1573678@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nDux Logroño at Real Madrid\nStatus: N
  ot Started\nKick-off time not confirmed yet. Your calendar updates automat
@@ -179,7 +179,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Atlético Madrid @ Dux Logroño (time TBC)
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-DTSTAMP:20261210T221755Z
+DTSTAMP:20261211T231041Z
 UID:af-liga-f-1573684@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nAtlético Madrid at Dux Logroño\nStat
  us: Not Started\nKick-off time not confirmed yet. Your calendar updates au
@@ -191,7 +191,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Dux Logroño @ FC Badalona (time TBC)
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-DTSTAMP:20261210T221755Z
+DTSTAMP:20261211T231041Z
 UID:af-liga-f-1573690@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nDux Logroño at FC Badalona\nStatus: N
  ot Started\nKick-off time not confirmed yet. Your calendar updates automat
@@ -203,7 +203,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Dux Logroño @ Sevilla (time TBC)
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-DTSTAMP:20261210T221755Z
+DTSTAMP:20261211T231041Z
 UID:af-liga-f-1573702@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nDux Logroño at Sevilla\nStatus: Not S
  tarted\nKick-off time not confirmed yet. Your calendar updates automatical
@@ -215,7 +215,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ CD Tenerife @ Dux Logroño (time TBC)
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-DTSTAMP:20261210T221755Z
+DTSTAMP:20261211T231041Z
 UID:af-liga-f-1573706@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nCD Tenerife at Dux Logroño\nStatus: N
  ot Started\nKick-off time not confirmed yet. Your calendar updates automat
@@ -227,7 +227,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Dux Logroño @ Barcelona (time TBC)
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-DTSTAMP:20261210T221755Z
+DTSTAMP:20261211T231041Z
 UID:af-liga-f-1573715@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nDux Logroño at Barcelona\nStatus: Not
   Started\nKick-off time not confirmed yet. Your calendar updates automatic
@@ -239,7 +239,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Eibar @ Dux Logroño (time TBC)
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
-DTSTAMP:20261210T221755Z
+DTSTAMP:20261211T231041Z
 UID:af-liga-f-1573722@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nEibar at Dux Logroño\nStatus: Not Sta
  rted\nKick-off time not confirmed yet. Your calendar updates automatically
@@ -251,7 +251,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Dux Logroño @ Athletic Club (time TBC)
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-DTSTAMP:20261210T221755Z
+DTSTAMP:20261211T231041Z
 UID:af-liga-f-1573728@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nDux Logroño at Athletic Club\nStatus:
   Not Started\nKick-off time not confirmed yet. Your calendar updates autom
@@ -263,7 +263,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Dux Logroño @ Alavés (time TBC)
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
-DTSTAMP:20261210T221755Z
+DTSTAMP:20261211T231041Z
 UID:af-liga-f-1573736@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nDux Logroño at Alavés\nStatus: Not S
  tarted\nKick-off time not confirmed yet. Your calendar updates automatical
@@ -275,7 +275,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Real Sociedad @ Dux Logroño (time TBC)
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
-DTSTAMP:20261210T221755Z
+DTSTAMP:20261211T231041Z
 UID:af-liga-f-1573748@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nReal Sociedad at Dux Logroño\nStatus:
   Not Started\nKick-off time not confirmed yet. Your calendar updates autom
@@ -287,7 +287,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Real Madrid @ Dux Logroño (time TBC)
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-DTSTAMP:20261210T221755Z
+DTSTAMP:20261211T231041Z
 UID:af-liga-f-1573755@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nReal Madrid at Dux Logroño\nStatus: N
  ot Started\nKick-off time not confirmed yet. Your calendar updates automat
@@ -299,7 +299,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Dux Logroño @ Valencia (time TBC)
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-DTSTAMP:20261210T221755Z
+DTSTAMP:20261211T231041Z
 UID:af-liga-f-1573767@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nDux Logroño at Valencia\nStatus: Not 
  Started\nKick-off time not confirmed yet. Your calendar updates automatica
@@ -311,7 +311,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Dux Logroño @ Deportivo (time TBC)
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
-DTSTAMP:20261210T221755Z
+DTSTAMP:20261211T231041Z
 UID:af-liga-f-1573770@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nDux Logroño at Deportivo\nStatus: Not
   Started\nKick-off time not confirmed yet. Your calendar updates automatic
@@ -323,7 +323,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Madrid CFF @ Dux Logroño (time TBC)
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
-DTSTAMP:20261210T221755Z
+DTSTAMP:20261211T231041Z
 UID:af-liga-f-1573780@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nMadrid CFF at Dux Logroño\nStatus: No
  t Started\nKick-off time not confirmed yet. Your calendar updates automati
@@ -335,7 +335,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Dux Logroño @ Granada (time TBC)
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
-DTSTAMP:20261210T221755Z
+DTSTAMP:20261211T231041Z
 UID:af-liga-f-1573789@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nDux Logroño at Granada\nStatus: Not S
  tarted\nKick-off time not confirmed yet. Your calendar updates automatical
@@ -347,7 +347,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Espanyol @ Dux Logroño (time TBC)
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-DTSTAMP:20261210T221755Z
+DTSTAMP:20261211T231041Z
 UID:af-liga-f-1573796@herfixtures.com
 DESCRIPTION:Spanish Liga F 2026/27\nEspanyol at Dux Logroño\nStatus: Not 
  Started\nKick-off time not confirmed yet. Your calendar updates automatica
