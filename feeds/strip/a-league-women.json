@@ -78,5 +78,25 @@
    "logo": "https://media.api-sports.io/football/teams/1969.png",
    "name": "Perth Glory"
   }
+ },
+ "af-a-league-women-1632140@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1973.png",
+   "name": "Brisbane Roar"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/17905.png",
+   "name": "Wellington Phoenix"
+  }
+ },
+ "af-a-league-women-1632141@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/22292.png",
+   "name": "Central Coast Mariners"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1968.png",
+   "name": "Sydney FC"
+  }
  }
 }

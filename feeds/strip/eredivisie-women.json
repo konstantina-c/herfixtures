@@ -1,1 +1,52 @@
-{}
+{
+ "af-eredivisie-women-1575105@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/21939.png",
+   "name": "AZ"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1899.png",
+   "name": "FC Twente"
+  }
+ },
+ "af-eredivisie-women-1575106@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/21940.png",
+   "name": "FC Utrecht"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1898.png",
+   "name": "Ajax"
+  }
+ },
+ "af-eredivisie-women-1575107@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1900.png",
+   "name": "PEC Zwolle"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1894.png",
+   "name": "ADO Den Haag"
+  }
+ },
+ "af-eredivisie-women-1575108@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/27907.png",
+   "name": "De Graafschap"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1897.png",
+   "name": "Heerenveen"
+  }
+ },
+ "af-eredivisie-women-1575109@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/16853.png",
+   "name": "Feyenoord"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1895.png",
+   "name": "PSV"
+  }
+ }
+}
