@@ -10,6 +10,10 @@
  * so gtag('event', ...) calls never throw. Anything queued before consent
  * is discarded when consent is given, so it is never sent.
  *
+ * Our own visits: open any page with ?internal=1 once per browser (phone,
+ * desktop). That browser then tags its GA4 hits traffic_type=internal, which
+ * the property's "Internal Traffic" data filter drops. ?internal=0 undoes it.
+ *
  * Footer link: any element with [data-cookie-settings] reopens the banner.
  * It is styled by each page's own footer CSS (same as the @Konstantina__C link).
  */
@@ -18,6 +22,7 @@
 
   var GA_ID = 'G-TSQNRYCCSL';
   var STORAGE_KEY = 'hf_consent';
+  var INTERNAL_KEY = 'hf_internal';
   var MAX_AGE_MS = 365 * 24 * 60 * 60 * 1000; // ask again after 12 months
   // Privacy policy page (next session). Set to '/privacy/' once it exists.
   var PRIVACY_URL = null;
@@ -42,6 +47,29 @@
     try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ v: v, t: Date.now() })); } catch (e) {}
   }
 
+  // ---- our own visits (?internal=1 / ?internal=0) ------------------------
+  function isInternal() {
+    try { return localStorage.getItem(INTERNAL_KEY) === '1'; } catch (e) { return false; }
+  }
+
+  function readInternalSwitch() {
+    var m = /[?&]internal=([01])(?:&|$)/.exec(location.search);
+    if (!m) return;
+    try {
+      if (m[1] === '1') localStorage.setItem(INTERNAL_KEY, '1');
+      else localStorage.removeItem(INTERNAL_KEY);
+    } catch (e) { return; }
+    // Drop the switch from the address bar so it isn't shared by accident.
+    var rest = location.search.replace(/([?&])internal=[01](&|$)/, function (_, a, b) { return b ? a : ''; });
+    if (rest === '?') rest = '';
+    try { history.replaceState(null, '', location.pathname + rest + location.hash); } catch (e) {}
+    try { console.info('HerFixtures: own-visit exclusion ' + (m[1] === '1' ? 'ON' : 'OFF') + ' in this browser.'); } catch (e) {}
+  }
+
+  function gaConfig() {
+    return isInternal() ? { traffic_type: 'internal' } : {};
+  }
+
   // ---- Google Analytics ----------------------------------------------------
   function enableAnalytics() {
     window['ga-disable-' + GA_ID] = false;
@@ -53,14 +81,14 @@
       // Drop everything queued before consent so it is never sent.
       window.dataLayer.length = 0;
       window.gtag('js', new Date());
-      window.gtag('config', GA_ID);
+      window.gtag('config', GA_ID, gaConfig());
       var s = document.createElement('script');
       s.async = true;
       s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
       document.head.appendChild(s);
       gaLoaded = true;
     } else {
-      window.gtag('config', GA_ID);
+      window.gtag('config', GA_ID, gaConfig());
     }
   }
 
@@ -178,6 +206,7 @@
 
   // ---- start ---------------------------------------------------------------
   function init() {
+    readInternalSwitch();
     document.addEventListener('click', function (e) {
       var link = e.target.closest && e.target.closest('[data-cookie-settings]');
       if (!link) return;
