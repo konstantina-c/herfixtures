@@ -4,7 +4,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-HerFixtures (herfixtures.com) is a women's sports calendar subscription service: 12 competitions (football + basketball), each with a competition calendar and team calendars, added to Google/Apple/Outlook with one click.
+HerFixtures (herfixtures.com) is a women's sports calendar subscription service: 14 competitions on the homepage (12 refreshing, plus WNBA 2026 and FIBA WWC 2026 frozen; football + basketball), each with a competition calendar and team calendars, added to Google or Apple Calendar with one click.
+
+**Start every session in Notion:** Steady Forward (the backlog, Product Roadmap) and HerFixtures HQ, then the **Agent Brief** ("Playbook & Rebuild: Agent Brief", https://www.notion.so/4263af1e743881c19420eea1e07106d7: the Dec 2026 – Mar 2027 plan for the rebuild and The Playbook design system; it wins over older pages) and the **System Map** (https://www.notion.so/4263af1e74388126b6d9efae3e46ada1: what feeds what). Any change to a source, a data file, a homepage area or a component's placement updates the System Map in the same session.
 
 **Full architecture (plain-language + reference): Notion → HerFixtures HQ → Knowledge Base → "HerFixtures Architecture".** Keep it in sync: any change to how feeds are built, published or checked must update that page in the same session.
 
@@ -20,7 +22,9 @@ A moved or deleted `.ics` file silently stops updating for every subscriber, so 
 
 There is **no build system**. Deployment is on **Vercel** (`vercel.json`: `text/calendar` + 12h cache for `.ics`).
 
-- `index.html`: the entire frontend (vanilla HTML/CSS/JS): competition cards, team pickers (`*_CONFIG` objects + `FeedModal`), the **Scores Strip** (reads `scores.json`, built from our own feeds by `scripts/build_scores_json.py`; its rules are in that file's docstring), badges (read `feed_status.json`).
+- `index.html`: the homepage (about 3,200 lines of vanilla HTML/CSS/JS, all inline): the hero (map + search, `COMPS`), competition cards, team pickers (`*_CONFIG` objects + `FeedModal`; 13 team lists are typed in by hand, only the UCL picker reads data, from `feeds/teams/ucl-women.json`), the **Scores Strip** (reads `scores.json`, built from our own feeds by `scripts/build_scores_json.py`; its rules are in that file's docstring), badges (read `feed_status.json`).
+- `blog/`: the blog pages, each with its own copy of the styles.
+- `assets/consent.js`: cookie consent and analytics, shared by every page. `assets/fonts/`: the self-hosted fonts.
 - `api/subscribe.js`: Vercel function for email capture (Beehiiv).
 - `*.ics`: the feeds, committed to the repo, served statically.
 - **`fetch_espn_feeds.py` + `feeds/espn_leagues.json`: the shared feed engine.** 2 competitions still come from ESPN: WSL (held until API-Football's December times catch up; its API-Football mapping is saved under `_api_football_ready`) and NCAA WBB (needs API-Basketball). 8 come from **API-Football**: Eredivisie Women, Serie A Women, UEFA Women's Champions League, Liga F, Liga MX Femenil, NWSL, A-League Women, Première Ligue (`"source": "api-football"`, adapter `apifootball.py`, licensed paid plan on Konstantina's account): one request per league per run, same calendar building and shrink guard.
@@ -32,11 +36,11 @@ There is **no build system**. Deployment is on **Vercel** (`vercel.json`: `text/
 
 ## Running the feed scripts locally
 
-No keys needed (ESPN, OpenLigaDB are public):
+8 of the 10 engine leagues come from API-Football and need `APIFOOTBALL_KEY` (see "API-Football leagues" below; Konstantina runs those). Without a key, only the ESPN leagues (`wsl`, `ncaa-wbb`) and the Frauen-Bundesliga scripts (OpenLigaDB) run:
 
 ```bash
-python3 fetch_espn_feeds.py                          # all engine leagues
 python3 fetch_espn_feeds.py --out-dir /tmp/x wsl     # one league into a scratch folder (testing)
+python3 fetch_frauen_bundesliga.py && python3 fetch_frauen_bundesliga_teams.py
 python3 scripts/check_repo.py && python3 scripts/check_feed_health.py
 ```
 
@@ -44,10 +48,10 @@ Python dependencies: `pip install requests icalendar pytz`
 
 ## Serving locally
 
-Because there is no build step, you can open `index.html` directly in a browser, or run any static file server:
+There is no build step, but use a static file server: opening `index.html` directly from disk breaks it, because the fonts, `consent.js`, `scores.json` and `feed_status.json` load from root paths (`/assets/...`).
 
 ```bash
-python -m http.server 8080
+python3 -m http.server 8080
 ```
 
 The `api/subscribe.js` endpoint only works when deployed to Vercel (it uses `process.env.BEEHIIV_API_KEY`).
@@ -55,9 +59,9 @@ The `api/subscribe.js` endpoint only works when deployed to Vercel (it uses `pro
 ## Key design decisions
 
 - **`.ics` files are committed to the repo** — Vercel serves them as static assets. The GitHub Actions bot refreshes and commits them twice a day. This keeps the calendar feeds stable even during API outages.
-- **Single `index.html`** — all CSS and JS are inline. No external dependencies except Google Fonts and the gtag analytics script.
+- **Single `index.html`** — all CSS and JS are inline. **Fonts are self-hosted**, not Google Fonts: DM Sans and Zalando Sans Expanded in `assets/fonts/` (`fonts.css`, `.woff2` files, OFL licences). Scripts: only `assets/consent.js`, which loads GA4 (after consent) and Vercel Web Analytics. Crest and flag images come from outside: ESPN's CDN (`a.espncdn.com`), API-Football (`media.api-sports.io`) and `flagcdn.com`.
 - **Light/dark theme** — controlled by `data-theme` on `<html>`. CSS custom properties (`--bg`, `--text`, `--brand-fg`, etc.) handle all theming. The `toggleTheme()` function (button `#theme-icon-btn`) handles the toggle and saves the choice to `localStorage` (`theme` key); an inline script in `<head>` reads it back on load.
-- **UCL Final card** — a special celebrated card (`#ucl-final-card`) that auto-hides after May 23 2026 via an inline script. The `#ucl-badge` dynamically updates with a countdown.
+- **Cookie consent** (`assets/consent.js`): a banner asks before any analytics cookie. The choice is stored in `localStorage` (`hf_consent`); any element with `[data-cookie-settings]` (the footer link) reopens the banner. Each page keeps an inline `gtag()` stub so events never throw; events queued before consent are discarded, never sent. No privacy page yet.
 - **Analytics (both loaded by `assets/consent.js` on every page):** GA4 loads only after "Accept analytics" (never add a direct gtag.js tag); `add_to_calendar` sends `competition`, `team`, `calendar` (GA4 custom dimensions Competition, Team, Calendar Type). Vercel Web Analytics (Hobby, cookieless, no consent needed) counts every visitor and page view; no custom events on Hobby. `?internal=1` once per browser excludes our own visits from both (`traffic_type=internal` → GA4 "Internal Traffic" filter; Vercel `beforeSend` drops them); `?internal=0` undoes it. Dashboard: Data Studio "HerFixtures — Growth Dashboard" ("Calendar adds" tile = add_to_calendar; "No data" means 0).
 - **Email capture** calls `POST /api/subscribe` which proxies to Beehiiv's subscriptions API. The Beehiiv publication ID is hardcoded in `api/subscribe.js`.
 
@@ -99,17 +103,16 @@ The Edit tool drops a trailing space at the end of a replacement string, so an e
 8. Merge with `scripts/merge_pr.sh`, then verify **production**: fetch the live `.ics` from herfixtures.com, compare counts, and trigger `gh workflow run refresh.yml`. Confirm the run succeeds and the next bot commit keeps the counts (the shrink guard will warn if not).
 9. Log it in Notion "Session Log — Sam".
 
-### Adding a competition from ESPN (shared feed engine)
+### The shared feed engine (`feeds/espn_leagues.json`)
 
-New ESPN leagues are **config, not code**: add an entry to `feeds/espn_leagues.json`. Required fields: ESPN slug, season dates, calendar names, `order` (`away_at_home` / `home_vs_away`), team list with stable slugs. Then add it to `feeds/manifest.json` (health check + homepage badge). `fetch_espn_feeds.py` (one refresh step) builds the competition feed and every team feed. Test with `python3 fetch_espn_feeds.py --out-dir <scratch> <league-id>` before writing into the repo. Built in:
+**New competitions never come from ESPN** (its terms forbid automated use; decided Nov 24, 2026): add them from API-Football. Engine leagues are **config, not code**: add an entry to `feeds/espn_leagues.json`. Required fields: `"source": "api-football"` with an `api_football` block (the 2 legacy ESPN leagues use an ESPN slug instead), season dates, calendar names, `order` (`away_at_home` / `home_vs_away`), team list with stable slugs. Then add it to `feeds/manifest.json` (health check + homepage badge). `fetch_espn_feeds.py` (one refresh step) builds the competition feed and every team feed. Test with `python3 fetch_espn_feeds.py --out-dir <scratch> <league-id>` before writing into the repo. Built in:
 - **Time TBC:** ESPN's `timeValid=false` kick-offs (placeholder 18:00/20:00 UTC) become all-day "(time TBC)" events. They turn timed automatically when confirmed (same UID).
 - **Polite fetching:** leagues run sequentially with 2 parallel requests. Games older than 7 days are kept from the existing file, not re-fetched. `HERFIXTURES_FULL_REFETCH=1` rebuilds everything.
 - Placeholder games dropped, shrink guard on every write, partial fetches refused.
 - Optional per-league settings: `rank_filter` (only games involving a team ranked 1..N), `show_rank` ("#5 Duke"), `team_name: "location"`, `team_source: "schedule"` (team feeds from each team's ESPN schedule; needed when the league feed is a subset, e.g. NCAA Top 25). All off by default.
 - **Formatting changes to the engine** (summary, description, names) only reach games older than 7 days after a full rebuild: run `HERFIXTURES_FULL_REFETCH=1 python3 fetch_espn_feeds.py <league>` and commit the result.
 - Team logos for the homepage picker: ESPN `teamlogos/soccer/500/<id>.png`. Some women's teams have none; use the club's men's-team crest id (e.g. Lens 175) and fall back to an emoji tile only if the club has none on ESPN.
-- Migrated: Liga F (Nov 15), UCL Women + NWSL (Nov 16, proven identical apart from added TV lines). WNBA frozen until the 2027 schedule.
-- **New competitions never come from ESPN** (its terms forbid automated use; decided Nov 24, 2026). Add them from API-Football. UCL Women moved ESPN → API-Football on Nov 24 (all 54 league-stage games identical, +9 qualifiers; UIDs changed once, `af-ucl-women`).
+- Moves to API-Football: UCL Women on Nov 24 (all 54 league-stage games identical, +9 qualifiers; UIDs changed once, `af-ucl-women`); Liga F, Liga MX Femenil, NWSL, A-League Women and Première Ligue on Nov 25. WNBA frozen until the 2027 schedule.
 
 ### Adding or removing a competition: the homepage pieces
 
@@ -139,6 +142,8 @@ Decided Nov 13, 2026: **feed-data updates go straight to main without Konstantin
 - EuroLeague Women updates run as scheduled Claude tasks on Konstantina's Mac (Dec 3 2026, Feb 3 2027, Mar 11 2027; they retry daily for up to 7 days). FIBA's site blocks scripts, so the runs read it through her Dia browser (Claude in Chrome extension).
 
 ## FIBA WWC 2026 feed
+
+**Frozen:** the tournament is over. Its files stay at their addresses for subscribers (including the `vercel.json` rewrite); don't edit `fixtures.json` or re-run the scripts below. The rest of this section is kept as reference.
 
 Fixture data lives at `feeds/fiba-wwc-2026/fixtures.json` — this is a manually maintained JSON file, not fetched by any cron. It is not part of the V1/V2 feed list. After editing it, always re-run the fetch script locally before committing:
 
