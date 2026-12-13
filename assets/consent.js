@@ -10,9 +10,15 @@
  * so gtag('event', ...) calls never throw. Anything queued before consent
  * is discarded when consent is given, so it is never sent.
  *
+ * Vercel Web Analytics (cookieless) also loads here, for EVERY visitor and
+ * independent of the banner: no cookies, nothing stored on the device, so it
+ * needs no consent. It counts visitors and page views only (custom events
+ * need Vercel Pro). See loadVercelAnalytics() below.
+ *
  * Our own visits: open any page with ?internal=1 once per browser (phone,
  * desktop). That browser then tags its GA4 hits traffic_type=internal, which
- * the property's "Internal Traffic" data filter drops. ?internal=0 undoes it.
+ * the property's "Internal Traffic" data filter drops, and sends nothing to
+ * Vercel Web Analytics. ?internal=0 undoes both.
  *
  * Footer link: any element with [data-cookie-settings] reopens the banner.
  * It is styled by each page's own footer CSS (same as the @Konstantina__C link).
@@ -204,9 +210,23 @@
     close();
   }
 
+  // ---- Vercel Web Analytics (cookieless, every visitor) --------------------
+  function loadVercelAnalytics() {
+    if (window.__hfVa) return;
+    window.__hfVa = true;
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    // Our own browsers (?internal=1) send nothing.
+    window.va('beforeSend', function (event) { return isInternal() ? null : event; });
+    var s = document.createElement('script');
+    s.defer = true;
+    s.src = '/_vercel/insights/script.js';
+    document.head.appendChild(s);
+  }
+
   // ---- start ---------------------------------------------------------------
   function init() {
     readInternalSwitch();
+    loadVercelAnalytics();
     document.addEventListener('click', function (e) {
       var link = e.target.closest && e.target.closest('[data-cookie-settings]');
       if (!link) return;
