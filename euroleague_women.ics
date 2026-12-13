@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:elw-2026-27-136146@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20260923T160000Z
 DTEND:20260923T180000Z
@@ -27,7 +27,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-136148@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20260923T160000Z
 DTEND:20260923T180000Z
@@ -42,7 +42,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-136152@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20260923T170000Z
 DTEND:20260923T190000Z
@@ -57,7 +57,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-136150@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20260923T183000Z
 DTEND:20260923T203000Z
@@ -72,7 +72,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-136147@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20260930T160000Z
 DTEND:20260930T180000Z
@@ -87,7 +87,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-136149@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20260930T160000Z
 DTEND:20260930T180000Z
@@ -102,7 +102,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-136153@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20260930T173000Z
 DTEND:20260930T193000Z
@@ -117,7 +117,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-136151@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20260930T181500Z
 DTEND:20260930T201500Z
@@ -132,7 +132,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135151@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261014T160000Z
 DTEND:20261014T180000Z
@@ -148,7 +148,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135163@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261014T160000Z
 DTEND:20261014T180000Z
@@ -164,7 +164,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135175@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261014T160000Z
 DTEND:20261014T180000Z
@@ -179,7 +179,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135150@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261014T170000Z
 DTEND:20261014T190000Z
@@ -194,7 +194,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135174@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261014T170000Z
 DTEND:20261014T190000Z
@@ -209,7 +209,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135187@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261014T170000Z
 DTEND:20261014T190000Z
@@ -225,7 +225,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135186@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261014T180000Z
 DTEND:20261014T200000Z
@@ -240,7 +240,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135162@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261015T170000Z
 DTEND:20261015T190000Z
@@ -255,7 +255,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135176@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261021T160000Z
 DTEND:20261021T180000Z
@@ -270,7 +270,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135188@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261021T163000Z
 DTEND:20261021T183000Z
@@ -285,7 +285,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135152@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261021T173000Z
 DTEND:20261021T193000Z
@@ -301,7 +301,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135153@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261021T173000Z
 DTEND:20261021T193000Z
@@ -317,7 +317,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135177@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261021T180000Z
 DTEND:20261021T200000Z
@@ -332,7 +332,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135189@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261021T180000Z
 DTEND:20261021T200000Z
@@ -348,7 +348,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135165@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261022T180000Z
 DTEND:20261022T200000Z
@@ -364,7 +364,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135164@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261022T183000Z
 DTEND:20261022T203000Z
@@ -380,7 +380,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135155@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261028T170000Z
 DTEND:20261028T190000Z
@@ -395,7 +395,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135179@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261028T170000Z
 DTEND:20261028T190000Z
@@ -411,7 +411,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135190@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261028T170000Z
 DTEND:20261028T190000Z
@@ -427,7 +427,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135178@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261028T180000Z
 DTEND:20261028T200000Z
@@ -442,7 +442,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135191@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261028T190000Z
 DTEND:20261028T210000Z
@@ -458,7 +458,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135166@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261029T170000Z
 DTEND:20261029T190000Z
@@ -473,7 +473,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135154@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261029T190000Z
 DTEND:20261029T210000Z
@@ -489,7 +489,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135167@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261029T193000Z
 DTEND:20261029T213000Z
@@ -505,7 +505,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135180@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261103T170000Z
 DTEND:20261103T190000Z
@@ -520,7 +520,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135192@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261103T170000Z
 DTEND:20261103T190000Z
@@ -535,7 +535,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135193@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261103T173000Z
 DTEND:20261103T193000Z
@@ -551,7 +551,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135156@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261103T183000Z
 DTEND:20261103T203000Z
@@ -567,7 +567,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135157@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261103T183000Z
 DTEND:20261103T203000Z
@@ -582,7 +582,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135181@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261103T190000Z
 DTEND:20261103T210000Z
@@ -597,7 +597,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135169@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261104T190000Z
 DTEND:20261104T210000Z
@@ -612,7 +612,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135168@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261104T193000Z
 DTEND:20261104T213000Z
@@ -628,7 +628,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135183@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261125T160000Z
 DTEND:20261125T180000Z
@@ -643,7 +643,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135159@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261125T170000Z
 DTEND:20261125T190000Z
@@ -659,7 +659,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135170@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261125T170000Z
 DTEND:20261125T190000Z
@@ -675,7 +675,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135171@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261125T170000Z
 DTEND:20261125T190000Z
@@ -691,7 +691,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135194@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261125T170000Z
 DTEND:20261125T190000Z
@@ -706,7 +706,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135182@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261125T180000Z
 DTEND:20261125T200000Z
@@ -721,7 +721,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135195@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261125T180000Z
 DTEND:20261125T200000Z
@@ -737,7 +737,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135158@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261125T190000Z
 DTEND:20261125T210000Z
@@ -753,7 +753,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135184@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261202T160000Z
 DTEND:20261202T180000Z
@@ -768,7 +768,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135160@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261202T170000Z
 DTEND:20261202T190000Z
@@ -784,7 +784,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135172@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261202T170000Z
 DTEND:20261202T190000Z
@@ -799,7 +799,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-136819@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261202T173000Z
 DTEND:20261202T193000Z
@@ -815,7 +815,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135196@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261202T180000Z
 DTEND:20261202T200000Z
@@ -831,7 +831,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135161@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261202T183000Z
 DTEND:20261202T203000Z
@@ -846,7 +846,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135173@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261202T190000Z
 DTEND:20261202T210000Z
@@ -862,7 +862,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:elw-2026-27-135185@herfixtures.com
-DTSTAMP:20261113T204645Z
+DTSTAMP:20261213T072017Z
 SEQUENCE:0
 DTSTART:20261202T190000Z
 DTEND:20261202T210000Z
@@ -871,6 +871,566 @@ DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - First Round · Group
   D\nTango Bourges Basket vs AZS UMCS Lublin\n\nSchedule source: FIBA (fiba
  .basketball)\nFixtures by HerFixtures.com - Women's Sports on Your Calenda
  r
+LOCATION:Caisse d'Epargne Loire Centre - le Prado\, Bourges\, France
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135223@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20261216T170000Z
+DTEND:20261216T190000Z
+SUMMARY:🏀 Kibirkstis-TOKS Vilnius vs Galatasaray
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p E\nKibirkstis-TOKS Vilnius vs Galatasaray\n\nSchedule source: FIBA (fiba
+ .basketball)\nFixtures by HerFixtures.com - Women's Sports on Your Calenda
+ r
+LOCATION:Active Vilnius Arena\, Vilnius\, Lithuania
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135226@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20261216T170000Z
+DTEND:20261216T190000Z
+SUMMARY:🏀 Fenerbahçe vs Tango Bourges Basket
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p F\nFenerbahçe vs Tango Bourges Basket\n\nSchedule source: FIBA (fiba.ba
+ sketball)\nFixtures by HerFixtures.com - Women's Sports on Your Calendar
+LOCATION:Ülker Sports and Event Hall\, Istanbul\, Türkiye
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135210@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20261216T183000Z
+DTEND:20261216T203000Z
+SUMMARY:🏀 Basket Landes vs Beretta Famila Schio
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p E\nBasket Landes vs Beretta Famila Schio\n\nSchedule source: FIBA (fiba.
+ basketball)\nFixtures by HerFixtures.com - Women's Sports on Your Calendar
+LOCATION:Espace Francois Mitterrand\, Mont de Marsan\, France
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135227@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20261216T183000Z
+DTEND:20261216T203000Z
+SUMMARY:🏀 Valencia Basket Club vs Emlak Konut
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p F\nValencia Basket Club vs Emlak Konut\n\nSchedule source: FIBA (fiba.ba
+ sketball)\nFixtures by HerFixtures.com - Women's Sports on Your Calendar
+LOCATION:Roig Arena\, Valencia\, Spain
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135228@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20261216T183000Z
+DTEND:20261216T203000Z
+SUMMARY:🏀 Flammes Carolo Basket Ardennes vs ZVVZ USK Praha
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p F\nFlammes Carolo Basket Ardennes vs ZVVZ USK Praha\n\nSchedule source: 
+ FIBA (fiba.basketball)\nFixtures by HerFixtures.com - Women's Sports on Yo
+ ur Calendar
+LOCATION:Guinguette Arena\, Charleville-Mézières\, France
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135211@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20261216T190000Z
+DTEND:20261216T210000Z
+SUMMARY:🏀 Casademont Zaragoza vs KKZ Crvena Zvezda
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p E\nCasademont Zaragoza vs KKZ Crvena Zvezda\n\nSchedule source: FIBA (fi
+ ba.basketball)\nFixtures by HerFixtures.com - Women's Sports on Your Calen
+ dar
+LOCATION:Pabellon Principe Felipe\, Zaragoza\, Spain
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135229@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270106T160000Z
+DTEND:20270106T180000Z
+SUMMARY:🏀 Emlak Konut vs Fenerbahçe
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p F\nEmlak Konut vs Fenerbahçe\n\nSchedule source: FIBA (fiba.basketball)
+ \nFixtures by HerFixtures.com - Women's Sports on Your Calendar
+LOCATION:Basaksehir Genclik ve Spor Tesisleri\, Istanbul\, Türkiye
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135222@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270106T170000Z
+DTEND:20270106T190000Z
+SUMMARY:🏀 KKZ Crvena Zvezda vs Basket Landes
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p E\nKKZ Crvena Zvezda vs Basket Landes\n\nSchedule source: FIBA (fiba.bas
+ ketball)\nFixtures by HerFixtures.com - Women's Sports on Your Calendar
+LOCATION:Ranko Zeravica Sports Hall\, Belgrade\, Serbia
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135230@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270106T180000Z
+DTEND:20270106T200000Z
+SUMMARY:🏀 ZVVZ USK Praha vs Valencia Basket Club
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p F\nZVVZ USK Praha vs Valencia Basket Club\n\nSchedule source: FIBA (fiba
+ .basketball)\nFixtures by HerFixtures.com - Women's Sports on Your Calenda
+ r
+LOCATION:Kralovka Arena\, Prague\, Czechia
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135224@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270106T190000Z
+DTEND:20270106T210000Z
+SUMMARY:🏀 Beretta Famila Schio vs Kibirkstis-TOKS Vilnius
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p E\nBeretta Famila Schio vs Kibirkstis-TOKS Vilnius\n\nSchedule source: F
+ IBA (fiba.basketball)\nFixtures by HerFixtures.com - Women's Sports on You
+ r Calendar
+LOCATION:Palaromare\, Schio\, Italy
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135231@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270106T190000Z
+DTEND:20270106T210000Z
+SUMMARY:🏀 Tango Bourges Basket vs Flammes Carolo Basket Ardennes
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p F\nTango Bourges Basket vs Flammes Carolo Basket Ardennes\n\nSchedule so
+ urce: FIBA (fiba.basketball)\nFixtures by HerFixtures.com - Women's Sports
+  on Your Calendar
+LOCATION:Caisse d'Epargne Loire Centre - le Prado\, Bourges\, France
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135208@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270107T170000Z
+DTEND:20270107T190000Z
+SUMMARY:🏀 Galatasaray vs Casademont Zaragoza
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p E\nGalatasaray vs Casademont Zaragoza\n\nSchedule source: FIBA (fiba.bas
+ ketball)\nFixtures by HerFixtures.com - Women's Sports on Your Calendar
+LOCATION:Sinan Erdem Dome\, Istanbul\, Türkiye
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135218@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:🏀 Kibirkstis-TOKS Vilnius vs KKZ Crvena Zvezda
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p E\nKibirkstis-TOKS Vilnius vs KKZ Crvena Zvezda\n\nSchedule source: FIBA
+  (fiba.basketball)\nFixtures by HerFixtures.com - Women's Sports on Your C
+ alendar
+LOCATION:Active Vilnius Arena\, Vilnius\, Lithuania
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135232@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:🏀 Fenerbahçe vs ZVVZ USK Praha
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p F\nFenerbahçe vs ZVVZ USK Praha\n\nSchedule source: FIBA (fiba.basketba
+ ll)\nFixtures by HerFixtures.com - Women's Sports on Your Calendar
+LOCATION:Ülker Sports and Event Hall\, Istanbul\, Türkiye
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135225@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270113T183000Z
+DTEND:20270113T203000Z
+SUMMARY:🏀 Basket Landes vs Galatasaray
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p E\nBasket Landes vs Galatasaray\n\nSchedule source: FIBA (fiba.basketbal
+ l)\nFixtures by HerFixtures.com - Women's Sports on Your Calendar
+LOCATION:Espace Francois Mitterrand\, Mont de Marsan\, France
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135233@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270113T183000Z
+DTEND:20270113T203000Z
+SUMMARY:🏀 Valencia Basket Club vs Tango Bourges Basket
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p F\nValencia Basket Club vs Tango Bourges Basket\n\nSchedule source: FIBA
+  (fiba.basketball)\nFixtures by HerFixtures.com - Women's Sports on Your C
+ alendar
+LOCATION:Roig Arena\, Valencia\, Spain
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135234@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270113T183000Z
+DTEND:20270113T203000Z
+SUMMARY:🏀 Flammes Carolo Basket Ardennes vs Emlak Konut
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p F\nFlammes Carolo Basket Ardennes vs Emlak Konut\n\nSchedule source: FIB
+ A (fiba.basketball)\nFixtures by HerFixtures.com - Women's Sports on Your 
+ Calendar
+LOCATION:Guinguette Arena\, Charleville-Mézières\, France
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135221@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270113T190000Z
+DTEND:20270113T210000Z
+SUMMARY:🏀 Casademont Zaragoza vs Beretta Famila Schio
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p E\nCasademont Zaragoza vs Beretta Famila Schio\n\nSchedule source: FIBA 
+ (fiba.basketball)\nFixtures by HerFixtures.com - Women's Sports on Your Ca
+ lendar
+LOCATION:Pabellon Principe Felipe\, Zaragoza\, Spain
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135236@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270120T160000Z
+DTEND:20270120T180000Z
+SUMMARY:🏀 Emlak Konut vs Valencia Basket Club
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p F\nEmlak Konut vs Valencia Basket Club\n\nSchedule source: FIBA (fiba.ba
+ sketball)\nFixtures by HerFixtures.com - Women's Sports on Your Calendar
+LOCATION:Basaksehir Genclik ve Spor Tesisleri\, Istanbul\, Türkiye
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135214@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270120T170000Z
+DTEND:20270120T190000Z
+SUMMARY:🏀 Galatasaray vs Kibirkstis-TOKS Vilnius
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p E\nGalatasaray vs Kibirkstis-TOKS Vilnius\n\nSchedule source: FIBA (fiba
+ .basketball)\nFixtures by HerFixtures.com - Women's Sports on Your Calenda
+ r
+LOCATION:Sinan Erdem Dome\, Istanbul\, Türkiye
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135220@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270120T170000Z
+DTEND:20270120T190000Z
+SUMMARY:🏀 KKZ Crvena Zvezda vs Casademont Zaragoza
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p E\nKKZ Crvena Zvezda vs Casademont Zaragoza\n\nSchedule source: FIBA (fi
+ ba.basketball)\nFixtures by HerFixtures.com - Women's Sports on Your Calen
+ dar
+LOCATION:Ranko Zeravica Sports Hall\, Belgrade\, Serbia
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135237@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270120T180000Z
+DTEND:20270120T200000Z
+SUMMARY:🏀 ZVVZ USK Praha vs Flammes Carolo Basket Ardennes
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p F\nZVVZ USK Praha vs Flammes Carolo Basket Ardennes\n\nSchedule source: 
+ FIBA (fiba.basketball)\nFixtures by HerFixtures.com - Women's Sports on Yo
+ ur Calendar
+LOCATION:Kralovka Arena\, Prague\, Czechia
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135219@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270120T190000Z
+DTEND:20270120T210000Z
+SUMMARY:🏀 Beretta Famila Schio vs Basket Landes
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p E\nBeretta Famila Schio vs Basket Landes\n\nSchedule source: FIBA (fiba.
+ basketball)\nFixtures by HerFixtures.com - Women's Sports on Your Calendar
+LOCATION:Palaromare\, Schio\, Italy
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135235@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270120T190000Z
+DTEND:20270120T210000Z
+SUMMARY:🏀 Tango Bourges Basket vs Fenerbahçe
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p F\nTango Bourges Basket vs Fenerbahçe\n\nSchedule source: FIBA (fiba.ba
+ sketball)\nFixtures by HerFixtures.com - Women's Sports on Your Calendar
+LOCATION:Caisse d'Epargne Loire Centre - le Prado\, Bourges\, France
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135238@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270126T170000Z
+DTEND:20270126T190000Z
+SUMMARY:🏀 Fenerbahçe vs Emlak Konut
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p F\nFenerbahçe vs Emlak Konut\n\nSchedule source: FIBA (fiba.basketball)
+ \nFixtures by HerFixtures.com - Women's Sports on Your Calendar
+LOCATION:Ülker Sports and Event Hall\, Istanbul\, Türkiye
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135239@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270126T183000Z
+DTEND:20270126T203000Z
+SUMMARY:🏀 Valencia Basket Club vs ZVVZ USK Praha
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p F\nValencia Basket Club vs ZVVZ USK Praha\n\nSchedule source: FIBA (fiba
+ .basketball)\nFixtures by HerFixtures.com - Women's Sports on Your Calenda
+ r
+LOCATION:Roig Arena\, Valencia\, Spain
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135215@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270127T170000Z
+DTEND:20270127T190000Z
+SUMMARY:🏀 Kibirkstis-TOKS Vilnius vs Beretta Famila Schio
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p E\nKibirkstis-TOKS Vilnius vs Beretta Famila Schio\n\nSchedule source: F
+ IBA (fiba.basketball)\nFixtures by HerFixtures.com - Women's Sports on You
+ r Calendar
+LOCATION:Active Vilnius Arena\, Vilnius\, Lithuania
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135213@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270127T183000Z
+DTEND:20270127T203000Z
+SUMMARY:🏀 Basket Landes vs KKZ Crvena Zvezda
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p E\nBasket Landes vs KKZ Crvena Zvezda\n\nSchedule source: FIBA (fiba.bas
+ ketball)\nFixtures by HerFixtures.com - Women's Sports on Your Calendar
+LOCATION:Espace Francois Mitterrand\, Mont de Marsan\, France
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135240@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270127T183000Z
+DTEND:20270127T203000Z
+SUMMARY:🏀 Flammes Carolo Basket Ardennes vs Tango Bourges Basket
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p F\nFlammes Carolo Basket Ardennes vs Tango Bourges Basket\n\nSchedule so
+ urce: FIBA (fiba.basketball)\nFixtures by HerFixtures.com - Women's Sports
+  on Your Calendar
+LOCATION:Guinguette Arena\, Charleville-Mézières\, France
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135217@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270127T190000Z
+DTEND:20270127T210000Z
+SUMMARY:🏀 Casademont Zaragoza vs Galatasaray
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p E\nCasademont Zaragoza vs Galatasaray\n\nSchedule source: FIBA (fiba.bas
+ ketball)\nFixtures by HerFixtures.com - Women's Sports on Your Calendar
+LOCATION:Pabellon Principe Felipe\, Zaragoza\, Spain
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135243@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270202T160000Z
+DTEND:20270202T180000Z
+SUMMARY:🏀 Emlak Konut vs Flammes Carolo Basket Ardennes
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p F\nEmlak Konut vs Flammes Carolo Basket Ardennes\n\nSchedule source: FIB
+ A (fiba.basketball)\nFixtures by HerFixtures.com - Women's Sports on Your 
+ Calendar
+LOCATION:Basaksehir Genclik ve Spor Tesisleri\, Istanbul\, Türkiye
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135209@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270202T170000Z
+DTEND:20270202T190000Z
+SUMMARY:🏀 KKZ Crvena Zvezda vs Kibirkstis-TOKS Vilnius
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p E\nKKZ Crvena Zvezda vs Kibirkstis-TOKS Vilnius\n\nSchedule source: FIBA
+  (fiba.basketball)\nFixtures by HerFixtures.com - Women's Sports on Your C
+ alendar
+LOCATION:Ranko Zeravica Sports Hall\, Belgrade\, Serbia
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135216@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270202T170000Z
+DTEND:20270202T190000Z
+SUMMARY:🏀 Galatasaray vs Basket Landes
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p E\nGalatasaray vs Basket Landes\n\nSchedule source: FIBA (fiba.basketbal
+ l)\nFixtures by HerFixtures.com - Women's Sports on Your Calendar
+LOCATION:Sinan Erdem Dome\, Istanbul\, Türkiye
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135241@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270202T180000Z
+DTEND:20270202T200000Z
+SUMMARY:🏀 ZVVZ USK Praha vs Fenerbahçe
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p F\nZVVZ USK Praha vs Fenerbahçe\n\nSchedule source: FIBA (fiba.basketba
+ ll)\nFixtures by HerFixtures.com - Women's Sports on Your Calendar
+LOCATION:Kralovka Arena\, Prague\, Czechia
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135212@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270202T190000Z
+DTEND:20270202T210000Z
+SUMMARY:🏀 Beretta Famila Schio vs Casademont Zaragoza
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p E\nBeretta Famila Schio vs Casademont Zaragoza\n\nSchedule source: FIBA 
+ (fiba.basketball)\nFixtures by HerFixtures.com - Women's Sports on Your Ca
+ lendar
+LOCATION:Palaromare\, Schio\, Italy
+URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:elw-2026-27-135242@herfixtures.com
+DTSTAMP:20261213T072017Z
+SEQUENCE:0
+DTSTART:20270202T190000Z
+DTEND:20270202T210000Z
+SUMMARY:🏀 Tango Bourges Basket vs Valencia Basket Club
+DESCRIPTION:EuroLeague Women 2026/27\nRegular Season - Second Round · Grou
+ p F\nTango Bourges Basket vs Valencia Basket Club\n\nSchedule source: FIBA
+  (fiba.basketball)\nFixtures by HerFixtures.com - Women's Sports on Your C
+ alendar
 LOCATION:Caisse d'Epargne Loire Centre - le Prado\, Bourges\, France
 URL:https://www.fiba.basketball/en/events/euroleague-women-26-27/games
 STATUS:CONFIRMED
