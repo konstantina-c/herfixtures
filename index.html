@@ -1498,13 +1498,6 @@ function toggleTheme() {
   document.getElementById('icon-moon').style.display = isDark ? 'none' : '';
   document.getElementById('icon-sun').style.display  = isDark ? '' : 'none';
 })();
-
-/* GA4 calendar tracking — fires event then navigates after 300ms */
-function handleCalendarClick(e, url, competition, calendar) {
-  e.preventDefault();
-  gtag('event', 'add_to_calendar', { competition: competition, calendar: calendar });
-  setTimeout(() => { window.location.href = url; }, 300);
-}
 </script>
 <script>
 async function subscribeHer(emailId, leagueId, btn) {
@@ -2300,7 +2293,8 @@ const FeedModal = (() => {
           ? `https://calendar.google.com/calendar/r?cid=${webcalUrl}`
           : webcalUrl;
         gtag('event', 'add_to_calendar', {
-          competition: isLeague ? _config.gaLabel : `${_config.gaLabel} — ${tile.querySelector('.wnba-tile-name').textContent.trim()}`,
+          competition: _config.gaLabel,
+          team: isLeague ? 'All teams' : tile.querySelector('.wnba-tile-name').textContent.trim(),
           calendar: calendar === 'google' ? 'Google' : 'Apple'
         });
         window.open(url, '_blank');

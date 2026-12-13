@@ -1361,7 +1361,8 @@ const FeedModal = (() => {
           ? `https://calendar.google.com/calendar/r?cid=${webcalUrl}` : webcalUrl;
         if (typeof gtag !== 'undefined') {
           gtag('event', 'add_to_calendar', {
-            competition: isLeague ? _config.gaLabel : `${_config.gaLabel} — ${tile.querySelector('.wnba-tile-name').textContent.trim()}`,
+            competition: _config.gaLabel,
+            team: isLeague ? 'All teams' : tile.querySelector('.wnba-tile-name').textContent.trim(),
             calendar: calendar === 'google' ? 'Google' : 'Apple'
           });
         }
