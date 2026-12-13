@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T21:55:22Z",
+  "updated": "2026-12-13T21:13:26Z",
   "version": 2,
   "rules": {
     "results_days": 3,
@@ -17,6 +17,54 @@
       "short": "Frauen-BL",
       "sport": "football",
       "results": [
+        {
+          "kickoff": "2026-12-13T17:30:00Z",
+          "date": "2026-12-13",
+          "tbc": false,
+          "top": {
+            "name": "Stuttgart",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+            "score": 1
+          },
+          "bottom": {
+            "name": "Leipzig",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+            "score": 1
+          },
+          "winner": "draw"
+        },
+        {
+          "kickoff": "2026-12-13T15:00:00Z",
+          "date": "2026-12-13",
+          "tbc": false,
+          "top": {
+            "name": "Freiburg",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+            "score": 0
+          },
+          "bottom": {
+            "name": "Wolfsburg",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/138.png",
+            "score": 2
+          },
+          "winner": "bottom"
+        },
+        {
+          "kickoff": "2026-12-13T13:00:00Z",
+          "date": "2026-12-13",
+          "tbc": false,
+          "top": {
+            "name": "Union Berlin",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+            "score": 0
+          },
+          "bottom": {
+            "name": "Mainz",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+            "score": 0
+          },
+          "winner": "draw"
+        },
         {
           "kickoff": "2026-12-12T13:00:00Z",
           "date": "2026-12-12",
@@ -67,48 +115,6 @@
         }
       ],
       "upcoming": [
-        {
-          "kickoff": "2026-12-13T13:00:00Z",
-          "date": "2026-12-13",
-          "tbc": false,
-          "top": {
-            "name": "Union Berlin",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png"
-          },
-          "bottom": {
-            "name": "Mainz",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-12-13T15:00:00Z",
-          "date": "2026-12-13",
-          "tbc": false,
-          "top": {
-            "name": "Freiburg",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png"
-          },
-          "bottom": {
-            "name": "Wolfsburg",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/138.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-12-13T17:30:00Z",
-          "date": "2026-12-13",
-          "tbc": false,
-          "top": {
-            "name": "Stuttgart",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png"
-          },
-          "bottom": {
-            "name": "Leipzig",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png"
-          },
-          "winner": null
-        },
         {
           "kickoff": "2026-12-14T17:00:00Z",
           "date": "2026-12-14",
@@ -164,9 +170,51 @@
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png"
           },
           "winner": null
+        },
+        {
+          "kickoff": "2026-12-20T13:00:00Z",
+          "date": "2026-12-20",
+          "tbc": false,
+          "top": {
+            "name": "Leipzig",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png"
+          },
+          "bottom": {
+            "name": "Hoffenheim",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-20T15:00:00Z",
+          "date": "2026-12-20",
+          "tbc": false,
+          "top": {
+            "name": "Hamburg",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png"
+          },
+          "bottom": {
+            "name": "Bayern",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-20T17:30:00Z",
+          "date": "2026-12-20",
+          "tbc": false,
+          "top": {
+            "name": "Mainz",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png"
+          },
+          "bottom": {
+            "name": "Leverkusen",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png"
+          },
+          "winner": null
         }
       ],
-      "next_date": "2026-12-13"
+      "next_date": "2026-12-14"
     },
     {
       "id": "liga-f",
@@ -174,6 +222,86 @@
       "short": "Liga F",
       "sport": "football",
       "results": [
+        {
+          "kickoff": "2026-12-13T17:30:00Z",
+          "date": "2026-12-13",
+          "tbc": false,
+          "top": {
+            "name": "Dux Logroño",
+            "logo": "https://media.api-sports.io/football/teams/1923.png",
+            "score": 2
+          },
+          "bottom": {
+            "name": "Deportivo",
+            "logo": "https://media.api-sports.io/football/teams/6376.png",
+            "score": 2
+          },
+          "winner": "draw"
+        },
+        {
+          "kickoff": "2026-12-13T16:30:00Z",
+          "date": "2026-12-13",
+          "tbc": false,
+          "top": {
+            "name": "CD Tenerife",
+            "logo": "https://media.api-sports.io/football/teams/1913.png",
+            "score": 0
+          },
+          "bottom": {
+            "name": "Eibar",
+            "logo": "https://media.api-sports.io/football/teams/15225.png",
+            "score": 0
+          },
+          "winner": "draw"
+        },
+        {
+          "kickoff": "2026-12-13T15:00:00Z",
+          "date": "2026-12-13",
+          "tbc": false,
+          "top": {
+            "name": "Espanyol",
+            "logo": "https://media.api-sports.io/football/teams/1919.png",
+            "score": 2
+          },
+          "bottom": {
+            "name": "Sevilla",
+            "logo": "https://media.api-sports.io/football/teams/1920.png",
+            "score": 0
+          },
+          "winner": "top"
+        },
+        {
+          "kickoff": "2026-12-13T11:00:00Z",
+          "date": "2026-12-13",
+          "tbc": false,
+          "top": {
+            "name": "Granada",
+            "logo": "https://media.api-sports.io/football/teams/22018.png",
+            "score": 0
+          },
+          "bottom": {
+            "name": "Athletic Club",
+            "logo": "https://media.api-sports.io/football/teams/1905.png",
+            "score": 2
+          },
+          "winner": "bottom"
+        },
+        {
+          "kickoff": "2026-12-13T11:00:00Z",
+          "date": "2026-12-13",
+          "tbc": false,
+          "top": {
+            "name": "Real Sociedad",
+            "logo": "https://media.api-sports.io/football/teams/1912.png",
+            "score": 0
+          },
+          "bottom": {
+            "name": "Atlético Madrid",
+            "logo": "https://media.api-sports.io/football/teams/1910.png",
+            "score": 0
+          },
+          "winner": "draw"
+        },
         {
           "kickoff": "2026-12-12T19:30:00Z",
           "date": "2026-12-12",
@@ -225,76 +353,6 @@
       ],
       "upcoming": [
         {
-          "kickoff": "2026-12-13T11:00:00Z",
-          "date": "2026-12-13",
-          "tbc": false,
-          "top": {
-            "name": "Granada",
-            "logo": "https://media.api-sports.io/football/teams/22018.png"
-          },
-          "bottom": {
-            "name": "Athletic Club",
-            "logo": "https://media.api-sports.io/football/teams/1905.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-12-13T11:00:00Z",
-          "date": "2026-12-13",
-          "tbc": false,
-          "top": {
-            "name": "Real Sociedad",
-            "logo": "https://media.api-sports.io/football/teams/1912.png"
-          },
-          "bottom": {
-            "name": "Atlético Madrid",
-            "logo": "https://media.api-sports.io/football/teams/1910.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-12-13T15:00:00Z",
-          "date": "2026-12-13",
-          "tbc": false,
-          "top": {
-            "name": "Espanyol",
-            "logo": "https://media.api-sports.io/football/teams/1919.png"
-          },
-          "bottom": {
-            "name": "Sevilla",
-            "logo": "https://media.api-sports.io/football/teams/1920.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-12-13T16:30:00Z",
-          "date": "2026-12-13",
-          "tbc": false,
-          "top": {
-            "name": "CD Tenerife",
-            "logo": "https://media.api-sports.io/football/teams/1913.png"
-          },
-          "bottom": {
-            "name": "Eibar",
-            "logo": "https://media.api-sports.io/football/teams/15225.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-12-13T17:30:00Z",
-          "date": "2026-12-13",
-          "tbc": false,
-          "top": {
-            "name": "Dux Logroño",
-            "logo": "https://media.api-sports.io/football/teams/1923.png"
-          },
-          "bottom": {
-            "name": "Deportivo",
-            "logo": "https://media.api-sports.io/football/teams/6376.png"
-          },
-          "winner": null
-        },
-        {
           "kickoff": "2026-12-16T19:00:00Z",
           "date": "2026-12-16",
           "tbc": false,
@@ -309,7 +367,7 @@
           "winner": null
         }
       ],
-      "next_date": "2026-12-13"
+      "next_date": "2026-12-16"
     },
     {
       "id": "wsl",
@@ -317,6 +375,70 @@
       "short": "WSL",
       "sport": "football",
       "results": [
+        {
+          "kickoff": "2026-12-13T14:00:00Z",
+          "date": "2026-12-13",
+          "tbc": false,
+          "top": {
+            "name": "West Ham",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19975.png",
+            "score": 2
+          },
+          "bottom": {
+            "name": "Aston Villa",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20707.png",
+            "score": 1
+          },
+          "winner": "top"
+        },
+        {
+          "kickoff": "2026-12-13T14:00:00Z",
+          "date": "2026-12-13",
+          "tbc": false,
+          "top": {
+            "name": "Birmingham",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19968.png",
+            "score": 2
+          },
+          "bottom": {
+            "name": "Liverpool",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19971.png",
+            "score": 4
+          },
+          "winner": "bottom"
+        },
+        {
+          "kickoff": "2026-12-13T12:00:00Z",
+          "date": "2026-12-13",
+          "tbc": false,
+          "top": {
+            "name": "C Palace",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21037.png",
+            "score": 2
+          },
+          "bottom": {
+            "name": "Man City",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19257.png",
+            "score": 2
+          },
+          "winner": "draw"
+        },
+        {
+          "kickoff": "2026-12-13T12:00:00Z",
+          "date": "2026-12-13",
+          "tbc": false,
+          "top": {
+            "name": "Man Utd",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20061.png",
+            "score": 1
+          },
+          "bottom": {
+            "name": "Brighton",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19976.png",
+            "score": 1
+          },
+          "winner": "draw"
+        },
         {
           "kickoff": "2026-12-12T12:45:00Z",
           "date": "2026-12-12",
@@ -368,62 +490,6 @@
       ],
       "upcoming": [
         {
-          "kickoff": "2026-12-13T12:00:00Z",
-          "date": "2026-12-13",
-          "tbc": false,
-          "top": {
-            "name": "C Palace",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21037.png"
-          },
-          "bottom": {
-            "name": "Man City",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19257.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-12-13T12:00:00Z",
-          "date": "2026-12-13",
-          "tbc": false,
-          "top": {
-            "name": "Man Utd",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20061.png"
-          },
-          "bottom": {
-            "name": "Brighton",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19976.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-12-13T14:00:00Z",
-          "date": "2026-12-13",
-          "tbc": false,
-          "top": {
-            "name": "West Ham",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19975.png"
-          },
-          "bottom": {
-            "name": "Aston Villa",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20707.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-12-13T14:00:00Z",
-          "date": "2026-12-13",
-          "tbc": false,
-          "top": {
-            "name": "Birmingham",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19968.png"
-          },
-          "bottom": {
-            "name": "Liverpool",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19971.png"
-          },
-          "winner": null
-        },
-        {
           "kickoff": "2026-12-19T12:45:00Z",
           "date": "2026-12-19",
           "tbc": false,
@@ -450,9 +516,79 @@
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19970.png"
           },
           "winner": null
+        },
+        {
+          "kickoff": "2026-12-20T12:00:00Z",
+          "date": "2026-12-20",
+          "tbc": false,
+          "top": {
+            "name": "Man City",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19257.png"
+          },
+          "bottom": {
+            "name": "Everton",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19972.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-20T12:00:00Z",
+          "date": "2026-12-20",
+          "tbc": false,
+          "top": {
+            "name": "Charlton",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21035.png"
+          },
+          "bottom": {
+            "name": "Arsenal",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19973.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-20T14:00:00Z",
+          "date": "2026-12-20",
+          "tbc": false,
+          "top": {
+            "name": "West Ham",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19975.png"
+          },
+          "bottom": {
+            "name": "Birmingham",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19968.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-20T14:00:00Z",
+          "date": "2026-12-20",
+          "tbc": false,
+          "top": {
+            "name": "Liverpool",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19971.png"
+          },
+          "bottom": {
+            "name": "C Palace",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21037.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-20T14:30:00Z",
+          "date": "2026-12-20",
+          "tbc": false,
+          "top": {
+            "name": "Man Utd",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20061.png"
+          },
+          "bottom": {
+            "name": "Spurs",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20062.png"
+          },
+          "winner": null
         }
       ],
-      "next_date": "2026-12-13"
+      "next_date": "2026-12-19"
     },
     {
       "id": "premiere-ligue",
@@ -652,6 +788,22 @@
       "sport": "football",
       "results": [
         {
+          "kickoff": "2026-12-13T06:00:00Z",
+          "date": "2026-12-13",
+          "tbc": false,
+          "top": {
+            "name": "Central Coast Mariners",
+            "logo": "https://media.api-sports.io/football/teams/22292.png",
+            "score": 2
+          },
+          "bottom": {
+            "name": "Brisbane Roar",
+            "logo": "https://media.api-sports.io/football/teams/1973.png",
+            "score": 3
+          },
+          "winner": "bottom"
+        },
+        {
           "kickoff": "2026-12-12T09:00:00Z",
           "date": "2026-12-12",
           "tbc": false,
@@ -718,20 +870,6 @@
       ],
       "upcoming": [
         {
-          "kickoff": "2026-12-13T06:00:00Z",
-          "date": "2026-12-13",
-          "tbc": false,
-          "top": {
-            "name": "Central Coast Mariners",
-            "logo": "https://media.api-sports.io/football/teams/22292.png"
-          },
-          "bottom": {
-            "name": "Brisbane Roar",
-            "logo": "https://media.api-sports.io/football/teams/1973.png"
-          },
-          "winner": null
-        },
-        {
           "kickoff": "2026-12-19T06:00:00Z",
           "date": "2026-12-19",
           "tbc": false,
@@ -772,9 +910,37 @@
             "logo": "https://media.api-sports.io/football/teams/1974.png"
           },
           "winner": null
+        },
+        {
+          "kickoff": "2026-12-20T02:00:00Z",
+          "date": "2026-12-20",
+          "tbc": false,
+          "top": {
+            "name": "Wellington Phoenix",
+            "logo": "https://media.api-sports.io/football/teams/17905.png"
+          },
+          "bottom": {
+            "name": "Brisbane Roar",
+            "logo": "https://media.api-sports.io/football/teams/1973.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-20T06:00:00Z",
+          "date": "2026-12-20",
+          "tbc": false,
+          "top": {
+            "name": "Sydney FC",
+            "logo": "https://media.api-sports.io/football/teams/1968.png"
+          },
+          "bottom": {
+            "name": "Central Coast Mariners",
+            "logo": "https://media.api-sports.io/football/teams/22292.png"
+          },
+          "winner": null
         }
       ],
-      "next_date": "2026-12-13"
+      "next_date": "2026-12-19"
     },
     {
       "id": "liga-mx-femenil",
@@ -782,6 +948,22 @@
       "short": "Liga MX",
       "sport": "football",
       "results": [
+        {
+          "kickoff": "2026-12-13T01:00:00Z",
+          "date": "2026-12-13",
+          "tbc": false,
+          "top": {
+            "name": "Monterrey",
+            "logo": "https://media.api-sports.io/football/teams/14879.png",
+            "score": 1
+          },
+          "bottom": {
+            "name": "Guadalajara",
+            "logo": "https://media.api-sports.io/football/teams/14876.png",
+            "score": 0
+          },
+          "winner": "top"
+        },
         {
           "kickoff": "2026-12-12T01:00:00Z",
           "date": "2026-12-12",
@@ -797,39 +979,9 @@
             "score": 2
           },
           "winner": "draw"
-        },
-        {
-          "kickoff": "2026-12-10T02:07:00Z",
-          "date": "2026-12-10",
-          "tbc": false,
-          "top": {
-            "name": "Guadalajara",
-            "logo": "https://media.api-sports.io/football/teams/14876.png",
-            "score": 1
-          },
-          "bottom": {
-            "name": "Monterrey",
-            "logo": "https://media.api-sports.io/football/teams/14879.png",
-            "score": 1
-          },
-          "winner": "draw"
         }
       ],
       "upcoming": [
-        {
-          "kickoff": "2026-12-13T01:00:00Z",
-          "date": "2026-12-13",
-          "tbc": false,
-          "top": {
-            "name": "Monterrey",
-            "logo": "https://media.api-sports.io/football/teams/14879.png"
-          },
-          "bottom": {
-            "name": "Guadalajara",
-            "logo": "https://media.api-sports.io/football/teams/14876.png"
-          },
-          "winner": null
-        },
         {
           "kickoff": "2026-12-15T01:00:00Z",
           "date": "2026-12-15",
@@ -845,7 +997,7 @@
           "winner": null
         }
       ],
-      "next_date": "2026-12-13"
+      "next_date": "2026-12-15"
     },
     {
       "id": "eredivisie-women",
@@ -867,6 +1019,62 @@
             "logo": "https://media.api-sports.io/football/teams/1900.png"
           },
           "winner": null
+        },
+        {
+          "kickoff": "2026-12-20T11:15:00Z",
+          "date": "2026-12-20",
+          "tbc": false,
+          "top": {
+            "name": "FC Twente",
+            "logo": "https://media.api-sports.io/football/teams/1899.png"
+          },
+          "bottom": {
+            "name": "AZ",
+            "logo": "https://media.api-sports.io/football/teams/21939.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-20T11:15:00Z",
+          "date": "2026-12-20",
+          "tbc": false,
+          "top": {
+            "name": "PSV",
+            "logo": "https://media.api-sports.io/football/teams/1895.png"
+          },
+          "bottom": {
+            "name": "Feyenoord",
+            "logo": "https://media.api-sports.io/football/teams/16853.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-20T15:45:00Z",
+          "date": "2026-12-20",
+          "tbc": false,
+          "top": {
+            "name": "Ajax",
+            "logo": "https://media.api-sports.io/football/teams/1898.png"
+          },
+          "bottom": {
+            "name": "FC Utrecht",
+            "logo": "https://media.api-sports.io/football/teams/21940.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-20T15:45:00Z",
+          "date": "2026-12-20",
+          "tbc": false,
+          "top": {
+            "name": "Heerenveen",
+            "logo": "https://media.api-sports.io/football/teams/1897.png"
+          },
+          "bottom": {
+            "name": "De Graafschap",
+            "logo": "https://media.api-sports.io/football/teams/27907.png"
+          },
+          "winner": null
         }
       ],
       "next_date": "2026-12-19"
@@ -877,6 +1085,54 @@
       "short": "Serie A",
       "sport": "football",
       "results": [
+        {
+          "kickoff": "2026-12-13T14:00:00Z",
+          "date": "2026-12-13",
+          "tbc": false,
+          "top": {
+            "name": "Como 1907",
+            "logo": "https://media.api-sports.io/football/teams/27960.png",
+            "score": 1
+          },
+          "bottom": {
+            "name": "Parma",
+            "logo": "https://media.api-sports.io/football/teams/19748.png",
+            "score": 1
+          },
+          "winner": "draw"
+        },
+        {
+          "kickoff": "2026-12-13T14:00:00Z",
+          "date": "2026-12-13",
+          "tbc": false,
+          "top": {
+            "name": "Napoli",
+            "logo": "https://media.api-sports.io/football/teams/14432.png",
+            "score": 2
+          },
+          "bottom": {
+            "name": "Ternana",
+            "logo": "https://media.api-sports.io/football/teams/23669.png",
+            "score": 2
+          },
+          "winner": "draw"
+        },
+        {
+          "kickoff": "2026-12-13T11:30:00Z",
+          "date": "2026-12-13",
+          "tbc": false,
+          "top": {
+            "name": "Sassuolo",
+            "logo": "https://media.api-sports.io/football/teams/1889.png",
+            "score": 0
+          },
+          "bottom": {
+            "name": "Lazio",
+            "logo": "https://media.api-sports.io/football/teams/17369.png",
+            "score": 0
+          },
+          "winner": "draw"
+        },
         {
           "kickoff": "2026-12-12T17:00:00Z",
           "date": "2026-12-12",
@@ -926,51 +1182,8 @@
           "winner": "top"
         }
       ],
-      "upcoming": [
-        {
-          "kickoff": "2026-12-13T11:30:00Z",
-          "date": "2026-12-13",
-          "tbc": false,
-          "top": {
-            "name": "Sassuolo",
-            "logo": "https://media.api-sports.io/football/teams/1889.png"
-          },
-          "bottom": {
-            "name": "Lazio",
-            "logo": "https://media.api-sports.io/football/teams/17369.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-12-13T14:00:00Z",
-          "date": "2026-12-13",
-          "tbc": false,
-          "top": {
-            "name": "Como 1907",
-            "logo": "https://media.api-sports.io/football/teams/27960.png"
-          },
-          "bottom": {
-            "name": "Parma",
-            "logo": "https://media.api-sports.io/football/teams/19748.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-12-13T14:00:00Z",
-          "date": "2026-12-13",
-          "tbc": false,
-          "top": {
-            "name": "Napoli",
-            "logo": "https://media.api-sports.io/football/teams/14432.png"
-          },
-          "bottom": {
-            "name": "Ternana",
-            "logo": "https://media.api-sports.io/football/teams/23669.png"
-          },
-          "winner": null
-        }
-      ],
-      "next_date": "2026-12-13"
+      "upcoming": [],
+      "next_date": "2027-01-16"
     },
     {
       "id": "ncaa-wbb",
@@ -978,6 +1191,150 @@
       "short": "NCAA",
       "sport": "basketball",
       "results": [
+        {
+          "kickoff": "2026-12-13T19:00:00Z",
+          "date": "2026-12-13",
+          "tbc": false,
+          "top": {
+            "name": "Miami",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+            "score": 61
+          },
+          "bottom": {
+            "name": "#5 Louisville",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
+            "score": 77
+          },
+          "winner": "bottom"
+        },
+        {
+          "kickoff": "2026-12-13T18:00:00Z",
+          "date": "2026-12-13",
+          "tbc": false,
+          "top": {
+            "name": "#7 LSU",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
+            "score": 94
+          },
+          "bottom": {
+            "name": "Houston",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
+            "score": 49
+          },
+          "winner": "top"
+        },
+        {
+          "kickoff": "2026-12-13T18:00:00Z",
+          "date": "2026-12-13",
+          "tbc": false,
+          "top": {
+            "name": "Canisius",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2099.png",
+            "score": 63
+          },
+          "bottom": {
+            "name": "#18 Ohio State",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+            "score": 113
+          },
+          "winner": "bottom"
+        },
+        {
+          "kickoff": "2026-12-13T18:00:00Z",
+          "date": "2026-12-13",
+          "tbc": false,
+          "top": {
+            "name": "Southern",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2582.png",
+            "score": 46
+          },
+          "bottom": {
+            "name": "#8 Iowa",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+            "score": 77
+          },
+          "winner": "bottom"
+        },
+        {
+          "kickoff": "2026-12-13T17:00:00Z",
+          "date": "2026-12-13",
+          "tbc": false,
+          "top": {
+            "name": "Mount St. Mary's",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/116.png",
+            "score": 30
+          },
+          "bottom": {
+            "name": "#16 Maryland",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/120.png",
+            "score": 105
+          },
+          "winner": "bottom"
+        },
+        {
+          "kickoff": "2026-12-13T17:00:00Z",
+          "date": "2026-12-13",
+          "tbc": false,
+          "top": {
+            "name": "#11 Kentucky",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
+            "score": 81
+          },
+          "bottom": {
+            "name": "Le Moyne",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2330.png",
+            "score": 29
+          },
+          "winner": "top"
+        },
+        {
+          "kickoff": "2026-12-13T17:00:00Z",
+          "date": "2026-12-13",
+          "tbc": false,
+          "top": {
+            "name": "Bowling Green",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/189.png",
+            "score": 58
+          },
+          "bottom": {
+            "name": "#9 Notre Dame",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
+            "score": 103
+          },
+          "winner": "bottom"
+        },
+        {
+          "kickoff": "2026-12-12T23:05:00Z",
+          "date": "2026-12-12",
+          "tbc": false,
+          "top": {
+            "name": "#22 West Virginia",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
+            "score": 81
+          },
+          "bottom": {
+            "name": "Villanova",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/222.png",
+            "score": 61
+          },
+          "winner": "top"
+        },
+        {
+          "kickoff": "2026-12-12T22:00:00Z",
+          "date": "2026-12-12",
+          "tbc": false,
+          "top": {
+            "name": "Northern Colorado",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2458.png",
+            "score": 58
+          },
+          "bottom": {
+            "name": "#16 Washington",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
+            "score": 75
+          },
+          "winner": "bottom"
+        },
         {
           "kickoff": "2026-12-12T20:00:00Z",
           "date": "2026-12-12",
@@ -993,244 +1350,114 @@
             "score": 96
           },
           "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-12T19:30:00Z",
-          "date": "2026-12-12",
-          "tbc": false,
-          "top": {
-            "name": "Tennessee",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633_ncw.png",
-            "score": 78
-          },
-          "bottom": {
-            "name": "#6 UConn",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
-            "score": 86
-          },
-          "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-12T18:00:00Z",
-          "date": "2026-12-12",
-          "tbc": false,
-          "top": {
-            "name": "South Carolina State",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2569.png",
-            "score": 36
-          },
-          "bottom": {
-            "name": "#20 Ole Miss",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
-            "score": 100
-          },
-          "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-12T17:00:00Z",
-          "date": "2026-12-12",
-          "tbc": false,
-          "top": {
-            "name": "Oklahoma State",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/197.png",
-            "score": 90
-          },
-          "bottom": {
-            "name": "#21 Oklahoma",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
-            "score": 92
-          },
-          "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-12T17:00:00Z",
-          "date": "2026-12-12",
-          "tbc": false,
-          "top": {
-            "name": "Wofford",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2747.png",
-            "score": 49
-          },
-          "bottom": {
-            "name": "#1 South Carolina",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
-            "score": 116
-          },
-          "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-12T17:00:00Z",
-          "date": "2026-12-12",
-          "tbc": false,
-          "top": {
-            "name": "Texas A&M",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png",
-            "score": 52
-          },
-          "bottom": {
-            "name": "#25 Nebraska",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
-            "score": 88
-          },
-          "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-12T03:00:00Z",
-          "date": "2026-12-12",
-          "tbc": false,
-          "top": {
-            "name": "Cal State Bakersfield",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2934.png",
-            "score": 40
-          },
-          "bottom": {
-            "name": "#10 UCLA",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
-            "score": 85
-          },
-          "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-12T00:00:00Z",
-          "date": "2026-12-12",
-          "tbc": false,
-          "top": {
-            "name": "#2 Michigan",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
-            "score": 93
-          },
-          "bottom": {
-            "name": "#16 Maryland",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/120.png",
-            "score": 51
-          },
-          "winner": "top"
-        },
-        {
-          "kickoff": "2026-12-11T03:00:00Z",
-          "date": "2026-12-11",
-          "tbc": false,
-          "top": {
-            "name": "Southern",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2582.png",
-            "score": 23
-          },
-          "bottom": {
-            "name": "#16 Washington",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
-            "score": 60
-          },
-          "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-11T01:00:00Z",
-          "date": "2026-12-11",
-          "tbc": false,
-          "top": {
-            "name": "Arkansas State",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2032.png",
-            "score": 42
-          },
-          "bottom": {
-            "name": "#3 Texas",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-            "score": 104
-          },
-          "winner": "bottom"
         }
       ],
       "upcoming": [
         {
-          "kickoff": "2026-12-12T22:00:00Z",
-          "date": "2026-12-12",
-          "tbc": false,
-          "top": {
-            "name": "Northern Colorado",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2458.png"
-          },
-          "bottom": {
-            "name": "#16 Washington",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-12-12T23:05:00Z",
-          "date": "2026-12-12",
-          "tbc": false,
-          "top": {
-            "name": "#22 West Virginia",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png"
-          },
-          "bottom": {
-            "name": "Villanova",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/222.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-12-13T17:00:00Z",
+          "kickoff": "2026-12-13T22:00:00Z",
           "date": "2026-12-13",
           "tbc": false,
           "top": {
-            "name": "Mount St. Mary's",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/116.png"
+            "name": "Campbell",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2097.png"
           },
           "bottom": {
-            "name": "#16 Maryland",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/120.png"
+            "name": "#23 Virginia Tech",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png"
           },
           "winner": null
         },
         {
-          "kickoff": "2026-12-13T17:00:00Z",
+          "kickoff": "2026-12-13T22:00:00Z",
           "date": "2026-12-13",
           "tbc": false,
           "top": {
-            "name": "#11 Kentucky",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png"
+            "name": "Youngstown State",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2754.png"
           },
           "bottom": {
-            "name": "Le Moyne",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2330.png"
+            "name": "#4 USC",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png"
           },
           "winner": null
         },
         {
-          "kickoff": "2026-12-13T17:00:00Z",
-          "date": "2026-12-13",
+          "kickoff": "2026-12-15T17:00:00Z",
+          "date": "2026-12-15",
           "tbc": false,
           "top": {
-            "name": "Bowling Green",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/189.png"
+            "name": "Stonehill",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/284.png"
           },
           "bottom": {
-            "name": "#9 Notre Dame",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-12-13T18:00:00Z",
-          "date": "2026-12-13",
-          "tbc": false,
-          "top": {
             "name": "#7 LSU",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png"
           },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-16T00:00:00Z",
+          "date": "2026-12-16",
+          "tbc": false,
+          "top": {
+            "name": "Robert Morris",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2523.png"
+          },
           "bottom": {
-            "name": "Houston",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png"
+            "name": "#22 West Virginia",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png"
           },
           "winner": null
         },
         {
-          "kickoff": "2026-12-13T18:00:00Z",
-          "date": "2026-12-13",
+          "kickoff": "2026-12-16T00:00:00Z",
+          "date": "2026-12-16",
           "tbc": false,
           "top": {
-            "name": "Canisius",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2099.png"
+            "name": "#20 Ole Miss",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png"
+          },
+          "bottom": {
+            "name": "Norfolk State",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2450.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-16T01:00:00Z",
+          "date": "2026-12-16",
+          "tbc": false,
+          "top": {
+            "name": "Mercyhurst",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2385.png"
+          },
+          "bottom": {
+            "name": "#14 Minnesota",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-16T17:00:00Z",
+          "date": "2026-12-16",
+          "tbc": false,
+          "top": {
+            "name": "Little Rock",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2031.png"
+          },
+          "bottom": {
+            "name": "#3 Texas",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-16T23:30:00Z",
+          "date": "2026-12-16",
+          "tbc": false,
+          "top": {
+            "name": "Miami (OH)",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png"
           },
           "bottom": {
             "name": "#18 Ohio State",
@@ -1239,49 +1466,35 @@
           "winner": null
         },
         {
-          "kickoff": "2026-12-13T18:00:00Z",
-          "date": "2026-12-13",
+          "kickoff": "2026-12-17T00:00:00Z",
+          "date": "2026-12-17",
           "tbc": false,
           "top": {
-            "name": "Southern",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2582.png"
+            "name": "UAlbany",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/399.png"
           },
           "bottom": {
-            "name": "#8 Iowa",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png"
+            "name": "#1 South Carolina",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png"
           },
           "winner": null
         },
         {
-          "kickoff": "2026-12-13T19:00:00Z",
-          "date": "2026-12-13",
+          "kickoff": "2026-12-17T00:00:00Z",
+          "date": "2026-12-17",
           "tbc": false,
           "top": {
-            "name": "Miami",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png"
+            "name": "#15 Duke",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png"
           },
           "bottom": {
-            "name": "#5 Louisville",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-12-13T20:00:00Z",
-          "date": "2026-12-13",
-          "tbc": false,
-          "top": {
-            "name": "Penn State",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png"
-          },
-          "bottom": {
-            "name": "#12 TCU",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2628.png"
+            "name": "#10 UCLA",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png"
           },
           "winner": null
         }
       ],
-      "next_date": "2026-12-12"
+      "next_date": "2026-12-13"
     },
     {
       "id": "ucl-women",
@@ -1418,6 +1631,100 @@
         }
       ],
       "next_date": "2026-12-16"
+    },
+    {
+      "id": "euroleague-women",
+      "name": "EuroLeague Women",
+      "short": "EuroLeague",
+      "sport": "basketball",
+      "results": [],
+      "upcoming": [
+        {
+          "kickoff": "2026-12-16T17:00:00Z",
+          "date": "2026-12-16",
+          "tbc": false,
+          "top": {
+            "name": "Kibirkstis",
+            "logo": ""
+          },
+          "bottom": {
+            "name": "Galatasaray",
+            "logo": ""
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-16T17:00:00Z",
+          "date": "2026-12-16",
+          "tbc": false,
+          "top": {
+            "name": "Fenerbahçe",
+            "logo": ""
+          },
+          "bottom": {
+            "name": "Bourges",
+            "logo": ""
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-16T18:30:00Z",
+          "date": "2026-12-16",
+          "tbc": false,
+          "top": {
+            "name": "Basket Landes",
+            "logo": ""
+          },
+          "bottom": {
+            "name": "Schio",
+            "logo": ""
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-16T18:30:00Z",
+          "date": "2026-12-16",
+          "tbc": false,
+          "top": {
+            "name": "Valencia",
+            "logo": ""
+          },
+          "bottom": {
+            "name": "Emlak Konut",
+            "logo": ""
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-16T18:30:00Z",
+          "date": "2026-12-16",
+          "tbc": false,
+          "top": {
+            "name": "Flammes Carolo",
+            "logo": ""
+          },
+          "bottom": {
+            "name": "USK Praha",
+            "logo": ""
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-16T19:00:00Z",
+          "date": "2026-12-16",
+          "tbc": false,
+          "top": {
+            "name": "Zaragoza",
+            "logo": ""
+          },
+          "bottom": {
+            "name": "Crvena Zvezda",
+            "logo": ""
+          },
+          "winner": null
+        }
+      ],
+      "next_date": "2026-12-16"
     }
   ],
   "competitions": {
@@ -1427,184 +1734,184 @@
       "slug": "all",
       "postgame": [
         {
-          "league": "Première Ligue",
+          "league": "NCAA",
           "home": {
-            "name": "Nantes",
-            "logo": "https://media.api-sports.io/football/teams/24513.png",
-            "score": 0
+            "name": "Miami",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+            "score": 61
           },
           "away": {
-            "name": "OL Lyonnes",
-            "logo": "https://media.api-sports.io/football/teams/1674.png",
-            "score": 6
+            "name": "#5 Louisville",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
+            "score": 77
           },
           "winner": "away",
-          "kickoff": "2026-12-12T20:00:00Z"
+          "kickoff": "2026-12-13T19:00:00Z"
         },
         {
           "league": "NCAA",
           "home": {
-            "name": "Kansas City",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/140.png",
-            "score": 54
+            "name": "#7 LSU",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
+            "score": 94
           },
           "away": {
-            "name": "#14 Minnesota",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
-            "score": 96
-          },
-          "winner": "away",
-          "kickoff": "2026-12-12T20:00:00Z"
-        },
-        {
-          "league": "Liga F",
-          "home": {
-            "name": "Alavés",
-            "logo": "https://media.api-sports.io/football/teams/17168.png",
-            "score": 2
-          },
-          "away": {
-            "name": "Real Madrid",
-            "logo": "https://media.api-sports.io/football/teams/15224.png",
-            "score": 3
-          },
-          "winner": "away",
-          "kickoff": "2026-12-12T19:30:00Z"
-        },
-        {
-          "league": "NCAA",
-          "home": {
-            "name": "Tennessee",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633_ncw.png",
-            "score": 78
-          },
-          "away": {
-            "name": "#6 UConn",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
-            "score": 86
-          },
-          "winner": "away",
-          "kickoff": "2026-12-12T19:30:00Z"
-        },
-        {
-          "league": "NCAA",
-          "home": {
-            "name": "South Carolina State",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2569.png",
-            "score": 36
-          },
-          "away": {
-            "name": "#20 Ole Miss",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
-            "score": 100
-          },
-          "winner": "away",
-          "kickoff": "2026-12-12T18:00:00Z"
-        },
-        {
-          "league": "Première Ligue",
-          "home": {
-            "name": "FC Fleury 91",
-            "logo": "https://media.api-sports.io/football/teams/1677.png",
-            "score": 6
-          },
-          "away": {
-            "name": "Le Havre",
-            "logo": "https://media.api-sports.io/football/teams/14006.png",
-            "score": 2
+            "name": "Houston",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
+            "score": 49
           },
           "winner": "home",
-          "kickoff": "2026-12-12T17:00:00Z"
+          "kickoff": "2026-12-13T18:00:00Z"
         },
         {
-          "league": "Première Ligue",
+          "league": "NCAA",
           "home": {
-            "name": "Montpellier",
-            "logo": "https://media.api-sports.io/football/teams/1675.png",
-            "score": 1
+            "name": "Canisius",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2099.png",
+            "score": 63
           },
           "away": {
-            "name": "Strasbourg",
-            "logo": "https://media.api-sports.io/football/teams/24514.png",
-            "score": 2
+            "name": "#18 Ohio State",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+            "score": 113
           },
           "winner": "away",
-          "kickoff": "2026-12-12T17:00:00Z"
-        },
-        {
-          "league": "Serie A",
-          "home": {
-            "name": "Juventus",
-            "logo": "https://media.api-sports.io/football/teams/1886.png",
-            "score": 2
-          },
-          "away": {
-            "name": "Como Women",
-            "logo": "https://media.api-sports.io/football/teams/19747.png",
-            "score": 1
-          },
-          "winner": "home",
-          "kickoff": "2026-12-12T17:00:00Z"
-        },
-        {
-          "league": "Liga F",
-          "home": {
-            "name": "Valencia",
-            "logo": "https://media.api-sports.io/football/teams/1909.png",
-            "score": 1
-          },
-          "away": {
-            "name": "Barcelona",
-            "logo": "https://media.api-sports.io/football/teams/1918.png",
-            "score": 2
-          },
-          "winner": "away",
-          "kickoff": "2026-12-12T15:30:00Z"
-        },
-        {
-          "league": "Liga F",
-          "home": {
-            "name": "Madrid CFF",
-            "logo": "https://media.api-sports.io/football/teams/1921.png",
-            "score": 1
-          },
-          "away": {
-            "name": "FC Badalona",
-            "logo": "https://media.api-sports.io/football/teams/19896.png",
-            "score": 1
-          },
-          "winner": "draw",
-          "kickoff": "2026-12-12T14:30:00Z"
-        },
-        {
-          "league": "Serie A",
-          "home": {
-            "name": "Roma",
-            "logo": "https://media.api-sports.io/football/teams/1892.png",
-            "score": 0
-          },
-          "away": {
-            "name": "Inter",
-            "logo": "https://media.api-sports.io/football/teams/7533.png",
-            "score": 4
-          },
-          "winner": "away",
-          "kickoff": "2026-12-12T14:00:00Z"
+          "kickoff": "2026-12-13T18:00:00Z"
         },
         {
           "league": "Frauen-BL",
           "home": {
-            "name": "Hoffenheim",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-            "score": 5
+            "name": "Stuttgart",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+            "score": 1
           },
           "away": {
-            "name": "Hamburg",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+            "name": "Leipzig",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+            "score": 1
+          },
+          "winner": "draw",
+          "kickoff": "2026-12-13T17:30:00Z"
+        },
+        {
+          "league": "Liga F",
+          "home": {
+            "name": "Dux Logroño",
+            "logo": "https://media.api-sports.io/football/teams/1923.png",
+            "score": 2
+          },
+          "away": {
+            "name": "Deportivo",
+            "logo": "https://media.api-sports.io/football/teams/6376.png",
+            "score": 2
+          },
+          "winner": "draw",
+          "kickoff": "2026-12-13T17:30:00Z"
+        },
+        {
+          "league": "Liga F",
+          "home": {
+            "name": "CD Tenerife",
+            "logo": "https://media.api-sports.io/football/teams/1913.png",
+            "score": 0
+          },
+          "away": {
+            "name": "Eibar",
+            "logo": "https://media.api-sports.io/football/teams/15225.png",
+            "score": 0
+          },
+          "winner": "draw",
+          "kickoff": "2026-12-13T16:30:00Z"
+        },
+        {
+          "league": "Frauen-BL",
+          "home": {
+            "name": "Freiburg",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+            "score": 0
+          },
+          "away": {
+            "name": "Wolfsburg",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/138.png",
+            "score": 2
+          },
+          "winner": "away",
+          "kickoff": "2026-12-13T15:00:00Z"
+        },
+        {
+          "league": "Liga F",
+          "home": {
+            "name": "Espanyol",
+            "logo": "https://media.api-sports.io/football/teams/1919.png",
+            "score": 2
+          },
+          "away": {
+            "name": "Sevilla",
+            "logo": "https://media.api-sports.io/football/teams/1920.png",
             "score": 0
           },
           "winner": "home",
-          "kickoff": "2026-12-12T13:00:00Z"
+          "kickoff": "2026-12-13T15:00:00Z"
+        },
+        {
+          "league": "WSL",
+          "home": {
+            "name": "West Ham",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19975.png",
+            "score": 2
+          },
+          "away": {
+            "name": "Aston Villa",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20707.png",
+            "score": 1
+          },
+          "winner": "home",
+          "kickoff": "2026-12-13T14:00:00Z"
+        },
+        {
+          "league": "WSL",
+          "home": {
+            "name": "Birmingham",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19968.png",
+            "score": 2
+          },
+          "away": {
+            "name": "Liverpool",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19971.png",
+            "score": 4
+          },
+          "winner": "away",
+          "kickoff": "2026-12-13T14:00:00Z"
+        },
+        {
+          "league": "Serie A",
+          "home": {
+            "name": "Como 1907",
+            "logo": "https://media.api-sports.io/football/teams/27960.png",
+            "score": 1
+          },
+          "away": {
+            "name": "Parma",
+            "logo": "https://media.api-sports.io/football/teams/19748.png",
+            "score": 1
+          },
+          "winner": "draw",
+          "kickoff": "2026-12-13T14:00:00Z"
+        },
+        {
+          "league": "Serie A",
+          "home": {
+            "name": "Napoli",
+            "logo": "https://media.api-sports.io/football/teams/14432.png",
+            "score": 2
+          },
+          "away": {
+            "name": "Ternana",
+            "logo": "https://media.api-sports.io/football/teams/23669.png",
+            "score": 2
+          },
+          "winner": "draw",
+          "kickoff": "2026-12-13T14:00:00Z"
         }
       ],
       "livegame": [],
@@ -1612,146 +1919,110 @@
         {
           "league": "NCAA",
           "home": {
-            "name": "Northern Colorado",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2458.png"
+            "name": "Campbell",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2097.png"
           },
           "away": {
-            "name": "#16 Washington",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png"
+            "name": "#23 Virginia Tech",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png"
           },
-          "kickoff": "2026-12-12T22:00:00Z"
+          "kickoff": "2026-12-13T22:00:00Z"
         },
         {
           "league": "NCAA",
           "home": {
-            "name": "#22 West Virginia",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png"
+            "name": "Youngstown State",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2754.png"
           },
           "away": {
-            "name": "Villanova",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/222.png"
+            "name": "#4 USC",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png"
           },
-          "kickoff": "2026-12-12T23:05:00Z"
+          "kickoff": "2026-12-13T22:00:00Z"
+        },
+        {
+          "league": "Frauen-BL",
+          "home": {
+            "name": "Leverkusen",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png"
+          },
+          "away": {
+            "name": "Köln",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png"
+          },
+          "kickoff": "2026-12-14T17:00:00Z"
         },
         {
           "league": "Liga MX",
           "home": {
-            "name": "Monterrey",
-            "logo": "https://media.api-sports.io/football/teams/14879.png"
+            "name": "América",
+            "logo": "https://media.api-sports.io/football/teams/14868.png"
           },
           "away": {
-            "name": "Guadalajara",
-            "logo": "https://media.api-sports.io/football/teams/14876.png"
+            "name": "Pumas UNAM",
+            "logo": "https://media.api-sports.io/football/teams/14870.png"
           },
-          "kickoff": "2026-12-13T01:00:00Z"
+          "kickoff": "2026-12-15T01:00:00Z"
         },
         {
-          "league": "A-League",
+          "league": "EuroLeague",
           "home": {
-            "name": "Central Coast Mariners",
-            "logo": "https://media.api-sports.io/football/teams/22292.png"
+            "name": "Kibirkstis",
+            "logo": ""
           },
           "away": {
-            "name": "Brisbane Roar",
-            "logo": "https://media.api-sports.io/football/teams/1973.png"
+            "name": "Galatasaray",
+            "logo": ""
           },
-          "kickoff": "2026-12-13T06:00:00Z"
+          "kickoff": "2026-12-16T17:00:00Z"
+        },
+        {
+          "league": "EuroLeague",
+          "home": {
+            "name": "Fenerbahçe",
+            "logo": ""
+          },
+          "away": {
+            "name": "Bourges",
+            "logo": ""
+          },
+          "kickoff": "2026-12-16T17:00:00Z"
         },
         {
           "league": "Liga F",
           "home": {
-            "name": "Granada",
-            "logo": "https://media.api-sports.io/football/teams/22018.png"
+            "name": "CD Tenerife",
+            "logo": "https://media.api-sports.io/football/teams/1913.png"
           },
           "away": {
-            "name": "Athletic Club",
-            "logo": "https://media.api-sports.io/football/teams/1905.png"
+            "name": "Alavés",
+            "logo": "https://media.api-sports.io/football/teams/17168.png"
           },
-          "kickoff": "2026-12-13T11:00:00Z"
+          "kickoff": "2026-12-16T19:00:00Z"
         },
         {
-          "league": "Liga F",
+          "league": "Women's UCL",
           "home": {
-            "name": "Real Sociedad",
-            "logo": "https://media.api-sports.io/football/teams/1912.png"
+            "name": "Roma",
+            "logo": "https://media.api-sports.io/football/teams/1892.png"
           },
           "away": {
-            "name": "Atlético Madrid",
-            "logo": "https://media.api-sports.io/football/teams/1910.png"
+            "name": "Real Madrid",
+            "logo": "https://media.api-sports.io/football/teams/15224.png"
           },
-          "kickoff": "2026-12-13T11:00:00Z"
+          "kickoff": "2026-12-16T20:00:00Z"
         },
         {
-          "league": "Serie A",
+          "league": "Women's UCL",
           "home": {
-            "name": "Sassuolo",
-            "logo": "https://media.api-sports.io/football/teams/1889.png"
+            "name": "Bayern Munich",
+            "logo": "https://media.api-sports.io/football/teams/1860.png"
           },
           "away": {
-            "name": "Lazio",
-            "logo": "https://media.api-sports.io/football/teams/17369.png"
+            "name": "Barcelona",
+            "logo": "https://media.api-sports.io/football/teams/1918.png"
           },
-          "kickoff": "2026-12-13T11:30:00Z"
-        },
-        {
-          "league": "WSL",
-          "home": {
-            "name": "C Palace",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21037.png"
-          },
-          "away": {
-            "name": "Man City",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19257.png"
-          },
-          "kickoff": "2026-12-13T12:00:00Z"
-        },
-        {
-          "league": "WSL",
-          "home": {
-            "name": "Man Utd",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20061.png"
-          },
-          "away": {
-            "name": "Brighton",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19976.png"
-          },
-          "kickoff": "2026-12-13T12:00:00Z"
-        },
-        {
-          "league": "Frauen-BL",
-          "home": {
-            "name": "Union Berlin",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png"
-          },
-          "away": {
-            "name": "Mainz",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png"
-          },
-          "kickoff": "2026-12-13T13:00:00Z"
-        },
-        {
-          "league": "Serie A",
-          "home": {
-            "name": "Como 1907",
-            "logo": "https://media.api-sports.io/football/teams/27960.png"
-          },
-          "away": {
-            "name": "Parma",
-            "logo": "https://media.api-sports.io/football/teams/19748.png"
-          },
-          "kickoff": "2026-12-13T14:00:00Z"
-        },
-        {
-          "league": "Frauen-BL",
-          "home": {
-            "name": "Freiburg",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png"
-          },
-          "away": {
-            "name": "Wolfsburg",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/138.png"
-          },
-          "kickoff": "2026-12-13T15:00:00Z"
+          "kickoff": "2026-12-16T20:00:00Z"
         }
       ]
     }
