@@ -13,9 +13,9 @@ Rules, per feed in feeds/manifest.json (first match wins):
   6. after the season, kind=league                  -> "Off-season"                  (offseason)
 
 Styles: "live" (status green badge, coral pin), "offseason" (grey) and "final" (gold
-trophy; for a final's date only, set as a highlight's "style" in the manifest, e.g.
+trophy badge, coral pin; for a final's date only, set as a highlight's "style" in the manifest, e.g.
 {"from": "2026-12-20", "until": "2026-12-20", "text": "Final today", "style": "final"}).
-Gold is used for nothing else. The homepage picks each status's shape from "rule"
+Gold is used for nothing else. The homepage picks each badge's shape from "rule" (map pins stay plain dots)
 (see statusShape() in index.html; decided 5 Dec 2026, Figma "Status colours — direction A").
 
 Usage: python3 scripts/build_feed_status.py [--today YYYY-MM-DD]
