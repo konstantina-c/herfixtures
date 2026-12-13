@@ -112,7 +112,7 @@ New ESPN leagues are **config, not code**: add an entry to `feeds/espn_leagues.j
 
 ### Adding or removing a competition: the homepage pieces
 
-What updates **automatically** from the data: the hero subtitle's competition count (it counts the homepage cards), the Scores Strip and its dropdown, card badges, and each map pin's colour (coral in season, grey off-season, from `feed_status.json`).
+What updates **automatically** from the data: the hero subtitle's competition count (it counts the homepage cards), the Scores Strip and its dropdown, each card badge's colour and shape (from `feed_status.json`: one shape per status, picked by `statusShape()` in `index.html`, so status is never colour alone; gold trophy only for a highlight with `"style": "final"`; decided 5 Dec 2026, Figma "Status colours — direction A"; the old green is retired, badges use the `--status-*` tokens), and each map pin's colour (coral in season or on a final day, grey otherwise). The map keeps plain dots, no shapes (decided 5 Dec 2026: icons on the map add cognitive load); the featured pin's ripple runs whether the tour is playing or paused, and stays off under reduced motion.
 
 What needs **one manual step**, done in the same visual PR (Konstantina reviews):
 1. **Card + picker** in `index.html`: the `feed-card` block with `data-feed="<manifest id>"`, a `*_CONFIG` object (teams + crests) and an `open…Modal()` opener.

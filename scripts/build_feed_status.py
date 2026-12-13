@@ -12,6 +12,12 @@ Rules, per feed in feeds/manifest.json (first match wins):
   5. after the season, kind=tournament              -> "Tournament complete"         (offseason)
   6. after the season, kind=league                  -> "Off-season"                  (offseason)
 
+Styles: "live" (status green badge, coral pin), "offseason" (grey) and "final" (gold
+trophy badge, coral pin; for a final's date only, set as a highlight's "style" in the manifest, e.g.
+{"from": "2026-12-20", "until": "2026-12-20", "text": "Final today", "style": "final"}).
+Gold is used for nothing else. The homepage picks each badge's shape from "rule" (map pins stay plain dots)
+(see statusShape() in index.html; decided 5 Dec 2026, Figma "Status colours — direction A").
+
 Usage: python3 scripts/build_feed_status.py [--today YYYY-MM-DD]
 """
 
@@ -26,6 +32,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 MANIFEST = ROOT / "feeds" / "manifest.json"
 OUTPUT = ROOT / "feed_status.json"
+STYLES = {"live", "offseason", "final"}
 
 
 def d(s: str) -> date:
@@ -51,8 +58,11 @@ def status(feed: dict, today: date) -> dict:
     base = {"next_game": nxt.isoformat() if nxt else None, "upcoming_games": len(upcoming)}
 
     for h in feed.get("highlights", []):
+        style = h.get("style", "live")
+        if style not in STYLES:
+            raise SystemExit(f"{feed['id']}: highlight style {style!r} must be one of {sorted(STYLES)}")
         if d(h["from"]) <= today <= d(h["until"]):
-            return {**base, "text": h["text"], "style": h.get("style", "live"), "rule": "highlight"}
+            return {**base, "text": h["text"], "style": style, "rule": "highlight"}
     if today < start:
         first = nxt or start
         return {**base, "text": f"Starts {human(first, first.year != today.year)}", "style": "live", "rule": "before-season"}
