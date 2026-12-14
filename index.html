@@ -1516,6 +1516,8 @@ async function subscribeHer(emailId, leagueId, btn) {
       body: JSON.stringify({ email, league })
     });
     if (res.ok) {
+      // Only "was there a suggestion": the text itself stays in Beehiiv, never in GA4.
+      gtag('event', 'email_signup', { suggested: league ? 'yes' : 'no' });
       btn.textContent = "✓ You're on the list!";
       btn.style.background = 'var(--blue)';
       document.getElementById(emailId).value = '';
@@ -2180,6 +2182,7 @@ const FIBA_CONFIG = {
 
 const FeedModal = (() => {
   let _config = null;
+  let _source = 'card';
 
   const overlay  = () => document.getElementById('feedOverlay');
   const grid     = () => document.getElementById('feedGrid');
@@ -2256,8 +2259,15 @@ const FeedModal = (() => {
   const DEFAULT_SUB   = 'Select one or more — each adds a separate feed to your calendar.';
 
   return {
-    open(config) {
+    // opts.source: where the picker was opened (card, search, map); opts.team: the team
+    // pre-selected ("All teams" for the competition calendar), left out when none is.
+    // Events and parameters: Notion → Knowledge Base → "Measurement plan".
+    open(config, opts = {}) {
       _config = config;
+      _source = opts.source || 'card';
+      const params = { competition: config.gaLabel, source: _source };
+      if (opts.team) params.team = opts.team;
+      gtag('event', 'team_picker_open', params);
       grid().dataset.league = config.leagueSlug;
       document.getElementById('feedTitle').textContent = config.title || DEFAULT_TITLE;
       document.getElementById('feedSub').textContent   = config.sub   || DEFAULT_SUB;
@@ -2269,6 +2279,8 @@ const FeedModal = (() => {
       overlay().classList.add('is-open');
       document.body.style.overflow = 'hidden';
     },
+
+    competition() { return _config ? _config.gaLabel : ''; },
 
     close() {
       const isMobile = window.innerWidth <= 640;
@@ -2295,7 +2307,8 @@ const FeedModal = (() => {
         gtag('event', 'add_to_calendar', {
           competition: _config.gaLabel,
           team: isLeague ? 'All teams' : tile.querySelector('.wnba-tile-name').textContent.trim(),
-          calendar: calendar === 'google' ? 'Google' : 'Apple'
+          calendar: calendar === 'google' ? 'Google' : 'Apple',
+          source: _source
         });
         window.open(url, '_blank');
       });
@@ -2590,7 +2603,10 @@ function fillFilter(data) {
   sel.hidden = n < 2;   // a filter with one choice is noise
   sel.addEventListener('change', () => {
     STRIP.choice = sel.value;
-    gtag('event', 'scores_strip_filter', { competition: sel.value });
+    gtag('event', 'scores_strip_filter', {
+      competition: sel.value === 'all' ? 'All competitions'
+        : window.gaCompetition ? gaCompetition(sel.value) : sel.value
+    });
     render(STRIP.data);
   });
 }
@@ -2733,6 +2749,9 @@ function isActiveStatus(f) { return f.style === 'live' || f.style === 'final'; }
     { id: 'liga-mx-femenil',   cfg: () => LIGA_MX_FEMENIL_CONFIG,  name: 'Liga MX Femenil',               x: 9.79,  y: 43.92 },
     { id: 'a-league-women',    cfg: () => A_LEAGUE_WOMEN_CONFIG,   name: 'A-League Women',                x: 90.64, y: 88.17 },
   ];
+  // The GA4 competition name (the picker config's gaLabel) for a feed id, so the Scores Strip
+  // measures with the same names as the picker. Unknown ids fall back to the id itself.
+  window.gaCompetition = id => { const c = COMPS.find(c => c.id === id); return c ? c.cfg().gaLabel : id; };
   const AWAY_FIRST = new Set(['nwsl', 'wnba', 'ncaa-wbb']);
   // Extra words a visitor might type for a country (search matches these too).
   const COUNTRY_ALIASES = {
@@ -2934,8 +2953,7 @@ function isActiveStatus(f) { return f.style === 'live' || f.style === 'final'; }
   $('mhero-cap-add').onclick = () => {
     const c = examples[idx] && examples[idx].comp;
     if (!c) return;
-    gtag('event', 'hero_caption_add', { competition: c.name });
-    FeedModal.open(c.cfg());
+    FeedModal.open(c.cfg(), { source: 'map' });
   };
   function tick() { clearTimeout(timer); timer = setTimeout(() => { if (running()) show(idx + 1); tick(); }, 4500); }
   function setPaused(p) {
@@ -3088,8 +3106,7 @@ function isActiveStatus(f) { return f.style === 'live' || f.style === 'final'; }
   function choose(it) {
     close();
     input.blur();
-    gtag('event', 'hero_search_select', { competition: it.comp.name, team: it.kind === 'team' ? it.name : '' });
-    FeedModal.open(it.cfg);
+    FeedModal.open(it.cfg, { source: 'search', team: it.kind === 'team' ? it.name : 'All teams' });
     const want = it.kind === 'team' ? it.team.slug : it.cfg.leagueSlug;
     const tile = document.querySelector(`#feedGrid .wnba-tile[data-slug="${want}"]`);
     if (tile && !tile.classList.contains('is-selected')) tile.click();
@@ -3161,7 +3178,7 @@ function copyShareLink(btn) {
   const url = 'https://herfixtures.com/';
   const done = () => {
     btn.textContent = 'Link copied ✓';
-    gtag('event', 'share_copy_link');
+    gtag('event', 'share_copy_link', { competition: FeedModal.competition() });
     setTimeout(() => { btn.textContent = 'Copy link'; }, 2000);
   };
   if (navigator.clipboard && window.isSecureContext) {
