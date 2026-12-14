@@ -1256,11 +1256,8 @@ const FRAUEN_BL_CONFIG = {
   ]
 };
 
-/* Fires GA4 add_to_calendar_team_click, then opens modal pre-selecting that team */
+/* Opens the picker with that team pre-selected (GA4 team_picker_open, source "blog") */
 function addTeamToCalendar(teamName, slug) {
-  if (typeof gtag !== 'undefined') {
-    gtag('event', 'add_to_calendar_team_click', { team_name: teamName });
-  }
   /* Reuse the club's entry from the league config so the scoped modal keeps its
      crest, and leagueSlug stays the league — otherwise the tile is treated as
      "all teams", which mislabels add_to_calendar and the subscribe button. */
@@ -1270,11 +1267,12 @@ function addTeamToCalendar(teamName, slug) {
     leagueSlug: FRAUEN_BL_CONFIG.leagueSlug,
     gaLabel:    FRAUEN_BL_CONFIG.gaLabel,
     teams: [Object.assign({}, team, { _preselect: true })]
-  });
+  }, { team: team.name });
 }
 
 const FeedModal = (() => {
   let _config = null;
+  let _source = 'blog';
   const overlay = () => document.getElementById('feedOverlay');
   const grid    = () => document.getElementById('feedGrid');
   const btnG    = () => document.getElementById('feedBtnGoogle');
@@ -1334,8 +1332,14 @@ const FeedModal = (() => {
   }
 
   return {
-    open(config) {
+    // Every picker on a blog page is measured as source "blog"; opts.team: the team
+    // pre-selected, left out when none is. Events: Notion → Knowledge Base → "Measurement plan".
+    open(config, opts) {
+      opts = opts || {};
       _config = config;
+      var params = { competition: config.gaLabel, source: _source };
+      if (opts.team) params.team = opts.team;
+      if (typeof gtag !== 'undefined') gtag('event', 'team_picker_open', params);
       grid().dataset.league = config.leagueSlug;
       renderTiles(config.teams); updateButtons();
       overlay().classList.remove('is-closing');
@@ -1363,7 +1367,8 @@ const FeedModal = (() => {
           gtag('event', 'add_to_calendar', {
             competition: _config.gaLabel,
             team: isLeague ? 'All teams' : tile.querySelector('.wnba-tile-name').textContent.trim(),
-            calendar: calendar === 'google' ? 'Google' : 'Apple'
+            calendar: calendar === 'google' ? 'Google' : 'Apple',
+            source: _source
           });
         }
         window.open(url, '_blank');
