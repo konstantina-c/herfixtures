@@ -61,11 +61,17 @@ The `api/subscribe.js` endpoint only works when deployed to Vercel (it uses `pro
 `scripts/visual_snapshots.py` takes the same screenshots of production and of a Vercel Preview and puts them side by side. Run it by hand; nothing runs it automatically. It uses Playwright for Python and its Chromium, installed on Konstantina's Mac (not a repo dependency).
 
 ```bash
-python3 scripts/visual_snapshots.py               # production vs a Preview
-python3 scripts/visual_snapshots.py --self-test   # production vs production: checks the method itself
+python3 scripts/visual_snapshots.py --pr 87        # production vs the Preview of PR #87's latest commit
+python3 scripts/visual_snapshots.py --preview URL  # production vs any Preview address (https://….vercel.app)
+python3 scripts/visual_snapshots.py --self-test    # production vs production: checks the method itself
 ```
 
-- **The Preview:** the script asks for the Preview's Vercel share link with hidden input, like a password prompt, and keeps it in memory only. Never pass the link as an argument, put it in a file or paste it in chat: share links don't expire unless revoked (Hobby allows one per account), so treat the link like a password.
+- **Getting into the Preview:** Previews sit behind Vercel's Deployment Protection. The script uses Vercel's **Protection Bypass for Automation** secret, read from `~/.config/herfixtures/vercel_bypass` (permissions 600; the script refuses to run otherwise). It sends the secret only to the Preview's own host, as the `x-vercel-protection-bypass` header plus `x-vercel-set-bypass-cookie`, and never prints it. `--pr` finds the Preview address through `gh` (Vercel reports each deployment to GitHub). Vercel share links are no longer used.
+- **Creating or replacing the secret (Konstantina only; Claude never sees, copies or reads it):** Vercel → herfixtures project → Settings → Deployment Protection → Protection Bypass for Automation → add a secret and copy it. Then run this in Terminal: it writes the clipboard into the file with permissions 600, clears the clipboard, and keeps the secret off the screen and out of shell history:
+  ```bash
+  mkdir -p ~/.config/herfixtures && (umask 077; pbpaste > ~/.config/herfixtures/vercel_bypass) && pbcopy < /dev/null && echo saved
+  ```
+  **If it ever leaks** (pasted in chat, a log, a commit or Notion): regenerate it in the same Vercel setting, which makes the old one stop working, then run the command again. Never put the secret in the repo, a GitHub secret, a log, Notion or chat.
 - **The shots:** widths 375, 768 and 1280 × light and dark × 7 shots (page, search open, UCL picker, Liga F picker, cookie banner, email signup, footer) = 42 per site, 84 per comparison.
 - **Fair comparison:** reduced motion on, clock frozen and `Math.random` seeded the same on both sides, crest images fetched once per run, and both sides get production's `scores.json`, `feed_status.json` and UCL team list (`--live-data` turns that off, for a PR that changes those files).
 - **Clean numbers:** every page starts with `hf_internal=1` and the cookie choice "declined"; nothing is ever clicked on the banner; requests to Google Analytics, Tag Manager, Vercel Analytics and `/api/subscribe` are blocked (the run prints the count and stops if any get through).
