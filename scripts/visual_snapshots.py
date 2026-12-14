@@ -4,13 +4,17 @@
 Run it by hand before every visual PR (the rebuild in particular). Nothing runs
 it automatically.
 
-    python3 scripts/visual_snapshots.py              # production vs a Preview
-    python3 scripts/visual_snapshots.py --self-test  # production vs production
+    python3 scripts/visual_snapshots.py --pr 87       # production vs PR #87's Preview
+    python3 scripts/visual_snapshots.py --preview URL # production vs any Preview address
+    python3 scripts/visual_snapshots.py --self-test   # production vs production
 
-With no option the script asks for the Preview's Vercel share link with hidden
-input (like a password prompt). The link is kept in memory only: it is never
-printed, never written to disk and never passed on the command line, so it does
-not end up in the shell history.
+--pr finds the Preview of the PR's latest commit through gh (Vercel reports
+each deployment to GitHub). Previews sit behind Vercel's Deployment Protection;
+the script gets through with Vercel's "Protection Bypass for Automation"
+secret, read from ~/.config/herfixtures/vercel_bypass (must be readable by its
+owner only, permissions 600). The secret is sent only to the Preview's own
+host, as the x-vercel-protection-bypass header, and is never printed, logged
+or written anywhere else.
 
 What one run takes, for each side: 3 widths (375, 768, 1280) x light and dark x
 7 shots = 42 screenshots:
@@ -47,10 +51,12 @@ python3 -m playwright install chromium). Not a repo dependency.
 """
 import argparse
 import base64
-import getpass
 import html
 import json
+import os
 import shutil
+import stat
+import subprocess
 import sys
 import time
 import urllib.parse
@@ -65,6 +71,7 @@ except ImportError:
 PRODUCTION = "https://herfixtures.com/"
 OUT_ROOT = Path.home() / "HerFixtures-screenshots"
 OUT = OUT_ROOT / "latest"
+BYPASS_FILE = Path.home() / ".config" / "herfixtures" / "vercel_bypass"
 WIDTHS = {375: 812, 768: 1024, 1280: 800}
 THEMES = ("light", "dark")
 SHOTS = ("01-page", "02-search", "03-picker-ucl", "04-picker-liga-f",
@@ -103,6 +110,16 @@ class Run:
         self.images = {}
         self.blocked = 0
         self.leaked = []
+        self.bypass_host = None   # the Preview's host: the only one that gets the secret
+        self._bypass = None
+
+    def extra_headers(self, request):
+        if self._bypass and urllib.parse.urlsplit(request.url).hostname == self.bypass_host:
+            h = dict(request.headers)
+            h["x-vercel-protection-bypass"] = self._bypass
+            h["x-vercel-set-bypass-cookie"] = "true"
+            return h
+        return None
 
     def fetch_frozen_data(self):
         if self.live_data:
@@ -125,13 +142,13 @@ class Run:
             # each request; fetch each once per run so both sides get the same bytes.
             if url not in self.images:
                 try:
-                    r = route.fetch(timeout=20000)
+                    r = route.fetch(timeout=20000, headers=self.extra_headers(route.request))
                     self.images[url] = (r.status, r.body(), r.headers.get("content-type", ""))
                 except Exception:
                     return route.abort()
             status, body, ctype = self.images[url]
             return route.fulfill(status=status, body=body, headers={"Content-Type": ctype})
-        return route.continue_()
+        return route.continue_(headers=self.extra_headers(route.request))
 
     def watch(self, request):
         # Belt and braces: anything analytics-like that got past the block list.
@@ -163,7 +180,7 @@ def shoot_combo(ctx, start, width, theme, folder, now_ms):
 
     page = new_page(ctx, start, theme, True, now_ms)
     if not page.query_selector("#mhero-q"):
-        # e.g. Vercel's login page: the share link didn't grant access.
+        # e.g. Vercel's login page: the bypass secret is missing, wrong or regenerated.
         raise RuntimeError("%s is not the HerFixtures homepage (no search box)" % urllib.parse.urlsplit(start).hostname)
     if page.evaluate("document.documentElement.getAttribute('data-theme')") != theme:
         raise RuntimeError("theme %s did not apply" % theme)
@@ -210,23 +227,13 @@ def shoot_combo(ctx, start, width, theme, folder, now_ms):
     page.close()
 
 
-def shoot_side(browser, run, label, start, folder, now_ms, share_link=None):
+def shoot_side(browser, run, label, start, folder, now_ms):
     folder.mkdir(parents=True)
-    storage = None
-    if share_link:
-        # Open the share link once in a throwaway context to get Vercel's access
-        # cookie, then hand only that cookie (in memory) to each context.
-        ctx = browser.new_context()
-        page = ctx.new_page()
-        page.goto(share_link, wait_until="load", timeout=60000)
-        storage = ctx.storage_state()
-        ctx.close()
     for width, height in WIDTHS.items():
         for theme in THEMES:
             ctx = browser.new_context(viewport={"width": width, "height": height},
                                       device_scale_factor=1, reduced_motion="reduce",
-                                      color_scheme=theme, storage_state=storage,
-                                      service_workers="block")
+                                      color_scheme=theme, service_workers="block")
             ctx.route("**/*", run.route)
             ctx.on("request", run.watch)
             try:
@@ -304,29 +311,57 @@ h1{font-size:20px;margin:0 0 4px}.meta{color:#555;margin:0 0 16px}
     return same, len(rows)
 
 
-def ask_share_link():
-    print("Paste the Preview's Vercel share link (input is hidden), then press Return.")
-    link = getpass.getpass("Share link: ").strip()
-    u = urllib.parse.urlsplit(link)
-    if u.scheme != "https" or not u.hostname or not u.hostname.endswith(".vercel.app"):
-        sys.exit("That doesn't look like a Vercel Preview link (https://….vercel.app/…). Nothing was run.")
-    return link, "https://%s/" % u.hostname
+def read_bypass():
+    """The Protection Bypass for Automation secret. Never printed."""
+    if not BYPASS_FILE.is_file():
+        sys.exit("No bypass secret at %s (see CLAUDE.md, \"Visual comparison\"). Nothing was run." % BYPASS_FILE)
+    mode = stat.S_IMODE(os.stat(BYPASS_FILE).st_mode)
+    if mode & 0o077:
+        sys.exit("%s can be read by others (permissions %o); run: chmod 600 %s. Nothing was run."
+                 % (BYPASS_FILE, mode, BYPASS_FILE))
+    secret = BYPASS_FILE.read_text(encoding="utf-8").strip()
+    if not secret or any(c.isspace() for c in secret):
+        sys.exit("%s should hold the secret alone, on one line. Nothing was run." % BYPASS_FILE)
+    return secret
+
+
+def gh(*args):
+    return subprocess.run(["gh"] + list(args), check=True, capture_output=True, text=True).stdout.strip()
+
+
+def preview_for_pr(number):
+    """Address of the Preview built from the PR's latest commit (Vercel reports it to GitHub)."""
+    sha = gh("pr", "view", str(number), "--json", "headRefOid", "--jq", ".headRefOid")
+    deps = json.loads(gh("api", "repos/{owner}/{repo}/deployments?sha=%s&environment=Preview" % sha))
+    for d in deps:
+        statuses = json.loads(gh("api", "repos/{owner}/{repo}/deployments/%d/statuses" % d["id"]))
+        if statuses and statuses[0]["state"] == "success" and statuses[0].get("environment_url"):
+            return statuses[0]["environment_url"]
+    sys.exit("PR #%s has no finished Preview for its latest commit (%s) yet. Nothing was run." % (number, sha[:8]))
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("--self-test", action="store_true", help="production vs production (checks the method itself)")
+    side = ap.add_mutually_exclusive_group(required=True)
+    side.add_argument("--pr", type=int, help="compare with the Preview of this PR's latest commit")
+    side.add_argument("--preview", help="compare with this Preview address (https://….vercel.app)")
+    side.add_argument("--self-test", action="store_true", help="production vs production (checks the method itself)")
     ap.add_argument("--live-data", action="store_true", help="don't give both sides production's data files")
     args = ap.parse_args()
 
-    share_link = None
+    run = Run(args.live_data)
     if args.self_test:
         right, right_label, right_start = "production-again", "production (2nd run)", PRODUCTION
     else:
-        share_link, right_start = ask_share_link()
-        right, right_label = "preview", "Preview (%s)" % urllib.parse.urlsplit(right_start).hostname
+        url = preview_for_pr(args.pr) if args.pr else args.preview
+        host = urllib.parse.urlsplit(url).hostname or ""
+        if not url.startswith("https://") or not host.endswith(".vercel.app"):
+            sys.exit("Not a Vercel Preview address (https://….vercel.app). Nothing was run.")
+        right_start = "https://%s/" % host
+        run.bypass_host, run._bypass = host, read_bypass()
+        right = "preview"
+        right_label = "Preview of PR #%d (%s)" % (args.pr, host) if args.pr else "Preview (%s)" % host
 
-    run = Run(args.live_data)
     run.fetch_frozen_data()
     now_ms = int(time.time() * 1000)
     tmp = OUT_ROOT / "latest.incoming"
@@ -343,8 +378,8 @@ def main():
             print("Shooting production…")
             shoot_side(browser, run, "production", PRODUCTION, tmp / "production", now_ms)
             print("Shooting %s…" % right_label)
-            shoot_side(browser, run, right, right_start, tmp / right, now_ms, share_link)
-            share_link = None
+            shoot_side(browser, run, right, right_start, tmp / right, now_ms)
+            run._bypass = None
             same, total = compare(browser, tmp, "production", right, "production", right_label, {
                 "when": time.strftime("%Y-%m-%d %H:%M"),
                 "clock": time.strftime("%Y-%m-%d %H:%M:%S", time.localtime(now_ms / 1000)),
