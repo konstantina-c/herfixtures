@@ -56,6 +56,21 @@ python3 -m http.server 8080
 
 The `api/subscribe.js` endpoint only works when deployed to Vercel (it uses `process.env.BEEHIIV_API_KEY`).
 
+## Visual comparison (before every visual PR)
+
+`scripts/visual_snapshots.py` takes the same screenshots of production and of a Vercel Preview and puts them side by side. Run it by hand; nothing runs it automatically. It uses Playwright for Python and its Chromium, installed on Konstantina's Mac (not a repo dependency).
+
+```bash
+python3 scripts/visual_snapshots.py               # production vs a Preview
+python3 scripts/visual_snapshots.py --self-test   # production vs production: checks the method itself
+```
+
+- **The Preview:** the script asks for the Preview's Vercel share link with hidden input, like a password prompt, and keeps it in memory only. Never pass the link as an argument, put it in a file or paste it in chat: share links don't expire unless revoked (Hobby allows one per account), so treat the link like a password.
+- **The shots:** widths 375, 768 and 1280 × light and dark × 7 shots (page, search open, UCL picker, Liga F picker, cookie banner, email signup, footer) = 42 per site, 84 per comparison.
+- **Fair comparison:** reduced motion on, clock frozen and `Math.random` seeded the same on both sides, crest images fetched once per run, and both sides get production's `scores.json`, `feed_status.json` and UCL team list (`--live-data` turns that off, for a PR that changes those files).
+- **Clean numbers:** every page starts with `hf_internal=1` and the cookie choice "declined"; nothing is ever clicked on the banner; requests to Google Analytics, Tag Manager, Vercel Analytics and `/api/subscribe` are blocked (the run prints the count and stops if any get through).
+- **Where the screenshots go:** `~/HerFixtures-screenshots/latest/` only, outside the repo. Each run replaces it, so only one comparison is ever on disk: no dated folders. Open `latest/compare.html` (pairs side by side, differing pixels in red, "Show only differences" filter). Shots that matter go into the PR description.
+
 ## Key design decisions
 
 - **`.ics` files are committed to the repo** — Vercel serves them as static assets. The GitHub Actions bot refreshes and commits them twice a day. This keeps the calendar feeds stable even during API outages.
