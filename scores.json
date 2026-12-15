@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T01:15:29Z",
+  "updated": "2026-12-15T16:20:29Z",
   "version": 2,
   "rules": {
     "results_days": 3,
@@ -80,38 +80,6 @@
             "score": 0
           },
           "winner": "draw"
-        },
-        {
-          "kickoff": "2026-12-12T13:00:00Z",
-          "date": "2026-12-12",
-          "tbc": false,
-          "top": {
-            "name": "Hoffenheim",
-            "logo": "/assets/crests/football/tsg-hoffenheim.png",
-            "score": 5
-          },
-          "bottom": {
-            "name": "Hamburg",
-            "logo": "/assets/crests/football/hamburger-sv.png",
-            "score": 0
-          },
-          "winner": "top"
-        },
-        {
-          "kickoff": "2026-12-12T11:00:00Z",
-          "date": "2026-12-12",
-          "tbc": false,
-          "top": {
-            "name": "Bremen",
-            "logo": "/assets/crests/football/sv-werder-bremen.png",
-            "score": 1
-          },
-          "bottom": {
-            "name": "Frankfurt",
-            "logo": "/assets/crests/football/eintracht-frankfurt.png",
-            "score": 2
-          },
-          "winner": "bottom"
         }
       ],
       "upcoming": [
@@ -227,7 +195,7 @@
           "date": "2026-12-13",
           "tbc": false,
           "top": {
-            "name": "Dux Logroño",
+            "name": "Logroño United",
             "logo": "/assets/crests/football/dux-logrono.png",
             "score": 2
           },
@@ -317,38 +285,6 @@
             "score": 3
           },
           "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-12T15:30:00Z",
-          "date": "2026-12-12",
-          "tbc": false,
-          "top": {
-            "name": "Valencia",
-            "logo": "/assets/crests/football/valencia.png",
-            "score": 1
-          },
-          "bottom": {
-            "name": "Barcelona",
-            "logo": "/assets/crests/football/barcelona.png",
-            "score": 2
-          },
-          "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-12T14:30:00Z",
-          "date": "2026-12-12",
-          "tbc": false,
-          "top": {
-            "name": "Madrid CFF",
-            "logo": "/assets/crests/football/madrid-cff.png",
-            "score": 1
-          },
-          "bottom": {
-            "name": "FC Badalona",
-            "logo": "/assets/crests/football/fc-badalona.png",
-            "score": 1
-          },
-          "winner": "draw"
         }
       ],
       "upcoming": [
@@ -438,22 +374,6 @@
             "score": 1
           },
           "winner": "draw"
-        },
-        {
-          "kickoff": "2026-12-12T12:45:00Z",
-          "date": "2026-12-12",
-          "tbc": false,
-          "top": {
-            "name": "Chelsea",
-            "logo": "/assets/crests/football/chelsea.png",
-            "score": 5
-          },
-          "bottom": {
-            "name": "London City",
-            "logo": "/assets/crests/football/london-city-lionesses.png",
-            "score": 1
-          },
-          "winner": "top"
         }
       ],
       "upcoming": [
@@ -647,8 +567,8 @@
       ],
       "upcoming": [
         {
-          "kickoff": "2026-12-19T16:00:00Z",
-          "date": "2026-12-19",
+          "kickoff": "2026-12-18T20:00:00Z",
+          "date": "2026-12-18",
           "tbc": false,
           "top": {
             "name": "Marseille",
@@ -731,7 +651,7 @@
           "winner": null
         }
       ],
-      "next_date": "2026-12-19"
+      "next_date": "2026-12-18"
     },
     {
       "id": "a-league-women",
@@ -754,38 +674,6 @@
             "score": 3
           },
           "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-12T09:00:00Z",
-          "date": "2026-12-12",
-          "tbc": false,
-          "top": {
-            "name": "Perth Glory",
-            "logo": "/assets/crests/football/perth-glory.png",
-            "score": 0
-          },
-          "bottom": {
-            "name": "Melbourne City",
-            "logo": "/assets/crests/football/melbourne-city.png",
-            "score": 0
-          },
-          "winner": "draw"
-        },
-        {
-          "kickoff": "2026-12-12T06:00:00Z",
-          "date": "2026-12-12",
-          "tbc": false,
-          "top": {
-            "name": "Canberra United",
-            "logo": "/assets/crests/football/canberra-united.svg",
-            "score": 1
-          },
-          "bottom": {
-            "name": "Wellington Phoenix",
-            "logo": "/assets/crests/football/wellington-phoenix.png",
-            "score": 0
-          },
-          "winner": "top"
         }
       ],
       "upcoming": [
@@ -868,6 +756,22 @@
       "short": "Liga MX",
       "sport": "football",
       "results": [
+        {
+          "kickoff": "2026-12-15T01:00:00Z",
+          "date": "2026-12-15",
+          "tbc": false,
+          "top": {
+            "name": "América",
+            "logo": "/assets/crests/football/america.png",
+            "score": 4
+          },
+          "bottom": {
+            "name": "Pumas UNAM",
+            "logo": "/assets/crests/football/pumas-unam.png",
+            "score": 0
+          },
+          "winner": "top"
+        },
         {
           "kickoff": "2026-12-13T01:00:00Z",
           "date": "2026-12-13",
@@ -1035,38 +939,6 @@
             "name": "Como Women",
             "logo": "/assets/crests/football/como-women.png",
             "score": 1
-          },
-          "winner": "top"
-        },
-        {
-          "kickoff": "2026-12-12T14:00:00Z",
-          "date": "2026-12-12",
-          "tbc": false,
-          "top": {
-            "name": "Roma",
-            "logo": "/assets/crests/football/roma.png",
-            "score": 0
-          },
-          "bottom": {
-            "name": "Inter",
-            "logo": "/assets/crests/football/inter.png",
-            "score": 4
-          },
-          "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-12T11:30:00Z",
-          "date": "2026-12-12",
-          "tbc": false,
-          "top": {
-            "name": "AC Milan",
-            "logo": "/assets/crests/football/ac-milan.png",
-            "score": 2
-          },
-          "bottom": {
-            "name": "Fiorentina",
-            "logo": "/assets/crests/football/fiorentina.png",
-            "score": 0
           },
           "winner": "top"
         }
@@ -1623,6 +1495,21 @@
       "slug": "all",
       "postgame": [
         {
+          "league": "Liga MX",
+          "home": {
+            "name": "América",
+            "logo": "/assets/crests/football/america.png",
+            "score": 4
+          },
+          "away": {
+            "name": "Pumas UNAM",
+            "logo": "/assets/crests/football/pumas-unam.png",
+            "score": 0
+          },
+          "winner": "home",
+          "kickoff": "2026-12-15T01:00:00Z"
+        },
+        {
           "league": "Frauen-BL",
           "home": {
             "name": "Leverkusen",
@@ -1700,7 +1587,7 @@
         {
           "league": "Liga F",
           "home": {
-            "name": "Dux Logroño",
+            "name": "Logroño United",
             "logo": "/assets/crests/football/dux-logrono.png",
             "score": 2
           },
@@ -1785,21 +1672,6 @@
             "score": 4
           },
           "winner": "away",
-          "kickoff": "2026-12-13T14:00:00Z"
-        },
-        {
-          "league": "Serie A",
-          "home": {
-            "name": "Como 1907",
-            "logo": "/assets/crests/football/como-1907.png",
-            "score": 1
-          },
-          "away": {
-            "name": "Parma",
-            "logo": "/assets/crests/football/parma.png",
-            "score": 1
-          },
-          "winner": "draw",
           "kickoff": "2026-12-13T14:00:00Z"
         }
       ],
