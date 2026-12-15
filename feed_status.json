@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T21:13:26+00:00",
-  "for_date": "2026-12-13",
+  "generated": "2026-12-15T01:15:29+00:00",
+  "for_date": "2026-12-15",
   "feeds": {
     "euroleague-women": {
       "next_game": "2026-12-16",
@@ -17,22 +17,22 @@
       "rule": "in-season"
     },
     "frauen-bundesliga": {
-      "next_game": "2026-12-13",
-      "upcoming_games": 102,
+      "next_game": "2026-12-18",
+      "upcoming_games": 98,
       "text": "Season in progress",
       "style": "live",
       "rule": "in-season"
     },
     "liga-f": {
-      "next_game": "2026-12-13",
-      "upcoming_games": 134,
+      "next_game": "2026-12-16",
+      "upcoming_games": 129,
       "text": "Season in progress",
       "style": "live",
       "rule": "in-season"
     },
     "wsl": {
-      "next_game": "2026-12-13",
-      "upcoming_games": 102,
+      "next_game": "2026-12-19",
+      "upcoming_games": 98,
       "text": "Season in progress",
       "style": "live",
       "rule": "in-season"
@@ -45,15 +45,15 @@
       "rule": "in-season"
     },
     "a-league-women": {
-      "next_game": "2026-12-13",
-      "upcoming_games": 77,
+      "next_game": "2026-12-19",
+      "upcoming_games": 76,
       "text": "Season in progress",
       "style": "live",
       "rule": "in-season"
     },
     "liga-mx-femenil": {
-      "next_game": "2026-12-13",
-      "upcoming_games": 2,
+      "next_game": "2026-12-15",
+      "upcoming_games": 1,
       "text": "Final 16–20 Dec",
       "style": "live",
       "rule": "highlight"
@@ -66,11 +66,11 @@
       "rule": "in-season"
     },
     "serie-a-women": {
-      "next_game": "2026-12-13",
-      "upcoming_games": 81,
-      "text": "Season in progress",
-      "style": "live",
-      "rule": "in-season"
+      "next_game": "2027-01-16",
+      "upcoming_games": 78,
+      "text": "Back 16 January",
+      "style": "offseason",
+      "rule": "break"
     },
     "nwsl": {
       "next_game": null,
@@ -80,8 +80,8 @@
       "rule": "off-season"
     },
     "ncaa-wbb": {
-      "next_game": "2026-12-13",
-      "upcoming_games": 402,
+      "next_game": "2026-12-15",
+      "upcoming_games": 397,
       "text": "Season in progress",
       "style": "live",
       "rule": "in-season"
