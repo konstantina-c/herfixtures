@@ -13,7 +13,8 @@ Catches mistakes that YAML validation and a local test run don't:
      moves, and the vercel.json rewrites that serve a .ics (the FIBA feed) stay as they are
   6. the site loads no images from other domains (decided Dec 15, 2026): pages, scripts,
      styles and the data files the pages read only use our own files; every crest they
-     name exists and is listed, with its source, in feeds/crests.json
+     name exists and is listed, with its source, in feeds/crests.json; images live only in
+     a named folder (assets/crests/, assets/flags/, assets/map/…), never loose in assets/
 Exit 1 with a list of problems, so scripts/merge_pr.sh refuses the merge.
 """
 
@@ -161,7 +162,10 @@ for f in sorted(set(pages + data)):
     for h in sorted(hosts):
         problems.append(f"{f}: loads an image from {h}; save it in assets/ instead (the site loads no images from other domains)")
     named |= set(re.findall(r"/assets/(?:crests|flags)/[\w./-]+\.(?:png|svg|webp)", text))
-on_disk = {"/" + str(p.relative_to(ROOT)) for d in ("assets/crests", "assets/flags") for p in (ROOT / d).rglob("*.*") if p.name != ".DS_Store"}
+on_disk = {"/" + str(p.relative_to(ROOT)) for d in ("assets/crests", "assets/flags") for p in (ROOT / d).rglob("*.*") if p.name not in (".DS_Store", "SOURCES.md")}
+for p in sorted((ROOT / "assets").glob("*")):
+    if p.suffix.lower() in (".png", ".svg", ".webp", ".jpg", ".jpeg", ".gif", ".avif", ".ico"):
+        problems.append(f"assets/{p.name} is loose in assets/; images live in assets/crests/, assets/flags/ or another named folder")
 for f in sorted(named - on_disk):
     problems.append(f"{f} is used on the site but the file doesn't exist")
 for f in sorted(set(crest_files) - on_disk):
