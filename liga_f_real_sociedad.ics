@@ -10,14 +10,14 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
-SUMMARY:⚽ Dux Logroño @ Real Sociedad (2–0)
+SUMMARY:⚽ Logroño United @ Real Sociedad (2–0)
 DTSTART:20260829T100000Z
 DTEND:20260829T120000Z
-DTSTAMP:20261125T085047Z
+DTSTAMP:20261215T161834Z
 UID:af-liga-f-1573567@herfixtures.com
-DESCRIPTION:Spanish Liga F 2026/27\nDux Logroño at Real Sociedad\nStatus:
-  Match Finished\nVenue: Instalaciones de Zubieta\, Lasarte-Oria\n\nFixture
- s by HerFixtures.com — Women's Sports on Your Calendar
+DESCRIPTION:Spanish Liga F 2026/27\nLogroño United at Real Sociedad\nStat
+ us: Match Finished\nVenue: Instalaciones de Zubieta\, Lasarte-Oria\n\nFixt
+ ures by HerFixtures.com — Women's Sports on Your Calendar
 URL:https://herfixtures.com
 END:VEVENT
 BEGIN:VEVENT
@@ -272,15 +272,15 @@ DESCRIPTION:Spanish Liga F 2026/27\nMadrid CFF at Real Sociedad\nStatus: N
 URL:https://herfixtures.com
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Real Sociedad @ Dux Logroño (time TBC)
+SUMMARY:⚽ Real Sociedad @ Logroño United (time TBC)
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
-DTSTAMP:20261215T011510Z
+DTSTAMP:20261215T161834Z
 UID:af-liga-f-1573748@herfixtures.com
-DESCRIPTION:Spanish Liga F 2026/27\nReal Sociedad at Dux Logroño\nStatus:
-  Not Started\nKick-off time not confirmed yet. Your calendar updates autom
- atically once it is.\n\nFixtures by HerFixtures.com — Women's Sports on 
- Your Calendar
+DESCRIPTION:Spanish Liga F 2026/27\nReal Sociedad at Logroño United\nStat
+ us: Not Started\nKick-off time not confirmed yet. Your calendar updates au
+ tomatically once it is.\n\nFixtures by HerFixtures.com — Women's Sports 
+ on Your Calendar
 URL:https://herfixtures.com
 END:VEVENT
 BEGIN:VEVENT
