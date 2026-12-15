@@ -20,6 +20,7 @@ with Konstantina, Nov 24 2026):
      "away_first"), home team on top everywhere else.
   6. Nothing is invented: a game without a confirmed time is marked "tbc";
      a missing crest stays empty (the page shows the team's initial).
+  7. Crests are always our own files: crests.py swaps each source's address for ours.
 
 Short names + crests: feeds/strip/<league>.json (written by fetch_espn_feeds.py,
 keyed by event UID), else feeds/strip.json "teams" (keyed by .ics team name),
@@ -47,6 +48,9 @@ from pathlib import Path
 from icalendar import Calendar
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+import crests  # noqa: E402
+
 RULES = {
     "results_days": 3, "upcoming_days": 7, "per_league_max": 10,
     "all_results_per_league": 3, "all_upcoming_days": 3, "all_upcoming_per_league": 2, "all_max": 12,
@@ -97,7 +101,8 @@ def load_json(path: Path, default):
 def team(name: str, side: str, uid: str, engine: dict, static: dict) -> dict:
     e = (engine.get(uid) or {}).get(side) or {}
     st = static.get(name) or static.get(e.get("name", "")) or {}
-    return {"name": e.get("name") or st.get("name", name), "logo": e.get("logo") or st.get("logo", "")}
+    return {"name": e.get("name") or st.get("name", name),
+            "logo": crests.local(e.get("logo", ""), name) or crests.local(st.get("logo", ""), name)}
 
 
 def league_games(feed: dict, cfg: dict, now: datetime) -> dict | None:

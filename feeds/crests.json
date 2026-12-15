@@ -1,0 +1,5223 @@
+{
+ "_about": "Every crest and flag the site shows, one file each, served from our own site (decided by Konstantina, 15 Dec 2026). 'source' = where the file came from; 'addresses' = the outside addresses our data sources use for that team, so the feed engine and scripts/build_scores_json.py can swap them for our file (scripts/crests.py). Files are only scaled down (and wide empty margins trimmed), never recoloured or cropped. To swap a crest: replace the file (same name) and update 'source' and 'saved'.",
+ "files": {
+  "/assets/crests/basketball/ncaa-103.png": {
+   "name": "Boston College",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/103.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/103.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/103_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-104.png": {
+   "name": "Boston University",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/104.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/104.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/104_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-107.png": {
+   "name": "Holy Cross",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/107.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/107.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/107_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-108.png": {
+   "name": "Harvard",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/108.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/108.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/108_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-111.png": {
+   "name": "Northeastern",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/111.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/111.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/111_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-112358.png": {
+   "name": "Long Island University",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/112358.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/112358.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/112358_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-113.png": {
+   "name": "Massachusetts",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/113.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/113.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/113_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-116.png": {
+   "name": "Mount St. Mary's",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/116.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/116.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/116_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-119.png": {
+   "name": "Towson",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/119.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/119.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/119_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-12.png": {
+   "name": "Arizona",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/12_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-120.png": {
+   "name": "Maryland",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/120.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/120.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/120_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-127.png": {
+   "name": "Michigan State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/127_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-13.png": {
+   "name": "Cal Poly",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/13.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/13.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/13_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-130.png": {
+   "name": "Michigan",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/130_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-135.png": {
+   "name": "Minnesota",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/135_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-139.png": {
+   "name": "Saint Louis",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/139.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/139.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/139_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-140.png": {
+   "name": "Kansas City",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/140.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/140.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/140_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-142.png": {
+   "name": "Missouri",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/142_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-145.png": {
+   "name": "Ole Miss",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/145_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-147.png": {
+   "name": "Montana State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/147.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/147.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/147_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-149.png": {
+   "name": "Montana",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/149.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/149.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/149_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-150.png": {
+   "name": "Duke",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/150_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-151.png": {
+   "name": "East Carolina",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/151_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-152.png": {
+   "name": "NC State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/152.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/152.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/152_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-153.png": {
+   "name": "North Carolina",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/153_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-154.png": {
+   "name": "Wake Forest",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/154_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-155.png": {
+   "name": "North Dakota",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/155.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/155.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/155_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-156.png": {
+   "name": "Creighton",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/156.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/156.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/156_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-158.png": {
+   "name": "Nebraska",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/158_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-159.png": {
+   "name": "Dartmouth",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/159.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/159.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/159_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-16.png": {
+   "name": "Sacramento State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/16.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/16.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/16_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-160.png": {
+   "name": "New Hampshire",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/160.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/160.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/160_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-161.png": {
+   "name": "Fairleigh Dickinson",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/161.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/161.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/161_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-163.png": {
+   "name": "Princeton",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/163.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/163.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/163_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-164.png": {
+   "name": "Rutgers",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/164_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-166.png": {
+   "name": "New Mexico State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/166.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/166.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/166_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-167.png": {
+   "name": "New Mexico",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/167_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-171.png": {
+   "name": "Columbia",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/171.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/171.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/171_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-172.png": {
+   "name": "Cornell",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/172.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/172.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/172_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-179.png": {
+   "name": "St. Bonaventure",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/179.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/179.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/179_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-183.png": {
+   "name": "Syracuse",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/183_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-189.png": {
+   "name": "Bowling Green",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/189.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/189.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/189_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-193.png": {
+   "name": "Miami (OH)",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/193_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-194.png": {
+   "name": "Ohio State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/194_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-195.png": {
+   "name": "Ohio",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/195.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/195.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/195_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-197.png": {
+   "name": "Oklahoma State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/197.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/197.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/197_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-198.png": {
+   "name": "Oral Roberts",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/198.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/198.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/198_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2.png": {
+   "name": "Auburn",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2000.png": {
+   "name": "Abilene Christian",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2000.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2000.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2000_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2005.png": {
+   "name": "Air Force",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2005_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2006.png": {
+   "name": "Akron",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2006.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2006.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2006_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-201.png": {
+   "name": "Oklahoma",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/201_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2010.png": {
+   "name": "Alabama A&M",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2010.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2010.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2010_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2011.png": {
+   "name": "Alabama State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2011.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2011.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2011_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2016.png": {
+   "name": "Alcorn State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2016.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2016.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2016_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-202.png": {
+   "name": "Tulsa",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/202.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/202.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/202_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2026.png": {
+   "name": "App State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2026.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2026.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2026_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2029.png": {
+   "name": "Arkansas-Pine Bluff",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2029.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2029.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2029_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2031.png": {
+   "name": "Little Rock",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2031.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2031.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2031_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2032.png": {
+   "name": "Arkansas State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2032.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2032.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2032_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-204.png": {
+   "name": "Oregon State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/204_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2046.png": {
+   "name": "Austin Peay",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2046.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2046.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2046_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2050.png": {
+   "name": "Ball State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2050.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2050.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2050_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2057.png": {
+   "name": "Belmont",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2057.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2057.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2057_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2065.png": {
+   "name": "Bethune-Cookman",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2065.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2065.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2065_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2066.png": {
+   "name": "Binghamton",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2066.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2066.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2066_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2083.png": {
+   "name": "Bucknell",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2083.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2083.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2083_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2084.png": {
+   "name": "Buffalo",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2084.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2084.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2084_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2086.png": {
+   "name": "Butler",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2086.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2086.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2086_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2097.png": {
+   "name": "Campbell",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2097.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2097.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2097_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2099.png": {
+   "name": "Canisius",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2099.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2099.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2099_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-21.png": {
+   "name": "San Diego State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/21_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2110.png": {
+   "name": "Central Arkansas",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2110.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2110.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2110_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2115.png": {
+   "name": "Central Connecticut",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2115.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2115.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2115_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2116.png": {
+   "name": "UCF",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2116_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2117.png": {
+   "name": "Central Michigan",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2117_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2127.png": {
+   "name": "Charleston Southern",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2127.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2127.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2127_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-213.png": {
+   "name": "Penn State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/213_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2130.png": {
+   "name": "Chicago State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2130.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2130.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2130_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2132.png": {
+   "name": "Cincinnati",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2132_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2142.png": {
+   "name": "Colgate",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2142.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2142.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2142_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2154.png": {
+   "name": "Coppin State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2154.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2154.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2154_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2166.png": {
+   "name": "Davidson",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2166.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2166.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2166_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2168.png": {
+   "name": "Dayton",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2168.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2168.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2168_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2169.png": {
+   "name": "Delaware State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2169.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2169.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2169_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2172.png": {
+   "name": "Denver",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2172.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2172.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2172_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2174.png": {
+   "name": "Detroit Mercy",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2174.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2174.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2174_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-218.png": {
+   "name": "Temple",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/218.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/218.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/218_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2181.png": {
+   "name": "Drake",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2181.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2181.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2181_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2182.png": {
+   "name": "Drexel",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2182.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2182.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2182_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2184.png": {
+   "name": "Duquesne",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2184.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2184.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2184_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-219.png": {
+   "name": "Pennsylvania",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/219.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/219.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/219_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2193.png": {
+   "name": "East Tennessee State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2193.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2193.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2193_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2197.png": {
+   "name": "Eastern Illinois",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2197.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2197.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2197_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2198.png": {
+   "name": "Eastern Kentucky",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2198.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2198.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2198_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2199.png": {
+   "name": "Eastern Michigan",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2199.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2199.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2199_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-221.png": {
+   "name": "Pittsburgh",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/221_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2210.png": {
+   "name": "Elon",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2210.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2210.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2210_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2217.png": {
+   "name": "Fairfield",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2217.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2217.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2217_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-222.png": {
+   "name": "Villanova",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/222.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/222.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/222_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2226.png": {
+   "name": "Florida Atlantic",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2226.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2226.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2226_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2229.png": {
+   "name": "Florida International",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2229.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2229.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2229_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2230.png": {
+   "name": "Fordham",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2230.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2230.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2230_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2239.png": {
+   "name": "Cal State Fullerton",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2239.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2239.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2239_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2241.png": {
+   "name": "Gardner-Webb",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2241.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2241.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2241_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2244.png": {
+   "name": "George Mason",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2244.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2244.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2244_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2247.png": {
+   "name": "Georgia State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2247.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2247.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2247_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-225.png": {
+   "name": "Brown",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/225.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/225.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/225_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2250.png": {
+   "name": "Gonzaga",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2250.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2250.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2250_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2253.png": {
+   "name": "Grand Canyon",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2253.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2253.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2253_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2261.png": {
+   "name": "Hampton",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2261.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2261.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2261_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-227.png": {
+   "name": "Rhode Island",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/227.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/227.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/227_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2272.png": {
+   "name": "High Point",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2272.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2272.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2272_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2275.png": {
+   "name": "Hofstra",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2275.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2275.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2275_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2277.png": {
+   "name": "Houston Christian",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2277.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2277.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2277_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-228.png": {
+   "name": "Clemson",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/228_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2287.png": {
+   "name": "Illinois State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2287.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2287.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2287_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2294.png": {
+   "name": "Iowa",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2294_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2296.png": {
+   "name": "Jackson State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2296.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2296.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2296_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-23.png": {
+   "name": "San José State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/23.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/23.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/23_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2305.png": {
+   "name": "Kansas",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2305.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2305.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2305_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2306.png": {
+   "name": "Kansas State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2306_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2309.png": {
+   "name": "Kent State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2309.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2309.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2309_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-231.png": {
+   "name": "Furman",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/231.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/231.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/231_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-232.png": {
+   "name": "Charleston",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/232.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/232.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/232_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2320.png": {
+   "name": "Lamar",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2320.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2320.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2320_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2325.png": {
+   "name": "La Salle",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2325.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2325.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2325_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2329.png": {
+   "name": "Lehigh",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2329.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2329.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2329_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-233.png": {
+   "name": "South Dakota",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/233.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/233.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/233_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2330.png": {
+   "name": "Le Moyne",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2330.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2330.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2330_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2335.png": {
+   "name": "Liberty",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2335_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2344.png": {
+   "name": "Longwood",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2344.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2344.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2344_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2348.png": {
+   "name": "Louisiana Tech",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2348_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2349.png": {
+   "name": "UMass Lowell",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2349.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2349.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2349_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-235.png": {
+   "name": "Memphis",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/235_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2350.png": {
+   "name": "Loyola Chicago",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2350.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2350.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2350_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2351.png": {
+   "name": "Loyola Marymount",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2351.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2351.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2351_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2352.png": {
+   "name": "Loyola Maryland",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2352.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2352.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2352_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-236.png": {
+   "name": "Chattanooga",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/236.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/236.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/236_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2363.png": {
+   "name": "Manhattan",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2363.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2363.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2363_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2368.png": {
+   "name": "Marist",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2368.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2368.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2368_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2377.png": {
+   "name": "McNeese",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2377.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2377.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2377_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2378.png": {
+   "name": "UMBC",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2378.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2378.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2378_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2379.png": {
+   "name": "Maryland Eastern Shore",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2379.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2379.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2379_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-238.png": {
+   "name": "Vanderbilt",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/238_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2382.png": {
+   "name": "Mercer",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2382.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2382.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2382_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2385.png": {
+   "name": "Mercyhurst",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2385.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2385.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2385_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-239.png": {
+   "name": "Baylor",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/239_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2390.png": {
+   "name": "Miami",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2390_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2393.png": {
+   "name": "Middle Tennessee",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2393.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2393.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2393_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-24.png": {
+   "name": "Stanford",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/24_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2400.png": {
+   "name": "Mississippi Valley State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2400.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2400.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2400_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2405.png": {
+   "name": "Monmouth",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2405.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2405.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2405_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2413.png": {
+   "name": "Morehead State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2413.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2413.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2413_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2415.png": {
+   "name": "Morgan State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2415.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2415.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2415_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-242.png": {
+   "name": "Rice",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/242.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/242.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/242_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2426.png": {
+   "name": "Navy",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2426.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2426.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2426_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2427.png": {
+   "name": "UNC Asheville",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2427.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2427.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2427_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2428.png": {
+   "name": "North Carolina Central",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2428.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2428.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2428_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2429.png": {
+   "name": "Charlotte",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2429.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2429.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2429_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2430.png": {
+   "name": "UNC Greensboro",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2430.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2430.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2430_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2433.png": {
+   "name": "UL Monroe",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2433.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2433.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2433_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2437.png": {
+   "name": "Omaha",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2437.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2437.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2437_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2439.png": {
+   "name": "UNLV",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2439_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2440.png": {
+   "name": "Nevada",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2440.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2440.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2440_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2441.png": {
+   "name": "New Haven",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2441.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2441.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2441_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2443.png": {
+   "name": "LSU New Orleans",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2443.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2443.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2443_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2447.png": {
+   "name": "Nicholls",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2447.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2447.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2447_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2448.png": {
+   "name": "North Carolina A&T",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2448.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2448.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2448_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2449.png": {
+   "name": "North Dakota State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2449_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-245.png": {
+   "name": "Texas A&M",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/245_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2450.png": {
+   "name": "Norfolk State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2450.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2450.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2450_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2453.png": {
+   "name": "North Alabama",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2453.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2453.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2453_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2454.png": {
+   "name": "North Florida",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2454.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2454.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2454_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2458.png": {
+   "name": "Northern Colorado",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2458.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2458.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2458_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2459.png": {
+   "name": "Northern Illinois",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2459.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2459.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2459_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2460.png": {
+   "name": "Northern Iowa",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2460.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2460.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2460_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2463.png": {
+   "name": "Cal State Northridge",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2463.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2463.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2463_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2464.png": {
+   "name": "Northern Arizona",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2464.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2464.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2464_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2466.png": {
+   "name": "Northwestern State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2466.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2466.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2466_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2473.png": {
+   "name": "Oakland",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2473.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2473.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2473_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-248.png": {
+   "name": "Houston",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/248_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2483.png": {
+   "name": "Oregon",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2483_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-249.png": {
+   "name": "North Texas",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/249_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2492.png": {
+   "name": "Pepperdine",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2492.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2492.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2492_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-25.png": {
+   "name": "California",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/25.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/25.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/25_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-250.png": {
+   "name": "UT Arlington",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/250.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/250.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/250_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2501.png": {
+   "name": "Portland",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2501.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2501.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2501_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2502.png": {
+   "name": "Portland State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2502.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2502.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2502_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2504.png": {
+   "name": "Prairie View A&M",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2504.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2504.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2504_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2506.png": {
+   "name": "Presbyterian",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2506.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2506.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2506_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2507.png": {
+   "name": "Providence",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2507.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2507.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2507_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2509.png": {
+   "name": "Purdue",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2509_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-251.png": {
+   "name": "Texas",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/251_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2511.png": {
+   "name": "Queens University",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2511.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2511.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2511_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2514.png": {
+   "name": "Quinnipiac",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2514.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2514.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2514_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2515.png": {
+   "name": "Radford",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2515.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2515.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2515_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-252.png": {
+   "name": "BYU",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/252_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2520.png": {
+   "name": "Rider",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2520.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2520.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2520_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2523.png": {
+   "name": "Robert Morris",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2523.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2523.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2523_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2529.png": {
+   "name": "Sacred Heart",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2529.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2529.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2529_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-253.png": {
+   "name": "Southern Utah",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/253.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/253.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/253_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2534.png": {
+   "name": "Sam Houston",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2534.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2534.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2534_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2535.png": {
+   "name": "Samford",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2535.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2535.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2535_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2539.png": {
+   "name": "San Francisco",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2539.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2539.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2539_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-254.png": {
+   "name": "Utah",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/254_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2540.png": {
+   "name": "UC Santa Barbara",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2540.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2540.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2540_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2541.png": {
+   "name": "Santa Clara",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2541.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2541.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2541_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2545.png": {
+   "name": "SE Louisiana",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2545.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2545.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2545_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2546.png": {
+   "name": "Southeast Missouri State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2546.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2546.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2546_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2547.png": {
+   "name": "Seattle U",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2547.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2547.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2547_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2550.png": {
+   "name": "Seton Hall",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2550.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2550.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2550_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-256.png": {
+   "name": "James Madison",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/256_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2561.png": {
+   "name": "Siena",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2561.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2561.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2561_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2565.png": {
+   "name": "SIU Edwardsville",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2565.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2565.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2565_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2567.png": {
+   "name": "SMU",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2567_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2569.png": {
+   "name": "South Carolina State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2569.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2569.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2569_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-257.png": {
+   "name": "Richmond",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/257.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/257.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/257_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2571.png": {
+   "name": "South Dakota State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2571.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2571.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2571_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2572.png": {
+   "name": "Southern Miss",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2572.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2572.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2572_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2579.png": {
+   "name": "South Carolina",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2579_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-258.png": {
+   "name": "Virginia",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/258_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2582.png": {
+   "name": "Southern",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2582.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2582.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2582_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-259.png": {
+   "name": "Virginia Tech",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/259_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2599.png": {
+   "name": "St. John's",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2599.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2599.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2599_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-26.png": {
+   "name": "UCLA",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/26_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2603.png": {
+   "name": "Saint Joseph's",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2603.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2603.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2603_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2608.png": {
+   "name": "Saint Mary's",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2608.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2608.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2608_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-261.png": {
+   "name": "Vermont",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/261.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/261.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/261_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2612.png": {
+   "name": "Saint Peter's",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2612.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2612.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2612_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2617.png": {
+   "name": "Stephen F. Austin",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2617.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2617.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2617_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2619.png": {
+   "name": "Stony Brook",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2619.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2619.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2619_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2623.png": {
+   "name": "Missouri State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2623.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2623.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2623_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2627.png": {
+   "name": "Tarleton State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2627.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2627.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2627_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2628.png": {
+   "name": "TCU",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2628.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2628.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2628_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2630.png": {
+   "name": "UT Martin",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2630.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2630.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2630_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2633.png": {
+   "name": "Tennessee",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633_ncw.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2633_ncw.png"
+   ],
+   "note": "the women's teams' own crest (Lady Volunteers)"
+  },
+  "/assets/crests/basketball/ncaa-2634.png": {
+   "name": "Tennessee State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2634.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2634.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2634_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2635.png": {
+   "name": "Tennessee Tech",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2635.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2635.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2635_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2636.png": {
+   "name": "UTSA",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2636_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2638.png": {
+   "name": "UTEP",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2638.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2638.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2638_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-264.png": {
+   "name": "Washington",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/264_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2640.png": {
+   "name": "Texas Southern",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2640.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2640.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2640_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2641.png": {
+   "name": "Texas Tech",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2641_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2649.png": {
+   "name": "Toledo",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2649_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-265.png": {
+   "name": "Washington State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/265.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/265.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/265_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2653.png": {
+   "name": "Troy",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2653.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2653.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2653_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2655.png": {
+   "name": "Tulane",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2655_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2670.png": {
+   "name": "VCU",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2670.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2670.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2670_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2674.png": {
+   "name": "Valparaiso",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2674.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2674.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2674_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2681.png": {
+   "name": "Wagner",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2681.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2681.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2681_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-269.png": {
+   "name": "Marquette",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/269.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/269.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/269_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2692.png": {
+   "name": "Weber State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2692.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2692.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2692_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2697.png": {
+   "name": "West Florida",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2697.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2697.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2697_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2698.png": {
+   "name": "West Georgia",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2698.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2698.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2698_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-27.png": {
+   "name": "UC Riverside",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/27.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/27.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/27_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-270.png": {
+   "name": "Milwaukee",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/270.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/270.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/270_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2710.png": {
+   "name": "Western Illinois",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2710.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2710.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2710_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2711.png": {
+   "name": "Western Michigan",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2711.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2711.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2711_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2717.png": {
+   "name": "Western Carolina",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2717.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2717.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2717_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2724.png": {
+   "name": "Wichita State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2724.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2724.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2724_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2729.png": {
+   "name": "William & Mary",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2729.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2729.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2729_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2737.png": {
+   "name": "Winthrop",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2737.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2737.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2737_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2739.png": {
+   "name": "Green Bay",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2739.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2739.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2739_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2747.png": {
+   "name": "Wofford",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2747.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2747.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2747_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-275.png": {
+   "name": "Wisconsin",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/275_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2750.png": {
+   "name": "Wright State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2750.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2750.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2750_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2751.png": {
+   "name": "Wyoming",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2751_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2752.png": {
+   "name": "Xavier",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2752.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2752.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2752_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2754.png": {
+   "name": "Youngstown State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2754.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2754.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2754_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2755.png": {
+   "name": "Grambling",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2755_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-276.png": {
+   "name": "Marshall",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/276_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-277.png": {
+   "name": "West Virginia",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/277_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2771.png": {
+   "name": "Merrimack",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2771.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2771.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2771_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-278.png": {
+   "name": "Fresno State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/278.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/278.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/278_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-279.png": {
+   "name": "Pacific",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/279.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/279.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/279_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-28.png": {
+   "name": "UC San Diego",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/28.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/28.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/28_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2803.png": {
+   "name": "Bryant",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2803.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2803.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2803_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2815.png": {
+   "name": "Lindenwood",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2815.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2815.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2815_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-282.png": {
+   "name": "Indiana State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/282.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/282.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/282_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2837.png": {
+   "name": "East Texas A&M",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2837.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2837.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2837_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-284.png": {
+   "name": "Stonehill",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/284.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/284.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/284_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2856.png": {
+   "name": "California Baptist",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2856.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2856.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2856_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2870.png": {
+   "name": "Purdue Fort Wayne",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2870.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2870.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2870_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-288.png": {
+   "name": "Lipscomb",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/288.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/288.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/288_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2885.png": {
+   "name": "NJIT",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2885.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2885.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2885_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-290.png": {
+   "name": "Georgia Southern",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/290_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2900.png": {
+   "name": "St. Thomas",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2900.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2900.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2900_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2908.png": {
+   "name": "South Carolina Upstate",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2908.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2908.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2908_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2916.png": {
+   "name": "Incarnate Word",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2916.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2916.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2916_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-292.png": {
+   "name": "UT Rio Grande Valley",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/292.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/292.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/292_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-2934.png": {
+   "name": "Cal State Bakersfield",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/2934.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2934.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2934_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-294.png": {
+   "name": "Jacksonville",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/294.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/294.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/294_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-295.png": {
+   "name": "Old Dominion",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/295.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/295.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/295_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-299.png": {
+   "name": "Long Beach State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/299.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/299.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/299_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-30.png": {
+   "name": "USC",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/30_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-300.png": {
+   "name": "UC Irvine",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/300.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/300.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/300_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-301.png": {
+   "name": "San Diego",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/301.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/301.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/301_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-302.png": {
+   "name": "UC Davis",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/302.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/302.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/302_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-304.png": {
+   "name": "Idaho State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/304.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/304.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/304_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-305.png": {
+   "name": "DePaul",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/305.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/305.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/305_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-3084.png": {
+   "name": "Utah Valley",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/3084.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/3084.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/3084_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-309.png": {
+   "name": "Louisiana",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/309_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-3101.png": {
+   "name": "Utah Tech",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/3101.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/3101.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/3101_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-311.png": {
+   "name": "Maine",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/311.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/311.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/311_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-314.png": {
+   "name": "Iona",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/314.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/314.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/314_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-315.png": {
+   "name": "Niagara",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/315.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/315.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/315_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-322.png": {
+   "name": "Lafayette",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/322.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/322.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/322_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-324.png": {
+   "name": "Coastal Carolina",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/324.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/324.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/324_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-325.png": {
+   "name": "Cleveland State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/325.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/325.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/325_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-326.png": {
+   "name": "Texas State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/326_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-328.png": {
+   "name": "Utah State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/328.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/328.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/328_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-331.png": {
+   "name": "Eastern Washington",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/331.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/331.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/331_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-333.png": {
+   "name": "Alabama",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/333_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-338.png": {
+   "name": "Kennesaw State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/338_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-339.png": {
+   "name": "Evansville",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/339.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/339.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/339_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-344.png": {
+   "name": "Mississippi State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/344.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/344.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/344_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-349.png": {
+   "name": "Army",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/349_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-350.png": {
+   "name": "UNC Wilmington",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/350.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/350.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/350_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-356.png": {
+   "name": "Illinois",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/356_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-357.png": {
+   "name": "Texas A&M-Corpus Christi",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/357.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/357.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/357_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-36.png": {
+   "name": "Colorado State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/36.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/36.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/36_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-38.png": {
+   "name": "Colorado",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/38.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/38.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/38_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-399.png": {
+   "name": "UAlbany",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/399.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/399.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/399_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-41.png": {
+   "name": "UConn",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/41_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-43.png": {
+   "name": "Yale",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/43.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/43.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/43_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-44.png": {
+   "name": "American University",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/44.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/44.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/44_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-45.png": {
+   "name": "George Washington",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/45.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/45.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/45_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-46.png": {
+   "name": "Georgetown",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/46.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/46.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/46_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-47.png": {
+   "name": "Howard",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/47.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/47.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/47_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-48.png": {
+   "name": "Delaware",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/48.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/48.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/48_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-5.png": {
+   "name": "UAB",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/5_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-50.png": {
+   "name": "Florida A&M",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/50.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/50.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/50_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-52.png": {
+   "name": "Florida State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/52.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/52.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/52_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-526.png": {
+   "name": "Florida Gulf Coast",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/526.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/526.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/526_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-55.png": {
+   "name": "Jacksonville State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/55_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-56.png": {
+   "name": "Stetson",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/56.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/56.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/56_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-57.png": {
+   "name": "Florida",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/57_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-58.png": {
+   "name": "South Florida",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/58.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/58.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/58_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-59.png": {
+   "name": "Georgia Tech",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/59_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-6.png": {
+   "name": "South Alabama",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/6_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-61.png": {
+   "name": "Georgia",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/61_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-62.png": {
+   "name": "Hawai'i",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/62.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/62.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/62_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-66.png": {
+   "name": "Iowa State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/66.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/66.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/66_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-68.png": {
+   "name": "Boise State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/68_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-70.png": {
+   "name": "Idaho",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/70.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/70.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/70_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-71.png": {
+   "name": "Bradley",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/71.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/71.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/71_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-77.png": {
+   "name": "Northwestern",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/77_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-79.png": {
+   "name": "Southern Illinois",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/79.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/79.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/79_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-8.png": {
+   "name": "Arkansas",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/8.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/8.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/8_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-82.png": {
+   "name": "UIC",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/82.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/82.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/82_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-84.png": {
+   "name": "Indiana",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/84_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-85.png": {
+   "name": "IU Indianapolis",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/85.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/85.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/85_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-87.png": {
+   "name": "Notre Dame",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/87_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-88.png": {
+   "name": "Southern Indiana",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/88.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/88.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/88_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-9.png": {
+   "name": "Arizona State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/9_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-91.png": {
+   "name": "Bellarmine",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/91.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/91.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/91_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-93.png": {
+   "name": "Murray State",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/93.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/93.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/93_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-94.png": {
+   "name": "Northern Kentucky",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/94.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/94.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/94_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-96.png": {
+   "name": "Kentucky",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/96_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-97.png": {
+   "name": "Louisville",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/97_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-98.png": {
+   "name": "Western Kentucky",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/98.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/98.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/98_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/ncaa-99.png": {
+   "name": "LSU",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/99_ncw.png"
+   ]
+  },
+  "/assets/crests/basketball/wnba-11.png": {
+   "name": "Phoenix Mercury",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/wnba/500/11.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/wnba/500/11.png"
+   ]
+  },
+  "/assets/crests/basketball/wnba-14.png": {
+   "name": "Seattle Storm",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/wnba/500/14.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/wnba/500/14.png"
+   ]
+  },
+  "/assets/crests/basketball/wnba-16.png": {
+   "name": "Washington Mystics",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/wnba/500/16.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/wnba/500/16.png"
+   ]
+  },
+  "/assets/crests/basketball/wnba-17.png": {
+   "name": "Las Vegas Aces",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/wnba/500/17.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/wnba/500/17.png"
+   ]
+  },
+  "/assets/crests/basketball/wnba-18.png": {
+   "name": "Connecticut Sun",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/wnba/500/18.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/wnba/500/18.png"
+   ]
+  },
+  "/assets/crests/basketball/wnba-19.png": {
+   "name": "Chicago Sky",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/wnba/500/19.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/wnba/500/19.png"
+   ]
+  },
+  "/assets/crests/basketball/wnba-20.png": {
+   "name": "Atlanta Dream",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/wnba/500/20.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/wnba/500/20.png"
+   ]
+  },
+  "/assets/crests/basketball/wnba-3.png": {
+   "name": "Dallas Wings",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/wnba/500/3.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/wnba/500/3.png"
+   ]
+  },
+  "/assets/crests/basketball/wnba-5.png": {
+   "name": "Indiana Fever",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/wnba/500/5.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/wnba/500/5.png"
+   ]
+  },
+  "/assets/crests/basketball/wnba-6.png": {
+   "name": "LA Sparks",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/wnba/500/6.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/wnba/500/6.png"
+   ]
+  },
+  "/assets/crests/basketball/wnba-8.png": {
+   "name": "Minnesota Lynx",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/wnba/500/8.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/wnba/500/8.png"
+   ]
+  },
+  "/assets/crests/basketball/wnba-9.png": {
+   "name": "NY Liberty",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/wnba/500/9.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/wnba/500/9.png"
+   ]
+  },
+  "/assets/crests/basketball/wnba-gs.png": {
+   "name": "GS Valkyries",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/wnba/500/gs.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/wnba/500/gs.png"
+   ]
+  },
+  "/assets/crests/basketball/wnba-league.png": {
+   "name": "WNBA (league logo)",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/leagues/500/wnba.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/leagues/500/wnba.png"
+   ]
+  },
+  "/assets/crests/basketball/wnba-por.png": {
+   "name": "Portland Fire",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/wnba/500/por.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/wnba/500/por.png"
+   ]
+  },
+  "/assets/crests/basketball/wnba-tor.png": {
+   "name": "Toronto Tempo",
+   "from": "ESPN",
+   "source": "https://a.espncdn.com/i/teamlogos/wnba/500/tor.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/wnba/500/tor.png"
+   ]
+  },
+  "/assets/crests/football/1-fc-koln.png": {
+   "name": "1. FC Köln",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/192.png",
+   "note": "API-Football's men's-team entry",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+    "https://media.api-sports.io/football/teams/192.png"
+   ]
+  },
+  "/assets/crests/football/1-fc-nurnberg.png": {
+   "name": "1. FC Nürnberg",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/171.png",
+   "note": "API-Football's men's-team entry",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/269.png",
+    "https://media.api-sports.io/football/teams/171.png"
+   ]
+  },
+  "/assets/crests/football/1-fsv-mainz-05.png": {
+   "name": "1. FSV Mainz 05",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/164.png",
+   "note": "API-Football's men's-team entry",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+    "https://media.api-sports.io/football/teams/164.png"
+   ]
+  },
+  "/assets/crests/football/ac-milan.png": {
+   "name": "AC Milan",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1893.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://media.api-sports.io/football/teams/1893.png"
+   ]
+  },
+  "/assets/crests/football/adelaide-united.png": {
+   "name": "Adelaide United",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1972.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/20286.png",
+    "https://media.api-sports.io/football/teams/1972.png"
+   ]
+  },
+  "/assets/crests/football/ado-den-haag.png": {
+   "name": "ADO Den Haag",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1894.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
+    "https://media.api-sports.io/football/teams/1894.png"
+   ]
+  },
+  "/assets/crests/football/ajax.png": {
+   "name": "Ajax",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/194.png",
+   "note": "API-Football's men's-team entry (women's entry has no or an old crest)",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+    "https://media.api-sports.io/football/teams/1898.png"
+   ]
+  },
+  "/assets/crests/football/alaves.png": {
+   "name": "Alavés",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/17168.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/21378.png",
+    "https://media.api-sports.io/football/teams/17168.png"
+   ]
+  },
+  "/assets/crests/football/america.png": {
+   "name": "América",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/14868.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/22415.png",
+    "https://media.api-sports.io/football/teams/14868.png"
+   ]
+  },
+  "/assets/crests/football/angel-city-fc.png": {
+   "name": "Angel City FC",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/18450.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/21422.png",
+    "https://media.api-sports.io/football/teams/18450.png"
+   ]
+  },
+  "/assets/crests/football/arsenal.png": {
+   "name": "Arsenal",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1850.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/19973.png",
+    "https://media.api-sports.io/football/teams/1850.png"
+   ]
+  },
+  "/assets/crests/football/aston-villa.png": {
+   "name": "Aston Villa",
+   "from": "club's own website",
+   "source": "https://images.gc.avfcservices.co.uk/fit-in/350x350/95f571e0-9729-11f1-abe3-bbb7535ab5e7.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/20707.png",
+    "https://media.api-sports.io/football/teams/14219.png"
+   ]
+  },
+  "/assets/crests/football/athletic-club.png": {
+   "name": "Athletic Club",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1905.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/21372.png",
+    "https://media.api-sports.io/football/teams/1905.png"
+   ]
+  },
+  "/assets/crests/football/atlante.png": {
+   "name": "Atlante",
+   "from": "club's own website",
+   "source": "https://atlantefutbol.com/atlantefclogo.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/133989.png",
+    "https://media.api-sports.io/football/teams/28036.png"
+   ]
+  },
+  "/assets/crests/football/atlas.png": {
+   "name": "Atlas",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/14873.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/216.png",
+    "https://media.api-sports.io/football/teams/14873.png"
+   ]
+  },
+  "/assets/crests/football/atletico-de-san-luis.png": {
+   "name": "Atlético de San Luis",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/14874.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/15720.png",
+    "https://media.api-sports.io/football/teams/14874.png"
+   ]
+  },
+  "/assets/crests/football/atletico-madrid.png": {
+   "name": "Atlético Madrid",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1910.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/20093.png",
+    "https://media.api-sports.io/football/teams/1910.png"
+   ]
+  },
+  "/assets/crests/football/austria-vienna.png": {
+   "name": "Austria Vienna",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/17575.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://media.api-sports.io/football/teams/17575.png"
+   ]
+  },
+  "/assets/crests/football/az.png": {
+   "name": "AZ",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/201.png",
+   "note": "API-Football's men's-team entry (women's entry has no or an old crest)",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
+    "https://media.api-sports.io/football/teams/21939.png"
+   ]
+  },
+  "/assets/crests/football/barcelona.png": {
+   "name": "Barcelona",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1918.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/20091.png",
+    "https://media.api-sports.io/football/teams/1918.png"
+   ]
+  },
+  "/assets/crests/football/bay-fc.png": {
+   "name": "Bay FC",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/22943.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/22187.png",
+    "https://media.api-sports.io/football/teams/22943.png"
+   ]
+  },
+  "/assets/crests/football/bayer-leverkusen.png": {
+   "name": "Bayer Leverkusen",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/168.png",
+   "note": "API-Football's men's-team entry",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+    "https://media.api-sports.io/football/teams/168.png"
+   ]
+  },
+  "/assets/crests/football/bayern-munich.png": {
+   "name": "Bayern München",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/157.png",
+   "note": "API-Football's men's-team entry",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+    "https://media.api-sports.io/football/teams/157.png",
+    "https://media.api-sports.io/football/teams/1860.png"
+   ]
+  },
+  "/assets/crests/football/benfica.png": {
+   "name": "Benfica",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/15495.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://media.api-sports.io/football/teams/15495.png"
+   ]
+  },
+  "/assets/crests/football/birmingham-city.png": {
+   "name": "Birmingham City",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1845.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/19968.png",
+    "https://media.api-sports.io/football/teams/1845.png"
+   ]
+  },
+  "/assets/crests/football/bk-hacken.png": {
+   "name": "BK Häcken",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/16483.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://media.api-sports.io/football/teams/16483.png"
+   ]
+  },
+  "/assets/crests/football/boston-legacy-fc.png": {
+   "name": "Boston Legacy FC",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/27377.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/131562.png",
+    "https://media.api-sports.io/football/teams/27377.png"
+   ]
+  },
+  "/assets/crests/football/brighton.png": {
+   "name": "Brighton",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1857.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/19976.png",
+    "https://media.api-sports.io/football/teams/1857.png"
+   ]
+  },
+  "/assets/crests/football/brisbane-roar.png": {
+   "name": "Brisbane Roar",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1973.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/20281.png",
+    "https://media.api-sports.io/football/teams/1973.png"
+   ]
+  },
+  "/assets/crests/football/canberra-united.svg": {
+   "name": "Canberra United",
+   "from": "club's own website",
+   "source": "https://canberraunited.com.au/wp-content/themes/keepup-club/source/images/logos/teamcode/CBR.svg",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/20288.png",
+    "https://media.api-sports.io/football/teams/1970.png"
+   ]
+  },
+  "/assets/crests/football/cd-tenerife.png": {
+   "name": "CD Tenerife",
+   "from": "club's own website",
+   "source": "https://cdn.cookielaw.org/logos/37785c04-4910-42d6-90e8-b7dd32491fe9/ac5cae68-2f6e-4635-8eac-55facb7da339/439dc45a-221d-47ae-9f0f-def135bbe132/EscudoCDT.2023.Mail.Peq.png",
+   "note": "shown on clubdeportivotenerife.es (cookie window)",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/131393.png",
+    "https://media.api-sports.io/football/teams/1913.png"
+   ]
+  },
+  "/assets/crests/football/central-coast-mariners.png": {
+   "name": "Central Coast Mariners",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/22292.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/5325.png",
+    "https://media.api-sports.io/football/teams/22292.png"
+   ]
+  },
+  "/assets/crests/football/charlton-athletic.png": {
+   "name": "Charlton Athletic",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/15402.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/21035.png",
+    "https://media.api-sports.io/football/teams/15402.png"
+   ]
+  },
+  "/assets/crests/football/chelsea.png": {
+   "name": "Chelsea",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1853.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/19970.png",
+    "https://media.api-sports.io/football/teams/1853.png"
+   ]
+  },
+  "/assets/crests/football/chicago-stars-fc.png": {
+   "name": "Chicago Stars FC",
+   "from": "club's own website",
+   "source": "https://chicagostars.com/assets/2025/01/ChicagoStars_Shield_LightOutline_RGB_500.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/15360.png",
+    "https://media.api-sports.io/football/teams/2997.png"
+   ]
+  },
+  "/assets/crests/football/como-1907.png": {
+   "name": "Como 1907",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/27960.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://media.api-sports.io/football/teams/27960.png"
+   ]
+  },
+  "/assets/crests/football/como-women.png": {
+   "name": "Como Women",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/19747.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://media.api-sports.io/football/teams/19747.png"
+   ]
+  },
+  "/assets/crests/football/cruz-azul.png": {
+   "name": "Cruz Azul",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/14875.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/133982.png",
+    "https://media.api-sports.io/football/teams/14875.png"
+   ]
+  },
+  "/assets/crests/football/crystal-palace.png": {
+   "name": "Crystal Palace",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/15409.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/21037.png",
+    "https://media.api-sports.io/football/teams/15409.png"
+   ]
+  },
+  "/assets/crests/football/de-graafschap.png": {
+   "name": "De Graafschap",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/27907.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/144.png",
+    "https://media.api-sports.io/football/teams/27907.png"
+   ]
+  },
+  "/assets/crests/football/denver-summit-fc.png": {
+   "name": "Denver Summit FC",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/27378.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/131563.png",
+    "https://media.api-sports.io/football/teams/27378.png"
+   ]
+  },
+  "/assets/crests/football/deportivo.png": {
+   "name": "Deportivo",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/6376.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/21145.png",
+    "https://media.api-sports.io/football/teams/6376.png"
+   ]
+  },
+  "/assets/crests/football/dux-logrono.png": {
+   "name": "Dux Logroño",
+   "from": "club's own website",
+   "source": "https://www.logronounited.com/icon.png",
+   "note": "the club is called Logroño United since July 2026",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/21175.png",
+    "https://media.api-sports.io/football/teams/1923.png"
+   ]
+  },
+  "/assets/crests/football/eibar.png": {
+   "name": "Eibar",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/15225.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/21376.png",
+    "https://media.api-sports.io/football/teams/15225.png"
+   ]
+  },
+  "/assets/crests/football/eintracht-frankfurt.png": {
+   "name": "Eintracht Frankfurt",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/169.png",
+   "note": "API-Football's men's-team entry",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+    "https://media.api-sports.io/football/teams/169.png"
+   ]
+  },
+  "/assets/crests/football/espanyol.png": {
+   "name": "Espanyol",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1919.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/21154.png",
+    "https://media.api-sports.io/football/teams/1919.png"
+   ]
+  },
+  "/assets/crests/football/everton.png": {
+   "name": "Everton",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1855.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/19972.png",
+    "https://media.api-sports.io/football/teams/1855.png"
+   ]
+  },
+  "/assets/crests/football/fc-badalona.png": {
+   "name": "FC Badalona",
+   "from": "club's own website",
+   "source": "https://shop.fcbadalonawomen.com/cdn/shop/files/badalona_fav.png",
+   "note": "the club's own shop",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/21149.png",
+    "https://media.api-sports.io/football/teams/19896.png"
+   ]
+  },
+  "/assets/crests/football/fc-fleury-91.png": {
+   "name": "FC Fleury 91",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1677.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/21637.png",
+    "https://media.api-sports.io/football/teams/1677.png"
+   ]
+  },
+  "/assets/crests/football/fc-juarez.png": {
+   "name": "FC Juárez",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/14869.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/133984.png",
+    "https://media.api-sports.io/football/teams/14869.png"
+   ]
+  },
+  "/assets/crests/football/fc-twente.png": {
+   "name": "FC Twente",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1899.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
+    "https://media.api-sports.io/football/teams/1899.png"
+   ]
+  },
+  "/assets/crests/football/fc-utrecht.svg": {
+   "name": "FC Utrecht",
+   "from": "club's own website",
+   "source": "https://fcutrecht.nl/assets/toolkit/images/logo-fcu.svg",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
+    "https://media.api-sports.io/football/teams/21940.png"
+   ]
+  },
+  "/assets/crests/football/feyenoord.png": {
+   "name": "Feyenoord",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/16853.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+    "https://media.api-sports.io/football/teams/16853.png"
+   ]
+  },
+  "/assets/crests/football/fiorentina.png": {
+   "name": "Fiorentina",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1880.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://media.api-sports.io/football/teams/1880.png"
+   ]
+  },
+  "/assets/crests/football/gotham-fc.png": {
+   "name": "Gotham FC",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/3003.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/15364.png",
+    "https://media.api-sports.io/football/teams/3003.png"
+   ]
+  },
+  "/assets/crests/football/granada.png": {
+   "name": "Granada",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/22018.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/21140.png",
+    "https://media.api-sports.io/football/teams/22018.png"
+   ]
+  },
+  "/assets/crests/football/guadalajara.png": {
+   "name": "Guadalajara",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/14876.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/22416.png",
+    "https://media.api-sports.io/football/teams/14876.png"
+   ]
+  },
+  "/assets/crests/football/hamburger-sv.png": {
+   "name": "Hamburger SV",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/175.png",
+   "note": "API-Football's men's-team entry",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+    "https://media.api-sports.io/football/teams/175.png"
+   ]
+  },
+  "/assets/crests/football/hb-koge.png": {
+   "name": "HB Køge",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/13982.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://media.api-sports.io/football/teams/13982.png"
+   ]
+  },
+  "/assets/crests/football/heerenveen.png": {
+   "name": "Heerenveen",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1897.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
+    "https://media.api-sports.io/football/teams/1897.png"
+   ]
+  },
+  "/assets/crests/football/houston-dash.png": {
+   "name": "Houston Dash",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/2998.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/17346.png",
+    "https://media.api-sports.io/football/teams/2998.png"
+   ]
+  },
+  "/assets/crests/football/inter.png": {
+   "name": "Inter",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/7533.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://media.api-sports.io/football/teams/7533.png"
+   ]
+  },
+  "/assets/crests/football/juventus.png": {
+   "name": "Juventus",
+   "from": "club's own website",
+   "source": "https://www.juventus.com/images/image/upload/f_auto/dev/assets/icons/128x128",
+   "note": "API-Football only has a white version, unreadable in light mode",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://media.api-sports.io/football/teams/1886.png"
+   ]
+  },
+  "/assets/crests/football/kansas-city-current.png": {
+   "name": "Kansas City Current",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/16487.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/20907.png",
+    "https://media.api-sports.io/football/teams/16487.png"
+   ]
+  },
+  "/assets/crests/football/lazio.png": {
+   "name": "Lazio",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/17369.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://media.api-sports.io/football/teams/17369.png"
+   ]
+  },
+  "/assets/crests/football/le-havre.png": {
+   "name": "Le Havre",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/14006.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/21635.png",
+    "https://media.api-sports.io/football/teams/14006.png"
+   ]
+  },
+  "/assets/crests/football/lens.png": {
+   "name": "Lens",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/26234.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+    "https://media.api-sports.io/football/teams/26234.png"
+   ]
+  },
+  "/assets/crests/football/leon.png": {
+   "name": "León",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/14877.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/133986.png",
+    "https://media.api-sports.io/football/teams/14877.png"
+   ]
+  },
+  "/assets/crests/football/liverpool.png": {
+   "name": "Liverpool",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1847.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/19971.png",
+    "https://media.api-sports.io/football/teams/1847.png"
+   ]
+  },
+  "/assets/crests/football/london-city-lionesses.png": {
+   "name": "London City Lionesses",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/15406.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/21053.png",
+    "https://media.api-sports.io/football/teams/15406.png"
+   ]
+  },
+  "/assets/crests/football/madrid-cff.png": {
+   "name": "Madrid CFF",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1921.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/21425.png",
+    "https://media.api-sports.io/football/teams/1921.png"
+   ]
+  },
+  "/assets/crests/football/manchester-city.png": {
+   "name": "Manchester City",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1854.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/19257.png",
+    "https://media.api-sports.io/football/teams/1854.png"
+   ]
+  },
+  "/assets/crests/football/manchester-united.png": {
+   "name": "Manchester United",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/4898.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/20061.png",
+    "https://media.api-sports.io/football/teams/4898.png"
+   ]
+  },
+  "/assets/crests/football/marseille.png": {
+   "name": "Marseille",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1673.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+    "https://media.api-sports.io/football/teams/1673.png"
+   ]
+  },
+  "/assets/crests/football/melbourne-city.png": {
+   "name": "Melbourne City",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1971.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/20280.png",
+    "https://media.api-sports.io/football/teams/1971.png"
+   ]
+  },
+  "/assets/crests/football/melbourne-victory.png": {
+   "name": "Melbourne Victory",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1976.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/20284.png",
+    "https://media.api-sports.io/football/teams/1976.png"
+   ]
+  },
+  "/assets/crests/football/monterrey.png": {
+   "name": "Monterrey",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/14879.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/21537.png",
+    "https://media.api-sports.io/football/teams/14879.png"
+   ]
+  },
+  "/assets/crests/football/montpellier.png": {
+   "name": "Montpellier",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1675.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/21638.png",
+    "https://media.api-sports.io/football/teams/1675.png"
+   ]
+  },
+  "/assets/crests/football/nantes.png": {
+   "name": "Nantes",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/24513.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/165.png",
+    "https://media.api-sports.io/football/teams/24513.png"
+   ]
+  },
+  "/assets/crests/football/napoli.png": {
+   "name": "Napoli",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/14432.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://media.api-sports.io/football/teams/14432.png"
+   ]
+  },
+  "/assets/crests/football/nc-courage.png": {
+   "name": "NC Courage",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/2999.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/15366.png",
+    "https://media.api-sports.io/football/teams/2999.png"
+   ]
+  },
+  "/assets/crests/football/necaxa.png": {
+   "name": "Necaxa",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/14880.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/229.png",
+    "https://media.api-sports.io/football/teams/14880.png"
+   ]
+  },
+  "/assets/crests/football/newcastle-jets.png": {
+   "name": "Newcastle Jets",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1975.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/20287.png",
+    "https://media.api-sports.io/football/teams/1975.png"
+   ]
+  },
+  "/assets/crests/football/nwsl-league.png": {
+   "name": "NWSL (league logo)",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/leagues/254.png",
+   "saved": "2026-12-15",
+   "addresses": []
+  },
+  "/assets/crests/football/oh-leuven.png": {
+   "name": "OH Leuven",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1790.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://media.api-sports.io/football/teams/1790.png"
+   ]
+  },
+  "/assets/crests/football/ol-lyonnes.png": {
+   "name": "OL Lyonnes",
+   "from": "club's own website",
+   "source": "https://www.ol-lyonnes.com/wp-content/themes/ol-lyonnes/assets/img/ollyonnes.webp",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/19256.png",
+    "https://media.api-sports.io/football/teams/1674.png"
+   ]
+  },
+  "/assets/crests/football/orlando-pride.png": {
+   "name": "Orlando Pride",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/3000.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/18206.png",
+    "https://media.api-sports.io/football/teams/3000.png"
+   ]
+  },
+  "/assets/crests/football/pachuca.svg": {
+   "name": "Pachuca",
+   "from": "club's own website",
+   "source": "https://tuzos.com.mx/wp-content/uploads/2025/12/PACHUCA-SE.svg",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/22414.png",
+    "https://media.api-sports.io/football/teams/14881.png"
+   ]
+  },
+  "/assets/crests/football/paris-fc.png": {
+   "name": "Paris FC",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1676.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/21640.png",
+    "https://media.api-sports.io/football/teams/1676.png"
+   ]
+  },
+  "/assets/crests/football/paris-saint-germain.png": {
+   "name": "Paris Saint-Germain",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1667.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/19258.png",
+    "https://media.api-sports.io/football/teams/1667.png"
+   ]
+  },
+  "/assets/crests/football/parma.png": {
+   "name": "Parma",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/19748.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://media.api-sports.io/football/teams/19748.png"
+   ]
+  },
+  "/assets/crests/football/pec-zwolle.png": {
+   "name": "PEC Zwolle",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1900.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
+    "https://media.api-sports.io/football/teams/1900.png"
+   ]
+  },
+  "/assets/crests/football/perth-glory.png": {
+   "name": "Perth Glory",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1969.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/20282.png",
+    "https://media.api-sports.io/football/teams/1969.png"
+   ]
+  },
+  "/assets/crests/football/portland-thorns.png": {
+   "name": "Portland Thorns",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/3001.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/15362.png",
+    "https://media.api-sports.io/football/teams/3001.png"
+   ]
+  },
+  "/assets/crests/football/psv.png": {
+   "name": "PSV",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1895.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+    "https://media.api-sports.io/football/teams/1895.png"
+   ]
+  },
+  "/assets/crests/football/puebla.png": {
+   "name": "Puebla",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/14882.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/133991.png",
+    "https://media.api-sports.io/football/teams/14882.png"
+   ]
+  },
+  "/assets/crests/football/pumas-unam.png": {
+   "name": "Pumas UNAM",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/14870.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/133981.png",
+    "https://media.api-sports.io/football/teams/14870.png"
+   ]
+  },
+  "/assets/crests/football/queretaro.png": {
+   "name": "Querétaro",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/14871.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/133987.png",
+    "https://media.api-sports.io/football/teams/14871.png"
+   ]
+  },
+  "/assets/crests/football/racing-louisville.png": {
+   "name": "Racing Louisville",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/16488.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/20905.png",
+    "https://media.api-sports.io/football/teams/16488.png"
+   ]
+  },
+  "/assets/crests/football/rb-leipzig.png": {
+   "name": "RB Leipzig",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/173.png",
+   "note": "API-Football's men's-team entry",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+    "https://media.api-sports.io/football/teams/173.png"
+   ]
+  },
+  "/assets/crests/football/real-madrid.png": {
+   "name": "Real Madrid",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/15224.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/21128.png",
+    "https://media.api-sports.io/football/teams/15224.png"
+   ]
+  },
+  "/assets/crests/football/real-sociedad.png": {
+   "name": "Real Sociedad",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1912.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/21428.png",
+    "https://media.api-sports.io/football/teams/1912.png"
+   ]
+  },
+  "/assets/crests/football/roma.png": {
+   "name": "Roma",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1892.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://media.api-sports.io/football/teams/1892.png"
+   ]
+  },
+  "/assets/crests/football/saint-malo.png": {
+   "name": "Saint-Malo",
+   "from": "already on our site since 17 Nov 2026 (PR #55)",
+   "source": "not recorded",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://media.api-sports.io/football/teams/27932.png"
+   ]
+  },
+  "/assets/crests/football/san-diego-wave.png": {
+   "name": "San Diego Wave",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/18451.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/21423.png",
+    "https://media.api-sports.io/football/teams/18451.png"
+   ]
+  },
+  "/assets/crests/football/santos-laguna.png": {
+   "name": "Santos Laguna",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/14883.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://media.api-sports.io/football/teams/14883.png"
+   ]
+  },
+  "/assets/crests/football/sassuolo.png": {
+   "name": "Sassuolo",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1889.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://media.api-sports.io/football/teams/1889.png"
+   ]
+  },
+  "/assets/crests/football/sc-freiburg.png": {
+   "name": "SC Freiburg",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/160.png",
+   "note": "API-Football's men's-team entry",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+    "https://media.api-sports.io/football/teams/160.png"
+   ]
+  },
+  "/assets/crests/football/seattle-reign.png": {
+   "name": "Seattle Reign",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/3002.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/15363.png",
+    "https://media.api-sports.io/football/teams/3002.png"
+   ]
+  },
+  "/assets/crests/football/servette.png": {
+   "name": "Servette",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/15548.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://media.api-sports.io/football/teams/15548.png"
+   ]
+  },
+  "/assets/crests/football/sevilla.png": {
+   "name": "Sevilla",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1920.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/21424.png",
+    "https://media.api-sports.io/football/teams/1920.png"
+   ]
+  },
+  "/assets/crests/football/strasbourg.png": {
+   "name": "Strasbourg",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/24514.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
+    "https://media.api-sports.io/football/teams/24514.png"
+   ]
+  },
+  "/assets/crests/football/sv-werder-bremen.png": {
+   "name": "SV Werder Bremen",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/162.png",
+   "note": "API-Football's men's-team entry",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+    "https://media.api-sports.io/football/teams/162.png"
+   ]
+  },
+  "/assets/crests/football/sydney-fc.png": {
+   "name": "Sydney FC",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1968.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/20285.png",
+    "https://media.api-sports.io/football/teams/1968.png"
+   ]
+  },
+  "/assets/crests/football/ternana.png": {
+   "name": "Ternana",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/23669.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://media.api-sports.io/football/teams/23669.png"
+   ]
+  },
+  "/assets/crests/football/tigres-uanl.png": {
+   "name": "Tigres UANL",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/14884.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/22413.png",
+    "https://media.api-sports.io/football/teams/14884.png"
+   ]
+  },
+  "/assets/crests/football/tijuana.png": {
+   "name": "Tijuana",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/14872.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/22417.png",
+    "https://media.api-sports.io/football/teams/14872.png"
+   ]
+  },
+  "/assets/crests/football/toluca.png": {
+   "name": "Toluca",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/14885.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/133988.png",
+    "https://media.api-sports.io/football/teams/14885.png"
+   ]
+  },
+  "/assets/crests/football/tottenham-hotspur.png": {
+   "name": "Tottenham Hotspur",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/4899.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/20062.png",
+    "https://media.api-sports.io/football/teams/4899.png"
+   ]
+  },
+  "/assets/crests/football/toulouse.png": {
+   "name": "Toulouse",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/27933.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+    "https://media.api-sports.io/football/teams/27933.png"
+   ]
+  },
+  "/assets/crests/football/tsg-hoffenheim.png": {
+   "name": "TSG Hoffenheim",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/167.png",
+   "note": "API-Football's men's-team entry",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+    "https://media.api-sports.io/football/teams/167.png"
+   ]
+  },
+  "/assets/crests/football/union-berlin.png": {
+   "name": "Union Berlin",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/182.png",
+   "note": "API-Football's men's-team entry",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+    "https://media.api-sports.io/football/teams/182.png"
+   ]
+  },
+  "/assets/crests/football/utah-royals.png": {
+   "name": "Utah Royals",
+   "from": "club's own website",
+   "source": "https://images.mlssoccer.com/image/upload/v1678390366/assets/rsl/URFC/logos/URFC_Logo_480x480_gogxqy.png",
+   "note": "shown on rsl.com/utahroyals",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/19141.png",
+    "https://media.api-sports.io/football/teams/3004.png"
+   ]
+  },
+  "/assets/crests/football/valencia.png": {
+   "name": "Valencia",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1909.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/21374.png",
+    "https://media.api-sports.io/football/teams/1909.png"
+   ]
+  },
+  "/assets/crests/football/vfb-stuttgart.png": {
+   "name": "VfB Stuttgart",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/172.png",
+   "note": "API-Football's men's-team entry",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+    "https://media.api-sports.io/football/teams/172.png"
+   ]
+  },
+  "/assets/crests/football/vfl-wolfsburg.png": {
+   "name": "VfL Wolfsburg",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/161.png",
+   "note": "API-Football's men's-team entry",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/138.png",
+    "https://media.api-sports.io/football/teams/161.png"
+   ]
+  },
+  "/assets/crests/football/washington-spirit.png": {
+   "name": "Washington Spirit",
+   "from": "club's own website",
+   "source": "https://washingtonspirit.com/wp-content/uploads/2026/01/newlogo.webp",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/15365.png",
+    "https://media.api-sports.io/football/teams/3005.png"
+   ]
+  },
+  "/assets/crests/football/wellington-phoenix.png": {
+   "name": "Wellington Phoenix",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/17905.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/21133.png",
+    "https://media.api-sports.io/football/teams/17905.png"
+   ]
+  },
+  "/assets/crests/football/west-ham-united.png": {
+   "name": "West Ham United",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1856.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/19975.png",
+    "https://media.api-sports.io/football/teams/1856.png"
+   ]
+  },
+  "/assets/crests/football/western-sydney-wanderers.png": {
+   "name": "Western Sydney Wanderers",
+   "from": "API-Football",
+   "source": "https://media.api-sports.io/football/teams/1974.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/20283.png",
+    "https://media.api-sports.io/football/teams/1974.png"
+   ]
+  },
+  "/assets/flags/au.png": {
+   "name": "Australia (flag)",
+   "from": "Flagcdn (public domain)",
+   "source": "https://flagcdn.com/w80/au.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://flagcdn.com/w80/au.png"
+   ]
+  },
+  "/assets/flags/be.png": {
+   "name": "Belgium (flag)",
+   "from": "Flagcdn (public domain)",
+   "source": "https://flagcdn.com/w80/be.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://flagcdn.com/w80/be.png"
+   ]
+  },
+  "/assets/flags/cn.png": {
+   "name": "China (flag)",
+   "from": "Flagcdn (public domain)",
+   "source": "https://flagcdn.com/w80/cn.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://flagcdn.com/w80/cn.png"
+   ]
+  },
+  "/assets/flags/cz.png": {
+   "name": "Czechia (flag)",
+   "from": "Flagcdn (public domain)",
+   "source": "https://flagcdn.com/w80/cz.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://flagcdn.com/w80/cz.png"
+   ]
+  },
+  "/assets/flags/de.png": {
+   "name": "Germany (flag)",
+   "from": "Flagcdn (public domain)",
+   "source": "https://flagcdn.com/w80/de.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://flagcdn.com/w80/de.png"
+   ]
+  },
+  "/assets/flags/es.png": {
+   "name": "Spain (flag)",
+   "from": "Flagcdn (public domain)",
+   "source": "https://flagcdn.com/w80/es.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://flagcdn.com/w80/es.png"
+   ]
+  },
+  "/assets/flags/fr.png": {
+   "name": "France (flag)",
+   "from": "Flagcdn (public domain)",
+   "source": "https://flagcdn.com/w80/fr.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://flagcdn.com/w80/fr.png"
+   ]
+  },
+  "/assets/flags/hu.png": {
+   "name": "Hungary (flag)",
+   "from": "Flagcdn (public domain)",
+   "source": "https://flagcdn.com/w80/hu.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://flagcdn.com/w80/hu.png"
+   ]
+  },
+  "/assets/flags/it.png": {
+   "name": "Italy (flag)",
+   "from": "Flagcdn (public domain)",
+   "source": "https://flagcdn.com/w80/it.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://flagcdn.com/w80/it.png"
+   ]
+  },
+  "/assets/flags/jp.png": {
+   "name": "Japan (flag)",
+   "from": "Flagcdn (public domain)",
+   "source": "https://flagcdn.com/w80/jp.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://flagcdn.com/w80/jp.png"
+   ]
+  },
+  "/assets/flags/kr.png": {
+   "name": "Korea (flag)",
+   "from": "Flagcdn (public domain)",
+   "source": "https://flagcdn.com/w80/kr.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://flagcdn.com/w80/kr.png"
+   ]
+  },
+  "/assets/flags/ml.png": {
+   "name": "Mali (flag)",
+   "from": "Flagcdn (public domain)",
+   "source": "https://flagcdn.com/w80/ml.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://flagcdn.com/w80/ml.png"
+   ]
+  },
+  "/assets/flags/ng.png": {
+   "name": "Nigeria (flag)",
+   "from": "Flagcdn (public domain)",
+   "source": "https://flagcdn.com/w80/ng.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://flagcdn.com/w80/ng.png"
+   ]
+  },
+  "/assets/flags/pr.png": {
+   "name": "Puerto Rico (flag)",
+   "from": "Flagcdn (public domain)",
+   "source": "https://flagcdn.com/w80/pr.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://flagcdn.com/w80/pr.png"
+   ]
+  },
+  "/assets/flags/tr.png": {
+   "name": "Türkiye (flag)",
+   "from": "Flagcdn (public domain)",
+   "source": "https://flagcdn.com/w80/tr.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://flagcdn.com/w80/tr.png"
+   ]
+  },
+  "/assets/flags/us.png": {
+   "name": "USA (flag)",
+   "from": "Flagcdn (public domain)",
+   "source": "https://flagcdn.com/w80/us.png",
+   "saved": "2026-12-15",
+   "addresses": [
+    "https://flagcdn.com/w80/us.png"
+   ]
+  }
+ }
+}

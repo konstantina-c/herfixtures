@@ -41,6 +41,7 @@ import requests
 from icalendar import Calendar, Event
 
 import apifootball
+import crests
 from espn_common import fetch_days, is_placeholder, safe_write_ics
 
 ROOT = Path(__file__).resolve().parent
@@ -313,7 +314,8 @@ def auto_teams(lid: str, league: dict, fixtures: list[dict], out_dir: Path) -> d
         for side in ("home", "away"):
             t = fx["teams"][side]
             name = apifootball.team_name(t, league)
-            found[str(t["id"])] = {"id": str(t["id"]), "name": name, "slug": slugify(name), "logo": t.get("logo", "")}
+            found[str(t["id"])] = {"id": str(t["id"]), "name": name, "slug": slugify(name),
+                                   "logo": crests.local(t.get("logo", ""), name)}
     teams = sorted(found.values(), key=lambda t: t["name"])
     path = out_dir / "feeds" / "teams" / f"{lid}.json"
     path.parent.mkdir(parents=True, exist_ok=True)
