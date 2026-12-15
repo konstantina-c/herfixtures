@@ -11,6 +11,9 @@ Catches mistakes that YAML validation and a local test run don't:
   4. the JSON config files parse (and Frauen-BL corrections are complete)
   5. calendar addresses never change: no .ics path that exists on main disappears or
      moves, and the vercel.json rewrites that serve a .ics (the FIBA feed) stay as they are
+  6. the site loads no images from other domains (decided Dec 15, 2026): pages, scripts,
+     styles and the data files the pages read only use our own files; every crest they
+     name exists and is listed, with its source, in feeds/crests.json
 Exit 1 with a list of problems, so scripts/merge_pr.sh refuses the merge.
 """
 
@@ -33,7 +36,8 @@ tracked += [str(p.relative_to(ROOT)) for p in ROOT.glob("*.ics")]  # new, not-ye
 
 # 4. JSON configs
 configs = {}
-for name in ("feeds/manifest.json", "feeds/espn_leagues.json", "feeds/frauen_bl_overrides.json", "feeds/strip.json"):
+for name in ("feeds/manifest.json", "feeds/espn_leagues.json", "feeds/frauen_bl_overrides.json", "feeds/strip.json",
+             "feeds/crests.json"):
     try:
         configs[name] = json.loads((ROOT / name).read_text(encoding="utf-8"))
     except (OSError, ValueError) as e:
@@ -132,6 +136,42 @@ else:
         elif not (ROOT / dest.lstrip("/")).is_file():
             problems.append(f"vercel.json rewrite {src} points to {dest}, which no longer exists")
 
+# 6. No images from other domains. feeds/strip/*.json is left out on purpose: pages never
+#    read it, and it keeps each source's own address, which crests.py swaps for our file.
+OUR_HOSTS = {"herfixtures.com", "www.herfixtures.com"}
+IMAGE_HOSTS = ("espncdn.com", "api-sports.io", "flagcdn.com", "imgur.com", "wikimedia.org")
+OUTSIDE = r"""(?:https?:)?//([\w.-]+\.[a-z]{2,})(?::\d+)?"""
+OUTSIDE_IMAGE = [re.compile(x, re.I) for x in (
+    OUTSIDE + r"""/[^\s"'`<>()]*\.(?:png|jpe?g|svg|webp|gif|avif|ico)\b""",           # any image address
+    r"""<(?:img|source|image|input)\b[^>]*?\b(?:src|srcset|href)\s*=\s*["']?\s*""" + OUTSIDE,  # <img src=…>
+    r"""url\(\s*["']?""" + OUTSIDE,                                                 # CSS url(…)
+    r"""["']?\b(?:logo|crest|flag|image|icon)["']?\s*:\s*["'`]""" + OUTSIDE,         # logo: "…" in data or scripts
+)]
+pages = [f for f in tracked if f.endswith((".html", ".css")) or (f.startswith("assets/") and f.endswith((".js", ".svg")))]
+pages += [str(p.relative_to(ROOT)) for p in (ROOT / "assets").rglob("*.svg")]
+data = ["scores.json", "feeds/strip.json"] + [str(p.relative_to(ROOT)) for p in (ROOT / "feeds/teams").glob("*.json")]
+crest_files = configs.get("feeds/crests.json", {}).get("files", {})
+named: set[str] = set()
+for f in sorted(set(pages + data)):
+    if not (ROOT / f).is_file():
+        continue
+    text = (ROOT / f).read_text(encoding="utf-8")
+    hosts = {m.group(1).lower() for rx in OUTSIDE_IMAGE for m in rx.finditer(text)} - OUR_HOSTS
+    hosts |= {h for h in IMAGE_HOSTS if h in text}
+    for h in sorted(hosts):
+        problems.append(f"{f}: loads an image from {h}; save it in assets/ instead (the site loads no images from other domains)")
+    named |= set(re.findall(r"/assets/(?:crests|flags)/[\w./-]+\.(?:png|svg|webp)", text))
+on_disk = {"/" + str(p.relative_to(ROOT)) for d in ("assets/crests", "assets/flags") for p in (ROOT / d).rglob("*.*") if p.name != ".DS_Store"}
+for f in sorted(named - on_disk):
+    problems.append(f"{f} is used on the site but the file doesn't exist")
+for f in sorted(set(crest_files) - on_disk):
+    problems.append(f"feeds/crests.json lists {f}, which doesn't exist")
+for f in sorted(on_disk - set(crest_files)):
+    problems.append(f"{f} is not listed in feeds/crests.json (every crest needs its source)")
+for f, c in crest_files.items():
+    if not all(c.get(k) for k in ("name", "from", "source", "saved")) or "addresses" not in c:
+        problems.append(f"feeds/crests.json entry {f} is incomplete (name, from, source, saved, addresses)")
+
 if problems:
     print("Repo check FAILED:")
     for p in problems:
@@ -139,4 +179,5 @@ if problems:
     sys.exit(1)
 print(f"Repo check passed: {len(patterns)} git add paths, configs, Python files OK, "
       f"{len(set(protected) - ICC_FAREWELL)} calendar addresses protected "
-      f"(+{len(set(protected) & ICC_FAREWELL)} ICC farewell exception)")
+      f"(+{len(set(protected) & ICC_FAREWELL)} ICC farewell exception), "
+      f"no outside images, {len(crest_files)} crests and flags listed")

@@ -23,12 +23,12 @@
           "tbc": false,
           "top": {
             "name": "Leverkusen",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+            "logo": "/assets/crests/football/bayer-leverkusen.png",
             "score": 1
           },
           "bottom": {
             "name": "Köln",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+            "logo": "/assets/crests/football/1-fc-koln.png",
             "score": 1
           },
           "winner": "draw"
@@ -39,12 +39,12 @@
           "tbc": false,
           "top": {
             "name": "Stuttgart",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+            "logo": "/assets/crests/football/vfb-stuttgart.png",
             "score": 1
           },
           "bottom": {
             "name": "Leipzig",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+            "logo": "/assets/crests/football/rb-leipzig.png",
             "score": 1
           },
           "winner": "draw"
@@ -55,12 +55,12 @@
           "tbc": false,
           "top": {
             "name": "Freiburg",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+            "logo": "/assets/crests/football/sc-freiburg.png",
             "score": 0
           },
           "bottom": {
             "name": "Wolfsburg",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/138.png",
+            "logo": "/assets/crests/football/vfl-wolfsburg.png",
             "score": 2
           },
           "winner": "bottom"
@@ -71,12 +71,12 @@
           "tbc": false,
           "top": {
             "name": "Union Berlin",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+            "logo": "/assets/crests/football/union-berlin.png",
             "score": 0
           },
           "bottom": {
             "name": "Mainz",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+            "logo": "/assets/crests/football/1-fsv-mainz-05.png",
             "score": 0
           },
           "winner": "draw"
@@ -87,12 +87,12 @@
           "tbc": false,
           "top": {
             "name": "Hoffenheim",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+            "logo": "/assets/crests/football/tsg-hoffenheim.png",
             "score": 5
           },
           "bottom": {
             "name": "Hamburg",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+            "logo": "/assets/crests/football/hamburger-sv.png",
             "score": 0
           },
           "winner": "top"
@@ -103,12 +103,12 @@
           "tbc": false,
           "top": {
             "name": "Bremen",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+            "logo": "/assets/crests/football/sv-werder-bremen.png",
             "score": 1
           },
           "bottom": {
             "name": "Frankfurt",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+            "logo": "/assets/crests/football/eintracht-frankfurt.png",
             "score": 2
           },
           "winner": "bottom"
@@ -121,11 +121,11 @@
           "tbc": false,
           "top": {
             "name": "Frankfurt",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png"
+            "logo": "/assets/crests/football/eintracht-frankfurt.png"
           },
           "bottom": {
             "name": "Freiburg",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png"
+            "logo": "/assets/crests/football/sc-freiburg.png"
           },
           "winner": null
         },
@@ -135,11 +135,11 @@
           "tbc": false,
           "top": {
             "name": "Köln",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png"
+            "logo": "/assets/crests/football/1-fc-koln.png"
           },
           "bottom": {
             "name": "Stuttgart",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png"
+            "logo": "/assets/crests/football/vfb-stuttgart.png"
           },
           "winner": null
         },
@@ -149,11 +149,11 @@
           "tbc": false,
           "top": {
             "name": "Nürnberg",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/269.png"
+            "logo": "/assets/crests/football/1-fc-nurnberg.png"
           },
           "bottom": {
             "name": "Bremen",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png"
+            "logo": "/assets/crests/football/sv-werder-bremen.png"
           },
           "winner": null
         },
@@ -163,11 +163,11 @@
           "tbc": false,
           "top": {
             "name": "Leipzig",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png"
+            "logo": "/assets/crests/football/rb-leipzig.png"
           },
           "bottom": {
             "name": "Hoffenheim",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png"
+            "logo": "/assets/crests/football/tsg-hoffenheim.png"
           },
           "winner": null
         },
@@ -177,11 +177,11 @@
           "tbc": false,
           "top": {
             "name": "Hamburg",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png"
+            "logo": "/assets/crests/football/hamburger-sv.png"
           },
           "bottom": {
             "name": "Bayern",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png"
+            "logo": "/assets/crests/football/bayern-munich.png"
           },
           "winner": null
         },
@@ -191,11 +191,11 @@
           "tbc": false,
           "top": {
             "name": "Mainz",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png"
+            "logo": "/assets/crests/football/1-fsv-mainz-05.png"
           },
           "bottom": {
             "name": "Leverkusen",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png"
+            "logo": "/assets/crests/football/bayer-leverkusen.png"
           },
           "winner": null
         },
@@ -205,11 +205,11 @@
           "tbc": false,
           "top": {
             "name": "Wolfsburg",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/138.png"
+            "logo": "/assets/crests/football/vfl-wolfsburg.png"
           },
           "bottom": {
             "name": "Union Berlin",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png"
+            "logo": "/assets/crests/football/union-berlin.png"
           },
           "winner": null
         }
@@ -228,12 +228,12 @@
           "tbc": false,
           "top": {
             "name": "Dux Logroño",
-            "logo": "https://media.api-sports.io/football/teams/1923.png",
+            "logo": "/assets/crests/football/dux-logrono.png",
             "score": 2
           },
           "bottom": {
             "name": "Deportivo",
-            "logo": "https://media.api-sports.io/football/teams/6376.png",
+            "logo": "/assets/crests/football/deportivo.png",
             "score": 2
           },
           "winner": "draw"
@@ -244,12 +244,12 @@
           "tbc": false,
           "top": {
             "name": "CD Tenerife",
-            "logo": "https://media.api-sports.io/football/teams/1913.png",
+            "logo": "/assets/crests/football/cd-tenerife.png",
             "score": 0
           },
           "bottom": {
             "name": "Eibar",
-            "logo": "https://media.api-sports.io/football/teams/15225.png",
+            "logo": "/assets/crests/football/eibar.png",
             "score": 0
           },
           "winner": "draw"
@@ -260,12 +260,12 @@
           "tbc": false,
           "top": {
             "name": "Espanyol",
-            "logo": "https://media.api-sports.io/football/teams/1919.png",
+            "logo": "/assets/crests/football/espanyol.png",
             "score": 2
           },
           "bottom": {
             "name": "Sevilla",
-            "logo": "https://media.api-sports.io/football/teams/1920.png",
+            "logo": "/assets/crests/football/sevilla.png",
             "score": 0
           },
           "winner": "top"
@@ -276,12 +276,12 @@
           "tbc": false,
           "top": {
             "name": "Granada",
-            "logo": "https://media.api-sports.io/football/teams/22018.png",
+            "logo": "/assets/crests/football/granada.png",
             "score": 0
           },
           "bottom": {
             "name": "Athletic Club",
-            "logo": "https://media.api-sports.io/football/teams/1905.png",
+            "logo": "/assets/crests/football/athletic-club.png",
             "score": 2
           },
           "winner": "bottom"
@@ -292,12 +292,12 @@
           "tbc": false,
           "top": {
             "name": "Real Sociedad",
-            "logo": "https://media.api-sports.io/football/teams/1912.png",
+            "logo": "/assets/crests/football/real-sociedad.png",
             "score": 0
           },
           "bottom": {
             "name": "Atlético Madrid",
-            "logo": "https://media.api-sports.io/football/teams/1910.png",
+            "logo": "/assets/crests/football/atletico-madrid.png",
             "score": 0
           },
           "winner": "draw"
@@ -308,12 +308,12 @@
           "tbc": false,
           "top": {
             "name": "Alavés",
-            "logo": "https://media.api-sports.io/football/teams/17168.png",
+            "logo": "/assets/crests/football/alaves.png",
             "score": 2
           },
           "bottom": {
             "name": "Real Madrid",
-            "logo": "https://media.api-sports.io/football/teams/15224.png",
+            "logo": "/assets/crests/football/real-madrid.png",
             "score": 3
           },
           "winner": "bottom"
@@ -324,12 +324,12 @@
           "tbc": false,
           "top": {
             "name": "Valencia",
-            "logo": "https://media.api-sports.io/football/teams/1909.png",
+            "logo": "/assets/crests/football/valencia.png",
             "score": 1
           },
           "bottom": {
             "name": "Barcelona",
-            "logo": "https://media.api-sports.io/football/teams/1918.png",
+            "logo": "/assets/crests/football/barcelona.png",
             "score": 2
           },
           "winner": "bottom"
@@ -340,12 +340,12 @@
           "tbc": false,
           "top": {
             "name": "Madrid CFF",
-            "logo": "https://media.api-sports.io/football/teams/1921.png",
+            "logo": "/assets/crests/football/madrid-cff.png",
             "score": 1
           },
           "bottom": {
             "name": "FC Badalona",
-            "logo": "https://media.api-sports.io/football/teams/19896.png",
+            "logo": "/assets/crests/football/fc-badalona.png",
             "score": 1
           },
           "winner": "draw"
@@ -358,11 +358,11 @@
           "tbc": false,
           "top": {
             "name": "CD Tenerife",
-            "logo": "https://media.api-sports.io/football/teams/1913.png"
+            "logo": "/assets/crests/football/cd-tenerife.png"
           },
           "bottom": {
             "name": "Alavés",
-            "logo": "https://media.api-sports.io/football/teams/17168.png"
+            "logo": "/assets/crests/football/alaves.png"
           },
           "winner": null
         }
@@ -381,12 +381,12 @@
           "tbc": false,
           "top": {
             "name": "West Ham",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19975.png",
+            "logo": "/assets/crests/football/west-ham-united.png",
             "score": 2
           },
           "bottom": {
             "name": "Aston Villa",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20707.png",
+            "logo": "/assets/crests/football/aston-villa.png",
             "score": 1
           },
           "winner": "top"
@@ -397,12 +397,12 @@
           "tbc": false,
           "top": {
             "name": "Birmingham",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19968.png",
+            "logo": "/assets/crests/football/birmingham-city.png",
             "score": 2
           },
           "bottom": {
             "name": "Liverpool",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19971.png",
+            "logo": "/assets/crests/football/liverpool.png",
             "score": 4
           },
           "winner": "bottom"
@@ -413,12 +413,12 @@
           "tbc": false,
           "top": {
             "name": "C Palace",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21037.png",
+            "logo": "/assets/crests/football/crystal-palace.png",
             "score": 2
           },
           "bottom": {
             "name": "Man City",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19257.png",
+            "logo": "/assets/crests/football/manchester-city.png",
             "score": 2
           },
           "winner": "draw"
@@ -429,12 +429,12 @@
           "tbc": false,
           "top": {
             "name": "Man Utd",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20061.png",
+            "logo": "/assets/crests/football/manchester-united.png",
             "score": 1
           },
           "bottom": {
             "name": "Brighton",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19976.png",
+            "logo": "/assets/crests/football/brighton.png",
             "score": 1
           },
           "winner": "draw"
@@ -445,12 +445,12 @@
           "tbc": false,
           "top": {
             "name": "Chelsea",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19970.png",
+            "logo": "/assets/crests/football/chelsea.png",
             "score": 5
           },
           "bottom": {
             "name": "London City",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21053.png",
+            "logo": "/assets/crests/football/london-city-lionesses.png",
             "score": 1
           },
           "winner": "top"
@@ -463,11 +463,11 @@
           "tbc": false,
           "top": {
             "name": "Aston Villa",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20707.png"
+            "logo": "/assets/crests/football/aston-villa.png"
           },
           "bottom": {
             "name": "London City",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21053.png"
+            "logo": "/assets/crests/football/london-city-lionesses.png"
           },
           "winner": null
         },
@@ -477,11 +477,11 @@
           "tbc": false,
           "top": {
             "name": "Brighton",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19976.png"
+            "logo": "/assets/crests/football/brighton.png"
           },
           "bottom": {
             "name": "Chelsea",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19970.png"
+            "logo": "/assets/crests/football/chelsea.png"
           },
           "winner": null
         },
@@ -491,11 +491,11 @@
           "tbc": false,
           "top": {
             "name": "Man City",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19257.png"
+            "logo": "/assets/crests/football/manchester-city.png"
           },
           "bottom": {
             "name": "Everton",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19972.png"
+            "logo": "/assets/crests/football/everton.png"
           },
           "winner": null
         },
@@ -505,11 +505,11 @@
           "tbc": false,
           "top": {
             "name": "Charlton",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21035.png"
+            "logo": "/assets/crests/football/charlton-athletic.png"
           },
           "bottom": {
             "name": "Arsenal",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19973.png"
+            "logo": "/assets/crests/football/arsenal.png"
           },
           "winner": null
         },
@@ -519,11 +519,11 @@
           "tbc": false,
           "top": {
             "name": "West Ham",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19975.png"
+            "logo": "/assets/crests/football/west-ham-united.png"
           },
           "bottom": {
             "name": "Birmingham",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19968.png"
+            "logo": "/assets/crests/football/birmingham-city.png"
           },
           "winner": null
         },
@@ -533,11 +533,11 @@
           "tbc": false,
           "top": {
             "name": "Liverpool",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19971.png"
+            "logo": "/assets/crests/football/liverpool.png"
           },
           "bottom": {
             "name": "C Palace",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21037.png"
+            "logo": "/assets/crests/football/crystal-palace.png"
           },
           "winner": null
         },
@@ -547,11 +547,11 @@
           "tbc": false,
           "top": {
             "name": "Man Utd",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20061.png"
+            "logo": "/assets/crests/football/manchester-united.png"
           },
           "bottom": {
             "name": "Spurs",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20062.png"
+            "logo": "/assets/crests/football/tottenham-hotspur.png"
           },
           "winner": null
         }
@@ -570,12 +570,12 @@
           "tbc": false,
           "top": {
             "name": "Nantes",
-            "logo": "https://media.api-sports.io/football/teams/24513.png",
+            "logo": "/assets/crests/football/nantes.png",
             "score": 0
           },
           "bottom": {
             "name": "OL Lyonnes",
-            "logo": "https://media.api-sports.io/football/teams/1674.png",
+            "logo": "/assets/crests/football/ol-lyonnes.png",
             "score": 6
           },
           "winner": "bottom"
@@ -586,12 +586,12 @@
           "tbc": false,
           "top": {
             "name": "FC Fleury 91",
-            "logo": "https://media.api-sports.io/football/teams/1677.png",
+            "logo": "/assets/crests/football/fc-fleury-91.png",
             "score": 6
           },
           "bottom": {
             "name": "Le Havre",
-            "logo": "https://media.api-sports.io/football/teams/14006.png",
+            "logo": "/assets/crests/football/le-havre.png",
             "score": 2
           },
           "winner": "top"
@@ -602,12 +602,12 @@
           "tbc": false,
           "top": {
             "name": "Montpellier",
-            "logo": "https://media.api-sports.io/football/teams/1675.png",
+            "logo": "/assets/crests/football/montpellier.png",
             "score": 1
           },
           "bottom": {
             "name": "Strasbourg",
-            "logo": "https://media.api-sports.io/football/teams/24514.png",
+            "logo": "/assets/crests/football/strasbourg.png",
             "score": 2
           },
           "winner": "bottom"
@@ -618,12 +618,12 @@
           "tbc": false,
           "top": {
             "name": "Toulouse",
-            "logo": "https://media.api-sports.io/football/teams/27933.png",
+            "logo": "/assets/crests/football/toulouse.png",
             "score": 0
           },
           "bottom": {
             "name": "Paris Saint-Germain",
-            "logo": "https://media.api-sports.io/football/teams/1667.png",
+            "logo": "/assets/crests/football/paris-saint-germain.png",
             "score": 1
           },
           "winner": "bottom"
@@ -634,12 +634,12 @@
           "tbc": false,
           "top": {
             "name": "Saint-Malo",
-            "logo": "https://media.api-sports.io/football/teams/27932.png",
+            "logo": "/assets/crests/football/saint-malo.png",
             "score": 1
           },
           "bottom": {
             "name": "Lens",
-            "logo": "https://media.api-sports.io/football/teams/26234.png",
+            "logo": "/assets/crests/football/lens.png",
             "score": 1
           },
           "winner": "draw"
@@ -652,11 +652,11 @@
           "tbc": false,
           "top": {
             "name": "Marseille",
-            "logo": "https://media.api-sports.io/football/teams/1673.png"
+            "logo": "/assets/crests/football/marseille.png"
           },
           "bottom": {
             "name": "Montpellier",
-            "logo": "https://media.api-sports.io/football/teams/1675.png"
+            "logo": "/assets/crests/football/montpellier.png"
           },
           "winner": null
         },
@@ -666,11 +666,11 @@
           "tbc": false,
           "top": {
             "name": "Strasbourg",
-            "logo": "https://media.api-sports.io/football/teams/24514.png"
+            "logo": "/assets/crests/football/strasbourg.png"
           },
           "bottom": {
             "name": "Paris Saint-Germain",
-            "logo": "https://media.api-sports.io/football/teams/1667.png"
+            "logo": "/assets/crests/football/paris-saint-germain.png"
           },
           "winner": null
         },
@@ -680,11 +680,11 @@
           "tbc": false,
           "top": {
             "name": "Le Havre",
-            "logo": "https://media.api-sports.io/football/teams/14006.png"
+            "logo": "/assets/crests/football/le-havre.png"
           },
           "bottom": {
             "name": "Toulouse",
-            "logo": "https://media.api-sports.io/football/teams/27933.png"
+            "logo": "/assets/crests/football/toulouse.png"
           },
           "winner": null
         },
@@ -694,11 +694,11 @@
           "tbc": false,
           "top": {
             "name": "Nantes",
-            "logo": "https://media.api-sports.io/football/teams/24513.png"
+            "logo": "/assets/crests/football/nantes.png"
           },
           "bottom": {
             "name": "Saint-Malo",
-            "logo": "https://media.api-sports.io/football/teams/27932.png"
+            "logo": "/assets/crests/football/saint-malo.png"
           },
           "winner": null
         },
@@ -708,11 +708,11 @@
           "tbc": false,
           "top": {
             "name": "Lens",
-            "logo": "https://media.api-sports.io/football/teams/26234.png"
+            "logo": "/assets/crests/football/lens.png"
           },
           "bottom": {
             "name": "Paris FC",
-            "logo": "https://media.api-sports.io/football/teams/1676.png"
+            "logo": "/assets/crests/football/paris-fc.png"
           },
           "winner": null
         },
@@ -722,11 +722,11 @@
           "tbc": false,
           "top": {
             "name": "OL Lyonnes",
-            "logo": "https://media.api-sports.io/football/teams/1674.png"
+            "logo": "/assets/crests/football/ol-lyonnes.png"
           },
           "bottom": {
             "name": "FC Fleury 91",
-            "logo": "https://media.api-sports.io/football/teams/1677.png"
+            "logo": "/assets/crests/football/fc-fleury-91.png"
           },
           "winner": null
         }
@@ -745,12 +745,12 @@
           "tbc": false,
           "top": {
             "name": "Central Coast Mariners",
-            "logo": "https://media.api-sports.io/football/teams/22292.png",
+            "logo": "/assets/crests/football/central-coast-mariners.png",
             "score": 2
           },
           "bottom": {
             "name": "Brisbane Roar",
-            "logo": "https://media.api-sports.io/football/teams/1973.png",
+            "logo": "/assets/crests/football/brisbane-roar.png",
             "score": 3
           },
           "winner": "bottom"
@@ -761,12 +761,12 @@
           "tbc": false,
           "top": {
             "name": "Perth Glory",
-            "logo": "https://media.api-sports.io/football/teams/1969.png",
+            "logo": "/assets/crests/football/perth-glory.png",
             "score": 0
           },
           "bottom": {
             "name": "Melbourne City",
-            "logo": "https://media.api-sports.io/football/teams/1971.png",
+            "logo": "/assets/crests/football/melbourne-city.png",
             "score": 0
           },
           "winner": "draw"
@@ -777,12 +777,12 @@
           "tbc": false,
           "top": {
             "name": "Canberra United",
-            "logo": "https://media.api-sports.io/football/teams/1970.png",
+            "logo": "/assets/crests/football/canberra-united.svg",
             "score": 1
           },
           "bottom": {
             "name": "Wellington Phoenix",
-            "logo": "https://media.api-sports.io/football/teams/17905.png",
+            "logo": "/assets/crests/football/wellington-phoenix.png",
             "score": 0
           },
           "winner": "top"
@@ -795,11 +795,11 @@
           "tbc": false,
           "top": {
             "name": "Melbourne City",
-            "logo": "https://media.api-sports.io/football/teams/1971.png"
+            "logo": "/assets/crests/football/melbourne-city.png"
           },
           "bottom": {
             "name": "Melbourne Victory",
-            "logo": "https://media.api-sports.io/football/teams/1976.png"
+            "logo": "/assets/crests/football/melbourne-victory.png"
           },
           "winner": null
         },
@@ -809,11 +809,11 @@
           "tbc": false,
           "top": {
             "name": "Canberra United",
-            "logo": "https://media.api-sports.io/football/teams/1970.png"
+            "logo": "/assets/crests/football/canberra-united.svg"
           },
           "bottom": {
             "name": "Newcastle Jets",
-            "logo": "https://media.api-sports.io/football/teams/1975.png"
+            "logo": "/assets/crests/football/newcastle-jets.png"
           },
           "winner": null
         },
@@ -823,11 +823,11 @@
           "tbc": false,
           "top": {
             "name": "Perth Glory",
-            "logo": "https://media.api-sports.io/football/teams/1969.png"
+            "logo": "/assets/crests/football/perth-glory.png"
           },
           "bottom": {
             "name": "Western Sydney Wanderers",
-            "logo": "https://media.api-sports.io/football/teams/1974.png"
+            "logo": "/assets/crests/football/western-sydney-wanderers.png"
           },
           "winner": null
         },
@@ -837,11 +837,11 @@
           "tbc": false,
           "top": {
             "name": "Wellington Phoenix",
-            "logo": "https://media.api-sports.io/football/teams/17905.png"
+            "logo": "/assets/crests/football/wellington-phoenix.png"
           },
           "bottom": {
             "name": "Brisbane Roar",
-            "logo": "https://media.api-sports.io/football/teams/1973.png"
+            "logo": "/assets/crests/football/brisbane-roar.png"
           },
           "winner": null
         },
@@ -851,11 +851,11 @@
           "tbc": false,
           "top": {
             "name": "Sydney FC",
-            "logo": "https://media.api-sports.io/football/teams/1968.png"
+            "logo": "/assets/crests/football/sydney-fc.png"
           },
           "bottom": {
             "name": "Central Coast Mariners",
-            "logo": "https://media.api-sports.io/football/teams/22292.png"
+            "logo": "/assets/crests/football/central-coast-mariners.png"
           },
           "winner": null
         }
@@ -874,12 +874,12 @@
           "tbc": false,
           "top": {
             "name": "Monterrey",
-            "logo": "https://media.api-sports.io/football/teams/14879.png",
+            "logo": "/assets/crests/football/monterrey.png",
             "score": 1
           },
           "bottom": {
             "name": "Guadalajara",
-            "logo": "https://media.api-sports.io/football/teams/14876.png",
+            "logo": "/assets/crests/football/guadalajara.png",
             "score": 0
           },
           "winner": "top"
@@ -901,11 +901,11 @@
           "tbc": false,
           "top": {
             "name": "ADO Den Haag",
-            "logo": "https://media.api-sports.io/football/teams/1894.png"
+            "logo": "/assets/crests/football/ado-den-haag.png"
           },
           "bottom": {
             "name": "PEC Zwolle",
-            "logo": "https://media.api-sports.io/football/teams/1900.png"
+            "logo": "/assets/crests/football/pec-zwolle.png"
           },
           "winner": null
         },
@@ -915,11 +915,11 @@
           "tbc": false,
           "top": {
             "name": "FC Twente",
-            "logo": "https://media.api-sports.io/football/teams/1899.png"
+            "logo": "/assets/crests/football/fc-twente.png"
           },
           "bottom": {
             "name": "AZ",
-            "logo": "https://media.api-sports.io/football/teams/21939.png"
+            "logo": "/assets/crests/football/az.png"
           },
           "winner": null
         },
@@ -929,11 +929,11 @@
           "tbc": false,
           "top": {
             "name": "PSV",
-            "logo": "https://media.api-sports.io/football/teams/1895.png"
+            "logo": "/assets/crests/football/psv.png"
           },
           "bottom": {
             "name": "Feyenoord",
-            "logo": "https://media.api-sports.io/football/teams/16853.png"
+            "logo": "/assets/crests/football/feyenoord.png"
           },
           "winner": null
         },
@@ -943,11 +943,11 @@
           "tbc": false,
           "top": {
             "name": "Ajax",
-            "logo": "https://media.api-sports.io/football/teams/1898.png"
+            "logo": "/assets/crests/football/ajax.png"
           },
           "bottom": {
             "name": "FC Utrecht",
-            "logo": "https://media.api-sports.io/football/teams/21940.png"
+            "logo": "/assets/crests/football/fc-utrecht.svg"
           },
           "winner": null
         },
@@ -957,11 +957,11 @@
           "tbc": false,
           "top": {
             "name": "Heerenveen",
-            "logo": "https://media.api-sports.io/football/teams/1897.png"
+            "logo": "/assets/crests/football/heerenveen.png"
           },
           "bottom": {
             "name": "De Graafschap",
-            "logo": "https://media.api-sports.io/football/teams/27907.png"
+            "logo": "/assets/crests/football/de-graafschap.png"
           },
           "winner": null
         }
@@ -980,12 +980,12 @@
           "tbc": false,
           "top": {
             "name": "Como 1907",
-            "logo": "https://media.api-sports.io/football/teams/27960.png",
+            "logo": "/assets/crests/football/como-1907.png",
             "score": 1
           },
           "bottom": {
             "name": "Parma",
-            "logo": "https://media.api-sports.io/football/teams/19748.png",
+            "logo": "/assets/crests/football/parma.png",
             "score": 1
           },
           "winner": "draw"
@@ -996,12 +996,12 @@
           "tbc": false,
           "top": {
             "name": "Napoli",
-            "logo": "https://media.api-sports.io/football/teams/14432.png",
+            "logo": "/assets/crests/football/napoli.png",
             "score": 2
           },
           "bottom": {
             "name": "Ternana",
-            "logo": "https://media.api-sports.io/football/teams/23669.png",
+            "logo": "/assets/crests/football/ternana.png",
             "score": 2
           },
           "winner": "draw"
@@ -1012,12 +1012,12 @@
           "tbc": false,
           "top": {
             "name": "Sassuolo",
-            "logo": "https://media.api-sports.io/football/teams/1889.png",
+            "logo": "/assets/crests/football/sassuolo.png",
             "score": 0
           },
           "bottom": {
             "name": "Lazio",
-            "logo": "https://media.api-sports.io/football/teams/17369.png",
+            "logo": "/assets/crests/football/lazio.png",
             "score": 0
           },
           "winner": "draw"
@@ -1028,12 +1028,12 @@
           "tbc": false,
           "top": {
             "name": "Juventus",
-            "logo": "https://media.api-sports.io/football/teams/1886.png",
+            "logo": "/assets/crests/football/juventus.png",
             "score": 2
           },
           "bottom": {
             "name": "Como Women",
-            "logo": "https://media.api-sports.io/football/teams/19747.png",
+            "logo": "/assets/crests/football/como-women.png",
             "score": 1
           },
           "winner": "top"
@@ -1044,12 +1044,12 @@
           "tbc": false,
           "top": {
             "name": "Roma",
-            "logo": "https://media.api-sports.io/football/teams/1892.png",
+            "logo": "/assets/crests/football/roma.png",
             "score": 0
           },
           "bottom": {
             "name": "Inter",
-            "logo": "https://media.api-sports.io/football/teams/7533.png",
+            "logo": "/assets/crests/football/inter.png",
             "score": 4
           },
           "winner": "bottom"
@@ -1060,12 +1060,12 @@
           "tbc": false,
           "top": {
             "name": "AC Milan",
-            "logo": "https://media.api-sports.io/football/teams/1893.png",
+            "logo": "/assets/crests/football/ac-milan.png",
             "score": 2
           },
           "bottom": {
             "name": "Fiorentina",
-            "logo": "https://media.api-sports.io/football/teams/1880.png",
+            "logo": "/assets/crests/football/fiorentina.png",
             "score": 0
           },
           "winner": "top"
@@ -1086,12 +1086,12 @@
           "tbc": false,
           "top": {
             "name": "Campbell",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2097.png",
+            "logo": "/assets/crests/basketball/ncaa-2097.png",
             "score": 54
           },
           "bottom": {
             "name": "#23 Virginia Tech",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
+            "logo": "/assets/crests/basketball/ncaa-259.png",
             "score": 98
           },
           "winner": "bottom"
@@ -1102,12 +1102,12 @@
           "tbc": false,
           "top": {
             "name": "Youngstown State",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2754.png",
+            "logo": "/assets/crests/basketball/ncaa-2754.png",
             "score": 46
           },
           "bottom": {
             "name": "#4 USC",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+            "logo": "/assets/crests/basketball/ncaa-30.png",
             "score": 85
           },
           "winner": "bottom"
@@ -1118,12 +1118,12 @@
           "tbc": false,
           "top": {
             "name": "Penn State",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
+            "logo": "/assets/crests/basketball/ncaa-213.png",
             "score": 43
           },
           "bottom": {
             "name": "#12 TCU",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2628.png",
+            "logo": "/assets/crests/basketball/ncaa-2628.png",
             "score": 66
           },
           "winner": "bottom"
@@ -1134,12 +1134,12 @@
           "tbc": false,
           "top": {
             "name": "UT Rio Grande Valley",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/292.png",
+            "logo": "/assets/crests/basketball/ncaa-292.png",
             "score": 51
           },
           "bottom": {
             "name": "#3 Texas",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+            "logo": "/assets/crests/basketball/ncaa-251.png",
             "score": 102
           },
           "winner": "bottom"
@@ -1150,12 +1150,12 @@
           "tbc": false,
           "top": {
             "name": "Evansville",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/339.png",
+            "logo": "/assets/crests/basketball/ncaa-339.png",
             "score": 40
           },
           "bottom": {
             "name": "#19 Illinois",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
+            "logo": "/assets/crests/basketball/ncaa-356.png",
             "score": 91
           },
           "winner": "bottom"
@@ -1166,12 +1166,12 @@
           "tbc": false,
           "top": {
             "name": "Miami",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+            "logo": "/assets/crests/basketball/ncaa-2390.png",
             "score": 61
           },
           "bottom": {
             "name": "#5 Louisville",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
+            "logo": "/assets/crests/basketball/ncaa-97.png",
             "score": 77
           },
           "winner": "bottom"
@@ -1182,12 +1182,12 @@
           "tbc": false,
           "top": {
             "name": "#7 LSU",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
+            "logo": "/assets/crests/basketball/ncaa-99.png",
             "score": 94
           },
           "bottom": {
             "name": "Houston",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
+            "logo": "/assets/crests/basketball/ncaa-248.png",
             "score": 49
           },
           "winner": "top"
@@ -1198,12 +1198,12 @@
           "tbc": false,
           "top": {
             "name": "Canisius",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2099.png",
+            "logo": "/assets/crests/basketball/ncaa-2099.png",
             "score": 63
           },
           "bottom": {
             "name": "#18 Ohio State",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+            "logo": "/assets/crests/basketball/ncaa-194.png",
             "score": 113
           },
           "winner": "bottom"
@@ -1214,12 +1214,12 @@
           "tbc": false,
           "top": {
             "name": "Southern",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2582.png",
+            "logo": "/assets/crests/basketball/ncaa-2582.png",
             "score": 46
           },
           "bottom": {
             "name": "#8 Iowa",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+            "logo": "/assets/crests/basketball/ncaa-2294.png",
             "score": 77
           },
           "winner": "bottom"
@@ -1230,12 +1230,12 @@
           "tbc": false,
           "top": {
             "name": "Mount St. Mary's",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/116.png",
+            "logo": "/assets/crests/basketball/ncaa-116.png",
             "score": 30
           },
           "bottom": {
             "name": "#16 Maryland",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/120.png",
+            "logo": "/assets/crests/basketball/ncaa-120.png",
             "score": 105
           },
           "winner": "bottom"
@@ -1248,11 +1248,11 @@
           "tbc": false,
           "top": {
             "name": "Stonehill",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/284.png"
+            "logo": "/assets/crests/basketball/ncaa-284.png"
           },
           "bottom": {
             "name": "#7 LSU",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png"
+            "logo": "/assets/crests/basketball/ncaa-99.png"
           },
           "winner": null
         },
@@ -1262,11 +1262,11 @@
           "tbc": false,
           "top": {
             "name": "Robert Morris",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2523.png"
+            "logo": "/assets/crests/basketball/ncaa-2523.png"
           },
           "bottom": {
             "name": "#23 West Virginia",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png"
+            "logo": "/assets/crests/basketball/ncaa-277.png"
           },
           "winner": null
         },
@@ -1276,11 +1276,11 @@
           "tbc": false,
           "top": {
             "name": "#20 Ole Miss",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png"
+            "logo": "/assets/crests/basketball/ncaa-145.png"
           },
           "bottom": {
             "name": "Norfolk State",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2450.png"
+            "logo": "/assets/crests/basketball/ncaa-2450.png"
           },
           "winner": null
         },
@@ -1290,11 +1290,11 @@
           "tbc": false,
           "top": {
             "name": "Mercyhurst",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2385.png"
+            "logo": "/assets/crests/basketball/ncaa-2385.png"
           },
           "bottom": {
             "name": "#13 Minnesota",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png"
+            "logo": "/assets/crests/basketball/ncaa-135.png"
           },
           "winner": null
         },
@@ -1304,11 +1304,11 @@
           "tbc": false,
           "top": {
             "name": "Little Rock",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2031.png"
+            "logo": "/assets/crests/basketball/ncaa-2031.png"
           },
           "bottom": {
             "name": "#3 Texas",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png"
+            "logo": "/assets/crests/basketball/ncaa-251.png"
           },
           "winner": null
         },
@@ -1318,11 +1318,11 @@
           "tbc": false,
           "top": {
             "name": "Miami (OH)",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png"
+            "logo": "/assets/crests/basketball/ncaa-193.png"
           },
           "bottom": {
             "name": "#17 Ohio State",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png"
+            "logo": "/assets/crests/basketball/ncaa-194.png"
           },
           "winner": null
         },
@@ -1332,11 +1332,11 @@
           "tbc": false,
           "top": {
             "name": "UAlbany",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/399.png"
+            "logo": "/assets/crests/basketball/ncaa-399.png"
           },
           "bottom": {
             "name": "#1 South Carolina",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png"
+            "logo": "/assets/crests/basketball/ncaa-2579.png"
           },
           "winner": null
         },
@@ -1346,11 +1346,11 @@
           "tbc": false,
           "top": {
             "name": "#16 Duke",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png"
+            "logo": "/assets/crests/basketball/ncaa-150.png"
           },
           "bottom": {
             "name": "#10 UCLA",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png"
+            "logo": "/assets/crests/basketball/ncaa-26.png"
           },
           "winner": null
         },
@@ -1360,11 +1360,11 @@
           "tbc": false,
           "top": {
             "name": "Creighton",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/156.png"
+            "logo": "/assets/crests/basketball/ncaa-156.png"
           },
           "bottom": {
             "name": "#11 UConn",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png"
+            "logo": "/assets/crests/basketball/ncaa-41.png"
           },
           "winner": null
         },
@@ -1374,11 +1374,11 @@
           "tbc": false,
           "top": {
             "name": "Miami",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png"
+            "logo": "/assets/crests/basketball/ncaa-2390.png"
           },
           "bottom": {
             "name": "#4 USC",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png"
+            "logo": "/assets/crests/basketball/ncaa-30.png"
           },
           "winner": null
         }
@@ -1398,11 +1398,11 @@
           "tbc": false,
           "top": {
             "name": "Roma",
-            "logo": "https://media.api-sports.io/football/teams/1892.png"
+            "logo": "/assets/crests/football/roma.png"
           },
           "bottom": {
             "name": "Real Madrid",
-            "logo": "https://media.api-sports.io/football/teams/15224.png"
+            "logo": "/assets/crests/football/real-madrid.png"
           },
           "winner": null
         },
@@ -1412,11 +1412,11 @@
           "tbc": false,
           "top": {
             "name": "Bayern Munich",
-            "logo": "https://media.api-sports.io/football/teams/1860.png"
+            "logo": "/assets/crests/football/bayern-munich.png"
           },
           "bottom": {
             "name": "Barcelona",
-            "logo": "https://media.api-sports.io/football/teams/1918.png"
+            "logo": "/assets/crests/football/barcelona.png"
           },
           "winner": null
         },
@@ -1426,11 +1426,11 @@
           "tbc": false,
           "top": {
             "name": "Internazionale",
-            "logo": "https://media.api-sports.io/football/teams/7533.png"
+            "logo": "/assets/crests/football/inter.png"
           },
           "bottom": {
             "name": "Arsenal",
-            "logo": "https://media.api-sports.io/football/teams/1850.png"
+            "logo": "/assets/crests/football/arsenal.png"
           },
           "winner": null
         },
@@ -1440,11 +1440,11 @@
           "tbc": false,
           "top": {
             "name": "HB Køge",
-            "logo": "https://media.api-sports.io/football/teams/13982.png"
+            "logo": "/assets/crests/football/hb-koge.png"
           },
           "bottom": {
             "name": "Benfica",
-            "logo": "https://media.api-sports.io/football/teams/15495.png"
+            "logo": "/assets/crests/football/benfica.png"
           },
           "winner": null
         },
@@ -1454,11 +1454,11 @@
           "tbc": false,
           "top": {
             "name": "OH Leuven",
-            "logo": "https://media.api-sports.io/football/teams/1790.png"
+            "logo": "/assets/crests/football/oh-leuven.png"
           },
           "bottom": {
             "name": "Chelsea",
-            "logo": "https://media.api-sports.io/football/teams/1853.png"
+            "logo": "/assets/crests/football/chelsea.png"
           },
           "winner": null
         },
@@ -1468,11 +1468,11 @@
           "tbc": false,
           "top": {
             "name": "Manchester City",
-            "logo": "https://media.api-sports.io/football/teams/1854.png"
+            "logo": "/assets/crests/football/manchester-city.png"
           },
           "bottom": {
             "name": "Austria Vienna",
-            "logo": "https://media.api-sports.io/football/teams/17575.png"
+            "logo": "/assets/crests/football/austria-vienna.png"
           },
           "winner": null
         },
@@ -1482,11 +1482,11 @@
           "tbc": false,
           "top": {
             "name": "OL Lyonnes",
-            "logo": "https://media.api-sports.io/football/teams/1674.png"
+            "logo": "/assets/crests/football/ol-lyonnes.png"
           },
           "bottom": {
             "name": "BK Häcken",
-            "logo": "https://media.api-sports.io/football/teams/16483.png"
+            "logo": "/assets/crests/football/bk-hacken.png"
           },
           "winner": null
         },
@@ -1496,11 +1496,11 @@
           "tbc": false,
           "top": {
             "name": "Paris Saint-Germain",
-            "logo": "https://media.api-sports.io/football/teams/1667.png"
+            "logo": "/assets/crests/football/paris-saint-germain.png"
           },
           "bottom": {
             "name": "Juventus",
-            "logo": "https://media.api-sports.io/football/teams/1886.png"
+            "logo": "/assets/crests/football/juventus.png"
           },
           "winner": null
         },
@@ -1510,11 +1510,11 @@
           "tbc": false,
           "top": {
             "name": "Servette",
-            "logo": "https://media.api-sports.io/football/teams/15548.png"
+            "logo": "/assets/crests/football/servette.png"
           },
           "bottom": {
             "name": "Paris FC",
-            "logo": "https://media.api-sports.io/football/teams/1676.png"
+            "logo": "/assets/crests/football/paris-fc.png"
           },
           "winner": null
         }
@@ -1626,12 +1626,12 @@
           "league": "Frauen-BL",
           "home": {
             "name": "Leverkusen",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+            "logo": "/assets/crests/football/bayer-leverkusen.png",
             "score": 1
           },
           "away": {
             "name": "Köln",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+            "logo": "/assets/crests/football/1-fc-koln.png",
             "score": 1
           },
           "winner": "draw",
@@ -1641,12 +1641,12 @@
           "league": "NCAA",
           "home": {
             "name": "Campbell",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2097.png",
+            "logo": "/assets/crests/basketball/ncaa-2097.png",
             "score": 54
           },
           "away": {
             "name": "#23 Virginia Tech",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
+            "logo": "/assets/crests/basketball/ncaa-259.png",
             "score": 98
           },
           "winner": "away",
@@ -1656,12 +1656,12 @@
           "league": "NCAA",
           "home": {
             "name": "Youngstown State",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2754.png",
+            "logo": "/assets/crests/basketball/ncaa-2754.png",
             "score": 46
           },
           "away": {
             "name": "#4 USC",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+            "logo": "/assets/crests/basketball/ncaa-30.png",
             "score": 85
           },
           "winner": "away",
@@ -1671,12 +1671,12 @@
           "league": "NCAA",
           "home": {
             "name": "Penn State",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
+            "logo": "/assets/crests/basketball/ncaa-213.png",
             "score": 43
           },
           "away": {
             "name": "#12 TCU",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2628.png",
+            "logo": "/assets/crests/basketball/ncaa-2628.png",
             "score": 66
           },
           "winner": "away",
@@ -1686,12 +1686,12 @@
           "league": "Frauen-BL",
           "home": {
             "name": "Stuttgart",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+            "logo": "/assets/crests/football/vfb-stuttgart.png",
             "score": 1
           },
           "away": {
             "name": "Leipzig",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+            "logo": "/assets/crests/football/rb-leipzig.png",
             "score": 1
           },
           "winner": "draw",
@@ -1701,12 +1701,12 @@
           "league": "Liga F",
           "home": {
             "name": "Dux Logroño",
-            "logo": "https://media.api-sports.io/football/teams/1923.png",
+            "logo": "/assets/crests/football/dux-logrono.png",
             "score": 2
           },
           "away": {
             "name": "Deportivo",
-            "logo": "https://media.api-sports.io/football/teams/6376.png",
+            "logo": "/assets/crests/football/deportivo.png",
             "score": 2
           },
           "winner": "draw",
@@ -1716,12 +1716,12 @@
           "league": "Liga F",
           "home": {
             "name": "CD Tenerife",
-            "logo": "https://media.api-sports.io/football/teams/1913.png",
+            "logo": "/assets/crests/football/cd-tenerife.png",
             "score": 0
           },
           "away": {
             "name": "Eibar",
-            "logo": "https://media.api-sports.io/football/teams/15225.png",
+            "logo": "/assets/crests/football/eibar.png",
             "score": 0
           },
           "winner": "draw",
@@ -1731,12 +1731,12 @@
           "league": "Frauen-BL",
           "home": {
             "name": "Freiburg",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+            "logo": "/assets/crests/football/sc-freiburg.png",
             "score": 0
           },
           "away": {
             "name": "Wolfsburg",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/138.png",
+            "logo": "/assets/crests/football/vfl-wolfsburg.png",
             "score": 2
           },
           "winner": "away",
@@ -1746,12 +1746,12 @@
           "league": "Liga F",
           "home": {
             "name": "Espanyol",
-            "logo": "https://media.api-sports.io/football/teams/1919.png",
+            "logo": "/assets/crests/football/espanyol.png",
             "score": 2
           },
           "away": {
             "name": "Sevilla",
-            "logo": "https://media.api-sports.io/football/teams/1920.png",
+            "logo": "/assets/crests/football/sevilla.png",
             "score": 0
           },
           "winner": "home",
@@ -1761,12 +1761,12 @@
           "league": "WSL",
           "home": {
             "name": "West Ham",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19975.png",
+            "logo": "/assets/crests/football/west-ham-united.png",
             "score": 2
           },
           "away": {
             "name": "Aston Villa",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20707.png",
+            "logo": "/assets/crests/football/aston-villa.png",
             "score": 1
           },
           "winner": "home",
@@ -1776,12 +1776,12 @@
           "league": "WSL",
           "home": {
             "name": "Birmingham",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19968.png",
+            "logo": "/assets/crests/football/birmingham-city.png",
             "score": 2
           },
           "away": {
             "name": "Liverpool",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19971.png",
+            "logo": "/assets/crests/football/liverpool.png",
             "score": 4
           },
           "winner": "away",
@@ -1791,12 +1791,12 @@
           "league": "Serie A",
           "home": {
             "name": "Como 1907",
-            "logo": "https://media.api-sports.io/football/teams/27960.png",
+            "logo": "/assets/crests/football/como-1907.png",
             "score": 1
           },
           "away": {
             "name": "Parma",
-            "logo": "https://media.api-sports.io/football/teams/19748.png",
+            "logo": "/assets/crests/football/parma.png",
             "score": 1
           },
           "winner": "draw",
@@ -1809,11 +1809,11 @@
           "league": "NCAA",
           "home": {
             "name": "Stonehill",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/284.png"
+            "logo": "/assets/crests/basketball/ncaa-284.png"
           },
           "away": {
             "name": "#7 LSU",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png"
+            "logo": "/assets/crests/basketball/ncaa-99.png"
           },
           "kickoff": "2026-12-15T17:00:00Z"
         },
@@ -1821,11 +1821,11 @@
           "league": "NCAA",
           "home": {
             "name": "Robert Morris",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2523.png"
+            "logo": "/assets/crests/basketball/ncaa-2523.png"
           },
           "away": {
             "name": "#23 West Virginia",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png"
+            "logo": "/assets/crests/basketball/ncaa-277.png"
           },
           "kickoff": "2026-12-16T00:00:00Z"
         },
@@ -1857,11 +1857,11 @@
           "league": "Liga F",
           "home": {
             "name": "CD Tenerife",
-            "logo": "https://media.api-sports.io/football/teams/1913.png"
+            "logo": "/assets/crests/football/cd-tenerife.png"
           },
           "away": {
             "name": "Alavés",
-            "logo": "https://media.api-sports.io/football/teams/17168.png"
+            "logo": "/assets/crests/football/alaves.png"
           },
           "kickoff": "2026-12-16T19:00:00Z"
         },
@@ -1869,11 +1869,11 @@
           "league": "Women's UCL",
           "home": {
             "name": "Roma",
-            "logo": "https://media.api-sports.io/football/teams/1892.png"
+            "logo": "/assets/crests/football/roma.png"
           },
           "away": {
             "name": "Real Madrid",
-            "logo": "https://media.api-sports.io/football/teams/15224.png"
+            "logo": "/assets/crests/football/real-madrid.png"
           },
           "kickoff": "2026-12-16T20:00:00Z"
         },
@@ -1881,11 +1881,11 @@
           "league": "Women's UCL",
           "home": {
             "name": "Bayern Munich",
-            "logo": "https://media.api-sports.io/football/teams/1860.png"
+            "logo": "/assets/crests/football/bayern-munich.png"
           },
           "away": {
             "name": "Barcelona",
-            "logo": "https://media.api-sports.io/football/teams/1918.png"
+            "logo": "/assets/crests/football/barcelona.png"
           },
           "kickoff": "2026-12-16T20:00:00Z"
         }

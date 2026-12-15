@@ -46,6 +46,9 @@ switch, so Vercel Web Analytics drops the page view), the cookie choice is
 request to Google Analytics, Google Tag Manager, Vercel Analytics or
 /api/subscribe is blocked. The run prints how many were blocked.
 
+It also counts images loaded from other domains on each side and fails if the
+Preview loads any (the site serves every crest and flag itself).
+
 Needs Playwright for Python and its Chromium (pip install playwright;
 python3 -m playwright install chromium). Not a repo dependency.
 """
@@ -110,6 +113,8 @@ class Run:
         self.images = {}
         self.blocked = 0
         self.leaked = []
+        self.outside = {}         # images from other domains: side -> {host: count}
+        self.side = None
         self.bypass_host = None   # the Preview's host: the only one that gets the secret
         self._bypass = None
 
@@ -138,6 +143,10 @@ class Run:
             return route.fulfill(status=200, body=self.data[path],
                                  headers={"Content-Type": "application/json; charset=utf-8"})
         if route.request.resource_type == "image":
+            host = urllib.parse.urlsplit(url).hostname
+            if host and host not in ("herfixtures.com", self.bypass_host):
+                seen = self.outside.setdefault(self.side, {})
+                seen[host] = seen.get(host, 0) + 1
             # Crests and flags come from outside CDNs that re-encode them on
             # each request; fetch each once per run so both sides get the same bytes.
             if url not in self.images:
@@ -229,6 +238,7 @@ def shoot_combo(ctx, start, width, theme, folder, now_ms):
 
 def shoot_side(browser, run, label, start, folder, now_ms):
     folder.mkdir(parents=True)
+    run.side = label
     for width, height in WIDTHS.items():
         for theme in THEMES:
             ctx = browser.new_context(viewport={"width": width, "height": height},
@@ -395,7 +405,12 @@ def main():
     tmp.rename(OUT)
     print("\n%d of %d screenshots identical." % (same, total))
     print("Analytics requests blocked: %d; got through: 0." % run.blocked)
+    for label in ("production", right):
+        hosts = run.outside.get(label, {})
+        print("Images from other domains, %s: %s" % (label, ", ".join("%s %d" % h for h in sorted(hosts.items())) or "none"))
     print("Open: %s" % (OUT / "compare.html"))
+    if run.outside.get(right):
+        sys.exit("The site must load no images from other domains (see above).")
 
 
 if __name__ == "__main__":

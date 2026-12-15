@@ -817,6 +817,8 @@ body {
   transition: background 0.4s, border-color 0.4s;
 }
 .gc-logo img { width: 100%; height: 100%; object-fit: contain; }
+/* With a crest: no disc, so the circle doesn't cut the crest's corners. */
+.gc-logo:has(img) { background: none; border: 0; border-radius: 0; overflow: visible; }
 .gc-name {
   font-size: 14px; font-weight: 600;
   color: var(--text); white-space: nowrap; transition: color 0.4s;
@@ -1011,10 +1013,6 @@ body {
   background: var(--blue); color: #fff; font: 600 15px 'DM Sans', sans-serif; white-space: nowrap;
 }
 .mhero__cap-add:focus-visible { outline: 2px solid var(--brand-fg); outline-offset: 3px; }
-
-/* API-Football's Juventus crest is a white outline: invert it to black in light mode
-   (pickers, Scores Strip, search results). */
-:root:not([data-theme="dark"]) img[src$="/football/teams/1886.png"] { filter: invert(1); }
 
 /* Controls */
 .mhero__controls { display: flex; justify-content: center; gap: 10px; margin-top: 16px; }
@@ -1649,15 +1647,15 @@ async function subscribeHer(emailId, leagueId, btn) {
   pointer-events: none;
 }
 [data-theme="dark"] .wnba-tile.is-selected { background: rgba(7,62,227,0.15); }
+/* Crests are never altered: no recolouring, no round cropping (15 Dec 2026). */
 .wnba-tile-logo {
   width: 36px; height: 36px; object-fit: contain;
-  border-radius: 50%;
 }
 /* Dark mode: a mid-grey disc behind every crest so black logos (Iowa, Saint-Malo)
    stay readable. #5A5A74 = 3.15:1 against black (WCAG non-text minimum is 3:1). */
 [data-theme="dark"] .wnba-tile-logo {
-  background: #5A5A74;
-  padding: 4px;
+  background: radial-gradient(circle closest-side, #5A5A74 98%, transparent);
+  padding: 5px;
   box-sizing: border-box;
 }
 .wnba-tile-emoji {
@@ -1878,22 +1876,22 @@ const WNBA_CONFIG = {
   leagueSlug:  'wnba',
   gaLabel:     'WNBA',
   teams: [
-    { name: "All teams",          slug: "wnba",                  logo: "https://a.espncdn.com/i/teamlogos/leagues/500/wnba.png" },
-    { name: "Atlanta Dream",      slug: "atlanta_dream",          logo: "https://a.espncdn.com/i/teamlogos/wnba/500/20.png" },
-    { name: "Chicago Sky",        slug: "chicago_sky",            logo: "https://a.espncdn.com/i/teamlogos/wnba/500/19.png" },
-    { name: "Connecticut Sun",    slug: "connecticut_sun",        logo: "https://a.espncdn.com/i/teamlogos/wnba/500/18.png" },
-    { name: "Dallas Wings",       slug: "dallas_wings",           logo: "https://a.espncdn.com/i/teamlogos/wnba/500/3.png" },
-    { name: "GS Valkyries",       slug: "golden_state_valkyries", logo: "https://a.espncdn.com/i/teamlogos/wnba/500/gs.png" },
-    { name: "Indiana Fever",      slug: "indiana_fever",          logo: "https://a.espncdn.com/i/teamlogos/wnba/500/5.png" },
-    { name: "Las Vegas Aces",     slug: "las_vegas_aces",         logo: "https://a.espncdn.com/i/teamlogos/wnba/500/17.png" },
-    { name: "LA Sparks",          slug: "los_angeles_sparks",     logo: "https://a.espncdn.com/i/teamlogos/wnba/500/6.png" },
-    { name: "Minnesota Lynx",     slug: "minnesota_lynx",         logo: "https://a.espncdn.com/i/teamlogos/wnba/500/8.png" },
-    { name: "NY Liberty",         slug: "new_york_liberty",       logo: "https://a.espncdn.com/i/teamlogos/wnba/500/9.png" },
-    { name: "Phoenix Mercury",    slug: "phoenix_mercury",        logo: "https://a.espncdn.com/i/teamlogos/wnba/500/11.png" },
-    { name: "Portland Fire",      slug: "portland_fire",          logo: "https://a.espncdn.com/i/teamlogos/wnba/500/por.png" },
-    { name: "Seattle Storm",      slug: "seattle_storm",          logo: "https://a.espncdn.com/i/teamlogos/wnba/500/14.png" },
-    { name: "Toronto Tempo",      slug: "toronto_tempo",          logo: "https://a.espncdn.com/i/teamlogos/wnba/500/tor.png" },
-    { name: "Washington Mystics", slug: "washington_mystics",     logo: "https://a.espncdn.com/i/teamlogos/wnba/500/16.png" },
+    { name: "All teams",          slug: "wnba",                  logo: "/assets/crests/basketball/wnba-league.png" },
+    { name: "Atlanta Dream",      slug: "atlanta_dream",          logo: "/assets/crests/basketball/wnba-20.png" },
+    { name: "Chicago Sky",        slug: "chicago_sky",            logo: "/assets/crests/basketball/wnba-19.png" },
+    { name: "Connecticut Sun",    slug: "connecticut_sun",        logo: "/assets/crests/basketball/wnba-18.png" },
+    { name: "Dallas Wings",       slug: "dallas_wings",           logo: "/assets/crests/basketball/wnba-3.png" },
+    { name: "GS Valkyries",       slug: "golden_state_valkyries", logo: "/assets/crests/basketball/wnba-gs.png" },
+    { name: "Indiana Fever",      slug: "indiana_fever",          logo: "/assets/crests/basketball/wnba-5.png" },
+    { name: "Las Vegas Aces",     slug: "las_vegas_aces",         logo: "/assets/crests/basketball/wnba-17.png" },
+    { name: "LA Sparks",          slug: "los_angeles_sparks",     logo: "/assets/crests/basketball/wnba-6.png" },
+    { name: "Minnesota Lynx",     slug: "minnesota_lynx",         logo: "/assets/crests/basketball/wnba-8.png" },
+    { name: "NY Liberty",         slug: "new_york_liberty",       logo: "/assets/crests/basketball/wnba-9.png" },
+    { name: "Phoenix Mercury",    slug: "phoenix_mercury",        logo: "/assets/crests/basketball/wnba-11.png" },
+    { name: "Portland Fire",      slug: "portland_fire",          logo: "/assets/crests/basketball/wnba-por.png" },
+    { name: "Seattle Storm",      slug: "seattle_storm",          logo: "/assets/crests/basketball/wnba-14.png" },
+    { name: "Toronto Tempo",      slug: "toronto_tempo",          logo: "/assets/crests/basketball/wnba-tor.png" },
+    { name: "Washington Mystics", slug: "washington_mystics",     logo: "/assets/crests/basketball/wnba-16.png" },
   ]
 };
 
@@ -1901,23 +1899,23 @@ const NWSL_CONFIG = {
   leagueSlug:  'nwsl',
   gaLabel:     'NWSL',
   teams: [
-    { name: "All teams",           slug: "nwsl",                       logo: "https://a.espncdn.com/i/leaguelogos/soccer/500/2323.png" },
-    { name: "Angel City FC",       slug: "nwsl_angel_city",             logo: "https://a.espncdn.com/i/teamlogos/soccer/500/21422.png" },
-    { name: "Bay FC",              slug: "nwsl_bay_fc",                 logo: "https://a.espncdn.com/i/teamlogos/soccer/500/22187.png" },
-    { name: "Boston Legacy FC",    slug: "nwsl_boston_legacy",          logo: "https://a.espncdn.com/i/teamlogos/soccer/500/131562.png" },
-    { name: "Chicago Stars FC",    slug: "nwsl_chicago_red_stars",      logo: "https://a.espncdn.com/i/teamlogos/soccer/500/15360.png" },
-    { name: "Denver Summit FC",    slug: "nwsl_denver_summit",          logo: "https://a.espncdn.com/i/teamlogos/soccer/500/131563.png" },
-    { name: "Gotham FC",           slug: "nwsl_gotham_fc",              logo: "https://a.espncdn.com/i/teamlogos/soccer/500/15364.png" },
-    { name: "Houston Dash",        slug: "nwsl_houston_dash",           logo: "https://a.espncdn.com/i/teamlogos/soccer/500/17346.png" },
-    { name: "Kansas City Current", slug: "nwsl_kansas_city",            logo: "https://a.espncdn.com/i/teamlogos/soccer/500/20907.png" },
-    { name: "NC Courage",          slug: "nwsl_north_carolina_courage", logo: "https://a.espncdn.com/i/teamlogos/soccer/500/15366.png" },
-    { name: "Orlando Pride",       slug: "nwsl_orlando_pride",          logo: "https://a.espncdn.com/i/teamlogos/soccer/500/18206.png" },
-    { name: "Portland Thorns",     slug: "nwsl_portland_thorns",        logo: "https://a.espncdn.com/i/teamlogos/soccer/500/15362.png" },
-    { name: "Racing Louisville",   slug: "nwsl_racing_louisville",      logo: "https://a.espncdn.com/i/teamlogos/soccer/500/20905.png" },
-    { name: "San Diego Wave",      slug: "nwsl_san_diego_wave",         logo: "https://a.espncdn.com/i/teamlogos/soccer/500/21423.png" },
-    { name: "Seattle Reign",       slug: "nwsl_seattle_reign",          logo: "https://a.espncdn.com/i/teamlogos/soccer/500/15363.png" },
-    { name: "Utah Royals",         slug: "nwsl_utah_royals",            logo: "https://a.espncdn.com/i/teamlogos/soccer/500/19141.png" },
-    { name: "Washington Spirit",   slug: "nwsl_washington_spirit",      logo: "https://a.espncdn.com/i/teamlogos/soccer/500/15365.png" },
+    { name: "All teams",           slug: "nwsl",                       logo: "/assets/crests/football/nwsl-league.png" },
+    { name: "Angel City FC",       slug: "nwsl_angel_city",             logo: "/assets/crests/football/angel-city-fc.png" },
+    { name: "Bay FC",              slug: "nwsl_bay_fc",                 logo: "/assets/crests/football/bay-fc.png" },
+    { name: "Boston Legacy FC",    slug: "nwsl_boston_legacy",          logo: "/assets/crests/football/boston-legacy-fc.png" },
+    { name: "Chicago Stars FC",    slug: "nwsl_chicago_red_stars",      logo: "/assets/crests/football/chicago-stars-fc.png" },
+    { name: "Denver Summit FC",    slug: "nwsl_denver_summit",          logo: "/assets/crests/football/denver-summit-fc.png" },
+    { name: "Gotham FC",           slug: "nwsl_gotham_fc",              logo: "/assets/crests/football/gotham-fc.png" },
+    { name: "Houston Dash",        slug: "nwsl_houston_dash",           logo: "/assets/crests/football/houston-dash.png" },
+    { name: "Kansas City Current", slug: "nwsl_kansas_city",            logo: "/assets/crests/football/kansas-city-current.png" },
+    { name: "NC Courage",          slug: "nwsl_north_carolina_courage", logo: "/assets/crests/football/nc-courage.png" },
+    { name: "Orlando Pride",       slug: "nwsl_orlando_pride",          logo: "/assets/crests/football/orlando-pride.png" },
+    { name: "Portland Thorns",     slug: "nwsl_portland_thorns",        logo: "/assets/crests/football/portland-thorns.png" },
+    { name: "Racing Louisville",   slug: "nwsl_racing_louisville",      logo: "/assets/crests/football/racing-louisville.png" },
+    { name: "San Diego Wave",      slug: "nwsl_san_diego_wave",         logo: "/assets/crests/football/san-diego-wave.png" },
+    { name: "Seattle Reign",       slug: "nwsl_seattle_reign",          logo: "/assets/crests/football/seattle-reign.png" },
+    { name: "Utah Royals",         slug: "nwsl_utah_royals",            logo: "/assets/crests/football/utah-royals.png" },
+    { name: "Washington Spirit",   slug: "nwsl_washington_spirit",      logo: "/assets/crests/football/washington-spirit.png" },
   ]
 };
 
@@ -1926,22 +1924,22 @@ const LIGA_F_CONFIG = {
   gaLabel:     'Liga F',
   teams: [
     { name: "All teams",      slug: "liga_f",                  emoji: "🇪🇸" },
-    { name: "Alavés",         slug: "liga_f_alaves",           logo: "https://a.espncdn.com/i/teamlogos/soccer/500/21378.png" },
-    { name: "Athletic Club",  slug: "liga_f_athletic_club",    logo: "https://a.espncdn.com/i/teamlogos/soccer/500/21372.png" },
-    { name: "Atlético Madrid",slug: "liga_f_atletico_madrid",  logo: "https://a.espncdn.com/i/teamlogos/soccer/500/20093.png" },
-    { name: "Barcelona",      slug: "liga_f_barcelona",        logo: "https://a.espncdn.com/i/teamlogos/soccer/500/20091.png" },
-    { name: "CD Tenerife",    slug: "liga_f_tenerife",         logo: "https://a.espncdn.com/i/teamlogos/soccer/500/131393.png" },
-    { name: "Deportivo",      slug: "liga_f_deportivo",        logo: "https://a.espncdn.com/i/teamlogos/soccer/500/21145.png" },
-    { name: "Dux Logroño",    slug: "liga_f_dux_logrono",      logo: "https://a.espncdn.com/i/teamlogos/soccer/500/21175.png" },
-    { name: "Eibar",          slug: "liga_f_eibar",            logo: "https://a.espncdn.com/i/teamlogos/soccer/500/21376.png" },
-    { name: "Espanyol",       slug: "liga_f_espanyol",         logo: "https://a.espncdn.com/i/teamlogos/soccer/500/21154.png" },
-    { name: "FC Badalona",    slug: "liga_f_badalona",         logo: "https://a.espncdn.com/i/teamlogos/soccer/500/21149.png" },
-    { name: "Granada",        slug: "liga_f_granada",          logo: "https://a.espncdn.com/i/teamlogos/soccer/500/21140.png" },
-    { name: "Madrid CFF",     slug: "liga_f_madrid_cff",       logo: "https://a.espncdn.com/i/teamlogos/soccer/500/21425.png" },
-    { name: "Real Madrid",    slug: "liga_f_real_madrid",      logo: "https://a.espncdn.com/i/teamlogos/soccer/500/21128.png" },
-    { name: "Real Sociedad",  slug: "liga_f_real_sociedad",    logo: "https://a.espncdn.com/i/teamlogos/soccer/500/21428.png" },
-    { name: "Sevilla",        slug: "liga_f_sevilla",          logo: "https://a.espncdn.com/i/teamlogos/soccer/500/21424.png" },
-    { name: "Valencia",       slug: "liga_f_valencia",         logo: "https://a.espncdn.com/i/teamlogos/soccer/500/21374.png" },
+    { name: "Alavés",         slug: "liga_f_alaves",           logo: "/assets/crests/football/alaves.png" },
+    { name: "Athletic Club",  slug: "liga_f_athletic_club",    logo: "/assets/crests/football/athletic-club.png" },
+    { name: "Atlético Madrid",slug: "liga_f_atletico_madrid",  logo: "/assets/crests/football/atletico-madrid.png" },
+    { name: "Barcelona",      slug: "liga_f_barcelona",        logo: "/assets/crests/football/barcelona.png" },
+    { name: "CD Tenerife",    slug: "liga_f_tenerife",         logo: "/assets/crests/football/cd-tenerife.png" },
+    { name: "Deportivo",      slug: "liga_f_deportivo",        logo: "/assets/crests/football/deportivo.png" },
+    { name: "Eibar",          slug: "liga_f_eibar",            logo: "/assets/crests/football/eibar.png" },
+    { name: "Espanyol",       slug: "liga_f_espanyol",         logo: "/assets/crests/football/espanyol.png" },
+    { name: "FC Badalona",    slug: "liga_f_badalona",         logo: "/assets/crests/football/fc-badalona.png" },
+    { name: "Granada",        slug: "liga_f_granada",          logo: "/assets/crests/football/granada.png" },
+    { name: "Logroño United", slug: "liga_f_dux_logrono",      logo: "/assets/crests/football/dux-logrono.png" },
+    { name: "Madrid CFF",     slug: "liga_f_madrid_cff",       logo: "/assets/crests/football/madrid-cff.png" },
+    { name: "Real Madrid",    slug: "liga_f_real_madrid",      logo: "/assets/crests/football/real-madrid.png" },
+    { name: "Real Sociedad",  slug: "liga_f_real_sociedad",    logo: "/assets/crests/football/real-sociedad.png" },
+    { name: "Sevilla",        slug: "liga_f_sevilla",          logo: "/assets/crests/football/sevilla.png" },
+    { name: "Valencia",       slug: "liga_f_valencia",         logo: "/assets/crests/football/valencia.png" },
   ]
 };
 
@@ -1950,60 +1948,60 @@ const WSL_CONFIG = {
   gaLabel:     'WSL',
   teams: [
     { name: "All teams",              slug: "wsl",                         emoji: "⚽" },
-    { name: "Arsenal",                slug: "wsl_arsenal",                 logo: "https://a.espncdn.com/i/teamlogos/soccer/500/19973.png" },
-    { name: "Aston Villa",            slug: "wsl_aston_villa",             logo: "https://a.espncdn.com/i/teamlogos/soccer/500/20707.png" },
-    { name: "Birmingham City",        slug: "wsl_birmingham_city",         logo: "https://a.espncdn.com/i/teamlogos/soccer/500/19968.png" },
-    { name: "Brighton",               slug: "wsl_brighton",                logo: "https://a.espncdn.com/i/teamlogos/soccer/500/19976.png" },
-    { name: "Charlton Athletic",      slug: "wsl_charlton",                logo: "https://a.espncdn.com/i/teamlogos/soccer/500/21035.png" },
-    { name: "Chelsea",                slug: "wsl_chelsea",                 logo: "https://a.espncdn.com/i/teamlogos/soccer/500/19970.png" },
-    { name: "Crystal Palace",         slug: "wsl_crystal_palace",          logo: "https://a.espncdn.com/i/teamlogos/soccer/500/21037.png" },
-    { name: "Everton",                slug: "wsl_everton",                 logo: "https://a.espncdn.com/i/teamlogos/soccer/500/19972.png" },
-    { name: "Liverpool",              slug: "wsl_liverpool",               logo: "https://a.espncdn.com/i/teamlogos/soccer/500/19971.png" },
-    { name: "London City Lionesses",  slug: "wsl_london_city_lionesses",   logo: "https://a.espncdn.com/i/teamlogos/soccer/500/21053.png" },
-    { name: "Manchester City",        slug: "wsl_man_city",                logo: "https://a.espncdn.com/i/teamlogos/soccer/500/19257.png" },
-    { name: "Manchester United",      slug: "wsl_man_united",              logo: "https://a.espncdn.com/i/teamlogos/soccer/500/20061.png" },
-    { name: "Tottenham Hotspur",      slug: "wsl_tottenham",               logo: "https://a.espncdn.com/i/teamlogos/soccer/500/20062.png" },
-    { name: "West Ham United",        slug: "wsl_west_ham",                logo: "https://a.espncdn.com/i/teamlogos/soccer/500/19975.png" },
+    { name: "Arsenal",                slug: "wsl_arsenal",                 logo: "/assets/crests/football/arsenal.png" },
+    { name: "Aston Villa",            slug: "wsl_aston_villa",             logo: "/assets/crests/football/aston-villa.png" },
+    { name: "Birmingham City",        slug: "wsl_birmingham_city",         logo: "/assets/crests/football/birmingham-city.png" },
+    { name: "Brighton",               slug: "wsl_brighton",                logo: "/assets/crests/football/brighton.png" },
+    { name: "Charlton Athletic",      slug: "wsl_charlton",                logo: "/assets/crests/football/charlton-athletic.png" },
+    { name: "Chelsea",                slug: "wsl_chelsea",                 logo: "/assets/crests/football/chelsea.png" },
+    { name: "Crystal Palace",         slug: "wsl_crystal_palace",          logo: "/assets/crests/football/crystal-palace.png" },
+    { name: "Everton",                slug: "wsl_everton",                 logo: "/assets/crests/football/everton.png" },
+    { name: "Liverpool",              slug: "wsl_liverpool",               logo: "/assets/crests/football/liverpool.png" },
+    { name: "London City Lionesses",  slug: "wsl_london_city_lionesses",   logo: "/assets/crests/football/london-city-lionesses.png" },
+    { name: "Manchester City",        slug: "wsl_man_city",                logo: "/assets/crests/football/manchester-city.png" },
+    { name: "Manchester United",      slug: "wsl_man_united",              logo: "/assets/crests/football/manchester-united.png" },
+    { name: "Tottenham Hotspur",      slug: "wsl_tottenham",               logo: "/assets/crests/football/tottenham-hotspur.png" },
+    { name: "West Ham United",        slug: "wsl_west_ham",                logo: "/assets/crests/football/west-ham-united.png" },
   ],
 };
 
-// Eredivisie Women (Netherlands): feed from api-football; logos are the clubs' ESPN crests.
+// Eredivisie Women (Netherlands): feed from api-football; crests are our own files (feeds/crests.json).
 const EREDIVISIE_WOMEN_CONFIG = {
   leagueSlug:  'eredivisie_women',
   gaLabel:     'Eredivisie Women',
   teams: [
     { name: "All teams",      slug: "eredivisie_women",               emoji: "🇳🇱" },
-    { name: "ADO Den Haag",  slug: "eredivisie_women_ado_den_haag", logo: "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png" },
-    { name: "Ajax",          slug: "eredivisie_women_ajax",         logo: "https://a.espncdn.com/i/teamlogos/soccer/500/139.png" },
-    { name: "AZ",            slug: "eredivisie_women_az",           logo: "https://a.espncdn.com/i/teamlogos/soccer/500/140.png" },
-    { name: "De Graafschap", slug: "eredivisie_women_de_graafschap",logo: "https://a.espncdn.com/i/teamlogos/soccer/500/144.png" },
-    { name: "FC Twente",     slug: "eredivisie_women_twente",       logo: "https://a.espncdn.com/i/teamlogos/soccer/500/152.png" },
-    { name: "FC Utrecht",    slug: "eredivisie_women_utrecht",      logo: "https://a.espncdn.com/i/teamlogos/soccer/500/153.png" },
-    { name: "Feyenoord",     slug: "eredivisie_women_feyenoord",    logo: "https://a.espncdn.com/i/teamlogos/soccer/500/142.png" },
-    { name: "Heerenveen",    slug: "eredivisie_women_heerenveen",   logo: "https://a.espncdn.com/i/teamlogos/soccer/500/146.png" },
-    { name: "PEC Zwolle",    slug: "eredivisie_women_pec_zwolle",   logo: "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png" },
-    { name: "PSV",           slug: "eredivisie_women_psv",          logo: "https://a.espncdn.com/i/teamlogos/soccer/500/148.png" },
+    { name: "ADO Den Haag",  slug: "eredivisie_women_ado_den_haag", logo: "/assets/crests/football/ado-den-haag.png" },
+    { name: "Ajax",          slug: "eredivisie_women_ajax",         logo: "/assets/crests/football/ajax.png" },
+    { name: "AZ",            slug: "eredivisie_women_az",           logo: "/assets/crests/football/az.png" },
+    { name: "De Graafschap", slug: "eredivisie_women_de_graafschap",logo: "/assets/crests/football/de-graafschap.png" },
+    { name: "FC Twente",     slug: "eredivisie_women_twente",       logo: "/assets/crests/football/fc-twente.png" },
+    { name: "FC Utrecht",    slug: "eredivisie_women_utrecht",      logo: "/assets/crests/football/fc-utrecht.svg" },
+    { name: "Feyenoord",     slug: "eredivisie_women_feyenoord",    logo: "/assets/crests/football/feyenoord.png" },
+    { name: "Heerenveen",    slug: "eredivisie_women_heerenveen",   logo: "/assets/crests/football/heerenveen.png" },
+    { name: "PEC Zwolle",    slug: "eredivisie_women_pec_zwolle",   logo: "/assets/crests/football/pec-zwolle.png" },
+    { name: "PSV",           slug: "eredivisie_women_psv",          logo: "/assets/crests/football/psv.png" },
   ]
 };
 
-// Serie A Women (Italy): feed + crests from API-Football (licensed plan).
+// Serie A Women (Italy): feed from API-Football, crests are our own files.
 const SERIE_A_WOMEN_CONFIG = {
   leagueSlug:  'serie_a_women',
   gaLabel:     'Serie A Women',
   teams: [
     { name: "All teams",    slug: "serie_a_women",             emoji: "🇮🇹" },
-    { name: "AC Milan",   slug: "serie_a_women_ac_milan",   logo: "https://media.api-sports.io/football/teams/1893.png" },
-    { name: "Como 1907",  slug: "serie_a_women_como_1907",  logo: "https://media.api-sports.io/football/teams/27960.png" },
-    { name: "Como Women", slug: "serie_a_women_como_women", logo: "https://media.api-sports.io/football/teams/19747.png" },
-    { name: "Fiorentina", slug: "serie_a_women_fiorentina", logo: "https://media.api-sports.io/football/teams/1880.png" },
-    { name: "Inter",      slug: "serie_a_women_inter",      logo: "https://media.api-sports.io/football/teams/7533.png" },
-    { name: "Juventus",   slug: "serie_a_women_juventus",   logo: "https://media.api-sports.io/football/teams/1886.png" },
-    { name: "Lazio",      slug: "serie_a_women_lazio",      logo: "https://media.api-sports.io/football/teams/17369.png" },
-    { name: "Napoli",     slug: "serie_a_women_napoli",     logo: "https://media.api-sports.io/football/teams/14432.png" },
-    { name: "Parma",      slug: "serie_a_women_parma",      logo: "https://media.api-sports.io/football/teams/19748.png" },
-    { name: "Roma",       slug: "serie_a_women_roma",       logo: "https://media.api-sports.io/football/teams/1892.png" },
-    { name: "Sassuolo",   slug: "serie_a_women_sassuolo",   logo: "https://media.api-sports.io/football/teams/1889.png" },
-    { name: "Ternana",    slug: "serie_a_women_ternana",    logo: "https://media.api-sports.io/football/teams/23669.png" },
+    { name: "AC Milan",   slug: "serie_a_women_ac_milan",   logo: "/assets/crests/football/ac-milan.png" },
+    { name: "Como 1907",  slug: "serie_a_women_como_1907",  logo: "/assets/crests/football/como-1907.png" },
+    { name: "Como Women", slug: "serie_a_women_como_women", logo: "/assets/crests/football/como-women.png" },
+    { name: "Fiorentina", slug: "serie_a_women_fiorentina", logo: "/assets/crests/football/fiorentina.png" },
+    { name: "Inter",      slug: "serie_a_women_inter",      logo: "/assets/crests/football/inter.png" },
+    { name: "Juventus",   slug: "serie_a_women_juventus",   logo: "/assets/crests/football/juventus.png" },
+    { name: "Lazio",      slug: "serie_a_women_lazio",      logo: "/assets/crests/football/lazio.png" },
+    { name: "Napoli",     slug: "serie_a_women_napoli",     logo: "/assets/crests/football/napoli.png" },
+    { name: "Parma",      slug: "serie_a_women_parma",      logo: "/assets/crests/football/parma.png" },
+    { name: "Roma",       slug: "serie_a_women_roma",       logo: "/assets/crests/football/roma.png" },
+    { name: "Sassuolo",   slug: "serie_a_women_sassuolo",   logo: "/assets/crests/football/sassuolo.png" },
+    { name: "Ternana",    slug: "serie_a_women_ternana",    logo: "/assets/crests/football/ternana.png" },
   ]
 };
 
@@ -2012,18 +2010,18 @@ const PREMIERE_LIGUE_CONFIG = {
   gaLabel:     'Premiere Ligue',
   teams: [
     { name: "All teams",                 slug: "premiere_ligue",                               emoji: "⚽" },
-    { name: "FC Fleury 91",              slug: "premiere_ligue_fleury",                      logo: "https://a.espncdn.com/i/teamlogos/soccer/500/21637.png" },
-    { name: "Le Havre",                  slug: "premiere_ligue_le_havre",                    logo: "https://a.espncdn.com/i/teamlogos/soccer/500/21635.png" },
-    { name: "Lens",                      slug: "premiere_ligue_lens",                        logo: "https://a.espncdn.com/i/teamlogos/soccer/500/175.png" },
-    { name: "Marseille",                 slug: "premiere_ligue_marseille",                   logo: "https://a.espncdn.com/i/teamlogos/soccer/500/176.png" },
-    { name: "Montpellier",               slug: "premiere_ligue_montpellier",                 logo: "https://a.espncdn.com/i/teamlogos/soccer/500/21638.png" },
-    { name: "Nantes",                    slug: "premiere_ligue_nantes",                      logo: "https://a.espncdn.com/i/teamlogos/soccer/500/165.png" },
-    { name: "OL Lyonnes",                slug: "premiere_ligue_ol_lyonnes",                  logo: "https://a.espncdn.com/i/teamlogos/soccer/500/19256.png" },
-    { name: "Paris FC",                  slug: "premiere_ligue_paris_fc",                    logo: "https://a.espncdn.com/i/teamlogos/soccer/500/21640.png" },
-    { name: "Paris Saint-Germain",       slug: "premiere_ligue_psg",                         logo: "https://a.espncdn.com/i/teamlogos/soccer/500/19258.png" },
-    { name: "Saint-Malo",                slug: "premiere_ligue_saint_malo",                  logo: "/assets/team-logos/saint-malo.png" },
-    { name: "Strasbourg",                slug: "premiere_ligue_strasbourg",                  logo: "https://a.espncdn.com/i/teamlogos/soccer/500/180.png" },
-    { name: "Toulouse",                  slug: "premiere_ligue_toulouse",                    logo: "https://a.espncdn.com/i/teamlogos/soccer/500/179.png" },
+    { name: "FC Fleury 91",              slug: "premiere_ligue_fleury",                      logo: "/assets/crests/football/fc-fleury-91.png" },
+    { name: "Le Havre",                  slug: "premiere_ligue_le_havre",                    logo: "/assets/crests/football/le-havre.png" },
+    { name: "Lens",                      slug: "premiere_ligue_lens",                        logo: "/assets/crests/football/lens.png" },
+    { name: "Marseille",                 slug: "premiere_ligue_marseille",                   logo: "/assets/crests/football/marseille.png" },
+    { name: "Montpellier",               slug: "premiere_ligue_montpellier",                 logo: "/assets/crests/football/montpellier.png" },
+    { name: "Nantes",                    slug: "premiere_ligue_nantes",                      logo: "/assets/crests/football/nantes.png" },
+    { name: "OL Lyonnes",                slug: "premiere_ligue_ol_lyonnes",                  logo: "/assets/crests/football/ol-lyonnes.png" },
+    { name: "Paris FC",                  slug: "premiere_ligue_paris_fc",                    logo: "/assets/crests/football/paris-fc.png" },
+    { name: "Paris Saint-Germain",       slug: "premiere_ligue_psg",                         logo: "/assets/crests/football/paris-saint-germain.png" },
+    { name: "Saint-Malo",                slug: "premiere_ligue_saint_malo",                  logo: "/assets/crests/football/saint-malo.png" },
+    { name: "Strasbourg",                slug: "premiere_ligue_strasbourg",                  logo: "/assets/crests/football/strasbourg.png" },
+    { name: "Toulouse",                  slug: "premiere_ligue_toulouse",                    logo: "/assets/crests/football/toulouse.png" },
   ],
 };
 
@@ -2032,17 +2030,17 @@ const A_LEAGUE_WOMEN_CONFIG = {
   gaLabel:     'A-League Women',
   teams: [
     { name: "All teams",                 slug: "a_league_women",                               emoji: "⚽" },
-    { name: "Adelaide United",           slug: "a_league_women_adelaide_united",             logo: "https://a.espncdn.com/i/teamlogos/soccer/500/20286.png" },
-    { name: "Brisbane Roar",             slug: "a_league_women_brisbane_roar",               logo: "https://a.espncdn.com/i/teamlogos/soccer/500/20281.png" },
-    { name: "Canberra United",           slug: "a_league_women_canberra_united",             logo: "https://a.espncdn.com/i/teamlogos/soccer/500/20288.png" },
-    { name: "Central Coast Mariners",    slug: "a_league_women_central_coast_mariners",      logo: "https://a.espncdn.com/i/teamlogos/soccer/500/5325.png" },
-    { name: "Melbourne City",            slug: "a_league_women_melbourne_city",              logo: "https://a.espncdn.com/i/teamlogos/soccer/500/20280.png" },
-    { name: "Melbourne Victory",         slug: "a_league_women_melbourne_victory",           logo: "https://a.espncdn.com/i/teamlogos/soccer/500/20284.png" },
-    { name: "Newcastle Jets",            slug: "a_league_women_newcastle_jets",              logo: "https://a.espncdn.com/i/teamlogos/soccer/500/20287.png" },
-    { name: "Perth Glory",               slug: "a_league_women_perth_glory",                 logo: "https://a.espncdn.com/i/teamlogos/soccer/500/20282.png" },
-    { name: "Sydney FC",                 slug: "a_league_women_sydney_fc",                   logo: "https://a.espncdn.com/i/teamlogos/soccer/500/20285.png" },
-    { name: "Wellington Phoenix",        slug: "a_league_women_wellington_phoenix",          logo: "https://a.espncdn.com/i/teamlogos/soccer/500/21133.png" },
-    { name: "Western Sydney Wanderers",  slug: "a_league_women_western_sydney_wanderers",    logo: "https://a.espncdn.com/i/teamlogos/soccer/500/20283.png" },
+    { name: "Adelaide United",           slug: "a_league_women_adelaide_united",             logo: "/assets/crests/football/adelaide-united.png" },
+    { name: "Brisbane Roar",             slug: "a_league_women_brisbane_roar",               logo: "/assets/crests/football/brisbane-roar.png" },
+    { name: "Canberra United",           slug: "a_league_women_canberra_united",             logo: "/assets/crests/football/canberra-united.svg" },
+    { name: "Central Coast Mariners",    slug: "a_league_women_central_coast_mariners",      logo: "/assets/crests/football/central-coast-mariners.png" },
+    { name: "Melbourne City",            slug: "a_league_women_melbourne_city",              logo: "/assets/crests/football/melbourne-city.png" },
+    { name: "Melbourne Victory",         slug: "a_league_women_melbourne_victory",           logo: "/assets/crests/football/melbourne-victory.png" },
+    { name: "Newcastle Jets",            slug: "a_league_women_newcastle_jets",              logo: "/assets/crests/football/newcastle-jets.png" },
+    { name: "Perth Glory",               slug: "a_league_women_perth_glory",                 logo: "/assets/crests/football/perth-glory.png" },
+    { name: "Sydney FC",                 slug: "a_league_women_sydney_fc",                   logo: "/assets/crests/football/sydney-fc.png" },
+    { name: "Wellington Phoenix",        slug: "a_league_women_wellington_phoenix",          logo: "/assets/crests/football/wellington-phoenix.png" },
+    { name: "Western Sydney Wanderers",  slug: "a_league_women_western_sydney_wanderers",    logo: "/assets/crests/football/western-sydney-wanderers.png" },
   ],
 };
 
@@ -2051,24 +2049,24 @@ const LIGA_MX_FEMENIL_CONFIG = {
   gaLabel:     'Liga MX Femenil',
   teams: [
     { name: "All teams",               slug: "liga_mx_femenil",               emoji: "⚽" },
-    { name: "América",                 slug: "liga_mx_femenil_america",       logo: "https://a.espncdn.com/i/teamlogos/soccer/500/22415.png" },
-    { name: "Atlante",                 slug: "liga_mx_femenil_atlante",       logo: "https://a.espncdn.com/i/teamlogos/soccer/500/133989.png" },
-    { name: "Atlas",                   slug: "liga_mx_femenil_atlas",         logo: "https://a.espncdn.com/i/teamlogos/soccer/500/216.png" },
-    { name: "Atlético de San Luis",    slug: "liga_mx_femenil_san_luis",      logo: "https://a.espncdn.com/i/teamlogos/soccer/500/15720.png" },
-    { name: "Cruz Azul",               slug: "liga_mx_femenil_cruz_azul",     logo: "https://a.espncdn.com/i/teamlogos/soccer/500/133982.png" },
-    { name: "FC Juárez",               slug: "liga_mx_femenil_juarez",        logo: "https://a.espncdn.com/i/teamlogos/soccer/500/133984.png" },
-    { name: "Guadalajara",             slug: "liga_mx_femenil_guadalajara",   logo: "https://a.espncdn.com/i/teamlogos/soccer/500/22416.png" },
-    { name: "León",                    slug: "liga_mx_femenil_leon",          logo: "https://a.espncdn.com/i/teamlogos/soccer/500/133986.png" },
-    { name: "Monterrey",               slug: "liga_mx_femenil_monterrey",     logo: "https://a.espncdn.com/i/teamlogos/soccer/500/21537.png" },
-    { name: "Necaxa",                  slug: "liga_mx_femenil_necaxa",        logo: "https://a.espncdn.com/i/teamlogos/soccer/500/229.png" },
-    { name: "Pachuca",                 slug: "liga_mx_femenil_pachuca",       logo: "https://a.espncdn.com/i/teamlogos/soccer/500/22414.png" },
-    { name: "Puebla",                  slug: "liga_mx_femenil_puebla",        logo: "https://a.espncdn.com/i/teamlogos/soccer/500/133991.png" },
-    { name: "Pumas UNAM",              slug: "liga_mx_femenil_pumas",         logo: "https://a.espncdn.com/i/teamlogos/soccer/500/133981.png" },
-    { name: "Querétaro",               slug: "liga_mx_femenil_queretaro",     logo: "https://a.espncdn.com/i/teamlogos/soccer/500/133987.png" },
-    { name: "Santos",                  slug: "liga_mx_femenil_santos",        logo: "https://a.espncdn.com/i/teamlogos/soccer/500/133985.png" },
-    { name: "Tigres UANL",             slug: "liga_mx_femenil_tigres",        logo: "https://a.espncdn.com/i/teamlogos/soccer/500/22413.png" },
-    { name: "Tijuana",                 slug: "liga_mx_femenil_tijuana",       logo: "https://a.espncdn.com/i/teamlogos/soccer/500/22417.png" },
-    { name: "Toluca",                  slug: "liga_mx_femenil_toluca",        logo: "https://a.espncdn.com/i/teamlogos/soccer/500/133988.png" },
+    { name: "América",                 slug: "liga_mx_femenil_america",       logo: "/assets/crests/football/america.png" },
+    { name: "Atlante",                 slug: "liga_mx_femenil_atlante",       logo: "/assets/crests/football/atlante.png" },
+    { name: "Atlas",                   slug: "liga_mx_femenil_atlas",         logo: "/assets/crests/football/atlas.png" },
+    { name: "Atlético de San Luis",    slug: "liga_mx_femenil_san_luis",      logo: "/assets/crests/football/atletico-de-san-luis.png" },
+    { name: "Cruz Azul",               slug: "liga_mx_femenil_cruz_azul",     logo: "/assets/crests/football/cruz-azul.png" },
+    { name: "FC Juárez",               slug: "liga_mx_femenil_juarez",        logo: "/assets/crests/football/fc-juarez.png" },
+    { name: "Guadalajara",             slug: "liga_mx_femenil_guadalajara",   logo: "/assets/crests/football/guadalajara.png" },
+    { name: "León",                    slug: "liga_mx_femenil_leon",          logo: "/assets/crests/football/leon.png" },
+    { name: "Monterrey",               slug: "liga_mx_femenil_monterrey",     logo: "/assets/crests/football/monterrey.png" },
+    { name: "Necaxa",                  slug: "liga_mx_femenil_necaxa",        logo: "/assets/crests/football/necaxa.png" },
+    { name: "Pachuca",                 slug: "liga_mx_femenil_pachuca",       logo: "/assets/crests/football/pachuca.svg" },
+    { name: "Puebla",                  slug: "liga_mx_femenil_puebla",        logo: "/assets/crests/football/puebla.png" },
+    { name: "Pumas UNAM",              slug: "liga_mx_femenil_pumas",         logo: "/assets/crests/football/pumas-unam.png" },
+    { name: "Querétaro",               slug: "liga_mx_femenil_queretaro",     logo: "/assets/crests/football/queretaro.png" },
+    { name: "Santos",                  slug: "liga_mx_femenil_santos",        logo: "/assets/crests/football/santos-laguna.png" },
+    { name: "Tigres UANL",             slug: "liga_mx_femenil_tigres",        logo: "/assets/crests/football/tigres-uanl.png" },
+    { name: "Tijuana",                 slug: "liga_mx_femenil_tijuana",       logo: "/assets/crests/football/tijuana.png" },
+    { name: "Toluca",                  slug: "liga_mx_femenil_toluca",        logo: "/assets/crests/football/toluca.png" },
   ],
 };
 
@@ -2079,22 +2077,22 @@ const NCAA_WBB_CONFIG = {
   sub:         'Pick the Top 25 feed, your programmes, or both — each adds a separate feed to your calendar.',
   teams: [
     { name: "Top 25 games",      slug: "ncaa_wbb",                  emoji: "🏀" },
-    { name: "South Carolina",    slug: "ncaa_wbb_south_carolina",    logo: "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png" },
-    { name: "UConn",             slug: "ncaa_wbb_uconn",             logo: "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png" },
-    { name: "UCLA",              slug: "ncaa_wbb_ucla",              logo: "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png" },
-    { name: "USC",               slug: "ncaa_wbb_usc",               logo: "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png" },
-    { name: "LSU",               slug: "ncaa_wbb_lsu",               logo: "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png" },
-    { name: "Iowa",              slug: "ncaa_wbb_iowa",              logo: "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png" },
-    { name: "Texas",             slug: "ncaa_wbb_texas",             logo: "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png" },
-    { name: "Notre Dame",        slug: "ncaa_wbb_notre_dame",        logo: "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png" },
-    { name: "Duke",              slug: "ncaa_wbb_duke",              logo: "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png" },
-    { name: "Michigan",          slug: "ncaa_wbb_michigan",          logo: "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png" },
-    { name: "Tennessee",         slug: "ncaa_wbb_tennessee",         logo: "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png" },
-    { name: "Stanford",          slug: "ncaa_wbb_stanford",          logo: "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png" },
-    { name: "Ohio State",        slug: "ncaa_wbb_ohio_state",        logo: "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png" },
-    { name: "Oklahoma",          slug: "ncaa_wbb_oklahoma",          logo: "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png" },
-    { name: "Louisville",        slug: "ncaa_wbb_louisville",        logo: "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png" },
-    { name: "Vanderbilt",        slug: "ncaa_wbb_vanderbilt",        logo: "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png" },
+    { name: "South Carolina",    slug: "ncaa_wbb_south_carolina",    logo: "/assets/crests/basketball/ncaa-2579.png" },
+    { name: "UConn",             slug: "ncaa_wbb_uconn",             logo: "/assets/crests/basketball/ncaa-41.png" },
+    { name: "UCLA",              slug: "ncaa_wbb_ucla",              logo: "/assets/crests/basketball/ncaa-26.png" },
+    { name: "USC",               slug: "ncaa_wbb_usc",               logo: "/assets/crests/basketball/ncaa-30.png" },
+    { name: "LSU",               slug: "ncaa_wbb_lsu",               logo: "/assets/crests/basketball/ncaa-99.png" },
+    { name: "Iowa",              slug: "ncaa_wbb_iowa",              logo: "/assets/crests/basketball/ncaa-2294.png" },
+    { name: "Texas",             slug: "ncaa_wbb_texas",             logo: "/assets/crests/basketball/ncaa-251.png" },
+    { name: "Notre Dame",        slug: "ncaa_wbb_notre_dame",        logo: "/assets/crests/basketball/ncaa-87.png" },
+    { name: "Duke",              slug: "ncaa_wbb_duke",              logo: "/assets/crests/basketball/ncaa-150.png" },
+    { name: "Michigan",          slug: "ncaa_wbb_michigan",          logo: "/assets/crests/basketball/ncaa-130.png" },
+    { name: "Tennessee",         slug: "ncaa_wbb_tennessee",         logo: "/assets/crests/basketball/ncaa-2633.png" },
+    { name: "Stanford",          slug: "ncaa_wbb_stanford",          logo: "/assets/crests/basketball/ncaa-24.png" },
+    { name: "Ohio State",        slug: "ncaa_wbb_ohio_state",        logo: "/assets/crests/basketball/ncaa-194.png" },
+    { name: "Oklahoma",          slug: "ncaa_wbb_oklahoma",          logo: "/assets/crests/basketball/ncaa-201.png" },
+    { name: "Louisville",        slug: "ncaa_wbb_louisville",        logo: "/assets/crests/basketball/ncaa-97.png" },
+    { name: "Vanderbilt",        slug: "ncaa_wbb_vanderbilt",        logo: "/assets/crests/basketball/ncaa-238.png" },
   ],
 };
 
@@ -2103,24 +2101,28 @@ const FRAUEN_BL_CONFIG = {
   gaLabel:     'Frauen-Bundesliga',
   teams: [
     { name: "All teams",              slug: "frauen_bundesliga",        emoji: "🇩🇪" },
-    { name: "Bayern München",         slug: "frauen_bl_bayern",         logo: "https://a.espncdn.com/i/teamlogos/soccer/500/132.png" },
-    { name: "VfL Wolfsburg",          slug: "frauen_bl_wolfsburg",      logo: "https://a.espncdn.com/i/teamlogos/soccer/500/138.png" },
-    { name: "Eintracht Frankfurt",    slug: "frauen_bl_frankfurt",      logo: "https://a.espncdn.com/i/teamlogos/soccer/500/125.png" },
-    { name: "SC Freiburg",            slug: "frauen_bl_freiburg",       logo: "https://a.espncdn.com/i/teamlogos/soccer/500/126.png" },
-    { name: "TSG Hoffenheim",         slug: "frauen_bl_hoffenheim",     logo: "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png" },
-    { name: "Bayer Leverkusen",       slug: "frauen_bl_leverkusen",     logo: "https://a.espncdn.com/i/teamlogos/soccer/500/131.png" },
-    { name: "RB Leipzig",             slug: "frauen_bl_leipzig",        logo: "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png" },
-    { name: "1. FC Köln",             slug: "frauen_bl_koeln",          logo: "https://a.espncdn.com/i/teamlogos/soccer/500/122.png" },
-    { name: "Union Berlin",           slug: "frauen_bl_union_berlin",   logo: "https://a.espncdn.com/i/teamlogos/soccer/500/598.png" },
-    { name: "SV Werder Bremen",       slug: "frauen_bl_bremen",         logo: "https://a.espncdn.com/i/teamlogos/soccer/500/137.png" },
-    { name: "Hamburger SV",           slug: "frauen_bl_hsv",            logo: "https://a.espncdn.com/i/teamlogos/soccer/500/127.png" },
-    { name: "VfB Stuttgart",          slug: "frauen_bl_stuttgart",      logo: "https://a.espncdn.com/i/teamlogos/soccer/500/134.png" },
-    { name: "1. FC Nürnberg",         slug: "frauen_bl_nuernberg",      logo: "https://a.espncdn.com/i/teamlogos/soccer/500/269.png" },
-    { name: "1. FSV Mainz 05",        slug: "frauen_bl_mainz",          logo: "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png" },
+    { name: "Bayern München",         slug: "frauen_bl_bayern",         logo: "/assets/crests/football/bayern-munich.png" },
+    { name: "VfL Wolfsburg",          slug: "frauen_bl_wolfsburg",      logo: "/assets/crests/football/vfl-wolfsburg.png" },
+    { name: "Eintracht Frankfurt",    slug: "frauen_bl_frankfurt",      logo: "/assets/crests/football/eintracht-frankfurt.png" },
+    { name: "SC Freiburg",            slug: "frauen_bl_freiburg",       logo: "/assets/crests/football/sc-freiburg.png" },
+    { name: "TSG Hoffenheim",         slug: "frauen_bl_hoffenheim",     logo: "/assets/crests/football/tsg-hoffenheim.png" },
+    { name: "Bayer Leverkusen",       slug: "frauen_bl_leverkusen",     logo: "/assets/crests/football/bayer-leverkusen.png" },
+    { name: "RB Leipzig",             slug: "frauen_bl_leipzig",        logo: "/assets/crests/football/rb-leipzig.png" },
+    { name: "1. FC Köln",             slug: "frauen_bl_koeln",          logo: "/assets/crests/football/1-fc-koln.png" },
+    { name: "Union Berlin",           slug: "frauen_bl_union_berlin",   logo: "/assets/crests/football/union-berlin.png" },
+    { name: "SV Werder Bremen",       slug: "frauen_bl_bremen",         logo: "/assets/crests/football/sv-werder-bremen.png" },
+    { name: "Hamburger SV",           slug: "frauen_bl_hsv",            logo: "/assets/crests/football/hamburger-sv.png" },
+    { name: "VfB Stuttgart",          slug: "frauen_bl_stuttgart",      logo: "/assets/crests/football/vfb-stuttgart.png" },
+    { name: "1. FC Nürnberg",         slug: "frauen_bl_nuernberg",      logo: "/assets/crests/football/1-fc-nurnberg.png" },
+    { name: "1. FSV Mainz 05",        slug: "frauen_bl_mainz",          logo: "/assets/crests/football/1-fsv-mainz-05.png" },
   ]
 };
 
 // UCL Women has no team feeds — one league-wide feed (womens_ucl.ics).
+// Every crest and flag is served from our own site (feeds/crests.json lists them). Data files
+// go through this check too, so an outside address is never loaded: fallback tile instead.
+function isOurImage(src) { return typeof src === 'string' && src.startsWith('/assets/'); }
+
 // UCL Women: "All matches" + one calendar per club. The club list (names, crests) comes
 // from /feeds/teams/ucl-women.json, written by the feed engine from API-Football each
 // refresh, so next season's clubs appear without editing this page. If it fails to
@@ -2139,7 +2141,7 @@ fetch('/feeds/teams/ucl-women.json', { cache: 'no-cache' })
   .then(list => {
     if (!Array.isArray(list) || !list.length) return;
     UCL_CONFIG.teams = [UCL_CONFIG.teams[0]].concat(
-      list.map(t => ({ name: t.name, slug: 'womens_ucl_' + t.slug, logo: t.logo })));
+      list.map(t => ({ name: t.name, slug: 'womens_ucl_' + t.slug, ...(isOurImage(t.logo) ? { logo: t.logo } : { emoji: '⚽' }) })));
   })
   .catch(() => {});
 
@@ -2159,22 +2161,22 @@ const FIBA_CONFIG = {
   gaLabel:     'FIBA WWC 2026',
   teams: [
     { name: "All matches",  slug: "fiba_womens_world_cup_2026", emoji: "🏀" },
-    { name: "Japan",        slug: "fiba_wwc_japan",        logo: "https://flagcdn.com/w80/jp.png" },
-    { name: "Mali",         slug: "fiba_wwc_mali",         logo: "https://flagcdn.com/w80/ml.png" },
-    { name: "Spain",        slug: "fiba_wwc_spain",        logo: "https://flagcdn.com/w80/es.png" },
-    { name: "Germany",      slug: "fiba_wwc_germany",      logo: "https://flagcdn.com/w80/de.png" },
-    { name: "Korea",        slug: "fiba_wwc_korea",        logo: "https://flagcdn.com/w80/kr.png" },
-    { name: "Nigeria",      slug: "fiba_wwc_nigeria",      logo: "https://flagcdn.com/w80/ng.png" },
-    { name: "Hungary",      slug: "fiba_wwc_hungary",      logo: "https://flagcdn.com/w80/hu.png" },
-    { name: "France",       slug: "fiba_wwc_france",       logo: "https://flagcdn.com/w80/fr.png" },
-    { name: "Australia",    slug: "fiba_wwc_australia",    logo: "https://flagcdn.com/w80/au.png" },
-    { name: "Puerto Rico",  slug: "fiba_wwc_puerto_rico",  logo: "https://flagcdn.com/w80/pr.png" },
-    { name: "Belgium",      slug: "fiba_wwc_belgium",      logo: "https://flagcdn.com/w80/be.png" },
-    { name: "Türkiye",      slug: "fiba_wwc_turkiye",      logo: "https://flagcdn.com/w80/tr.png" },
-    { name: "USA",          slug: "fiba_wwc_usa",          logo: "https://flagcdn.com/w80/us.png" },
-    { name: "China",        slug: "fiba_wwc_china",        logo: "https://flagcdn.com/w80/cn.png" },
-    { name: "Czechia",      slug: "fiba_wwc_czechia",      logo: "https://flagcdn.com/w80/cz.png" },
-    { name: "Italy",        slug: "fiba_wwc_italy",        logo: "https://flagcdn.com/w80/it.png" },
+    { name: "Japan",        slug: "fiba_wwc_japan",        logo: "/assets/flags/jp.png" },
+    { name: "Mali",         slug: "fiba_wwc_mali",         logo: "/assets/flags/ml.png" },
+    { name: "Spain",        slug: "fiba_wwc_spain",        logo: "/assets/flags/es.png" },
+    { name: "Germany",      slug: "fiba_wwc_germany",      logo: "/assets/flags/de.png" },
+    { name: "Korea",        slug: "fiba_wwc_korea",        logo: "/assets/flags/kr.png" },
+    { name: "Nigeria",      slug: "fiba_wwc_nigeria",      logo: "/assets/flags/ng.png" },
+    { name: "Hungary",      slug: "fiba_wwc_hungary",      logo: "/assets/flags/hu.png" },
+    { name: "France",       slug: "fiba_wwc_france",       logo: "/assets/flags/fr.png" },
+    { name: "Australia",    slug: "fiba_wwc_australia",    logo: "/assets/flags/au.png" },
+    { name: "Puerto Rico",  slug: "fiba_wwc_puerto_rico",  logo: "/assets/flags/pr.png" },
+    { name: "Belgium",      slug: "fiba_wwc_belgium",      logo: "/assets/flags/be.png" },
+    { name: "Türkiye",      slug: "fiba_wwc_turkiye",      logo: "/assets/flags/tr.png" },
+    { name: "USA",          slug: "fiba_wwc_usa",          logo: "/assets/flags/us.png" },
+    { name: "China",        slug: "fiba_wwc_china",        logo: "/assets/flags/cn.png" },
+    { name: "Czechia",      slug: "fiba_wwc_czechia",      logo: "/assets/flags/cz.png" },
+    { name: "Italy",        slug: "fiba_wwc_italy",        logo: "/assets/flags/it.png" },
   ]
 };
 
@@ -2440,7 +2442,7 @@ function formatKickoff(iso) {
 }
 
 function teamLogo(team) {
-  return team.logo ? `<img src="${team.logo}" alt="${team.name}" loading="lazy">`
+  return isOurImage(team.logo) ? `<img src="${team.logo}" alt="${team.name}" loading="lazy">`
                    : `<span class="gc-initial" aria-hidden="true">${team.name.replace(/^#\d+\s*/, '').charAt(0)}</span>`;
 }
 
