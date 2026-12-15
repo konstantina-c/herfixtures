@@ -3662,11 +3662,13 @@
   "/assets/crests/basketball/wnba-17.png": {
    "name": "Las Vegas Aces",
    "from": "ESPN",
-   "source": "https://a.espncdn.com/i/teamlogos/wnba/500/17.png",
+   "source": "https://a.espncdn.com/i/teamlogos/wnba/500/lv.png",
    "saved": "2026-12-15",
    "addresses": [
-    "https://a.espncdn.com/i/teamlogos/wnba/500/17.png"
-   ]
+    "https://a.espncdn.com/i/teamlogos/wnba/500/17.png",
+    "https://a.espncdn.com/i/teamlogos/wnba/500/lv.png"
+   ],
+   "note": "ESPN's numbered address (17.png) still shows the San Antonio Stars, the team's former name"
   },
   "/assets/crests/basketball/wnba-18.png": {
    "name": "Connecticut Sun",
