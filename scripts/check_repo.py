@@ -14,7 +14,7 @@ Catches mistakes that YAML validation and a local test run don't:
   6. the site loads no images from other domains (decided Dec 15, 2026): pages, scripts,
      styles and the data files the pages read only use our own files; every crest they
      name exists and is listed, with its source, in feeds/crests.json; images live only in
-     a named folder (assets/crests/, assets/flags/, assets/map/…), never loose in assets/
+     the places named in IMAGE_PLACES
 Exit 1 with a list of problems, so scripts/merge_pr.sh refuses the merge.
 """
 
@@ -139,6 +139,12 @@ else:
 
 # 6. No images from other domains. feeds/strip/*.json is left out on purpose: pages never
 #    read it, and it keeps each source's own address, which crests.py swaps for our file.
+#    Images live only here. A new place needs a line in this list.
+IMAGE_PLACES = (
+    "assets/crests/football/", "assets/crests/basketball/", "assets/flags/", "assets/fonts/", "assets/map/",
+    "Favicon.svg", "og-image.png",  # exceptions: browsers and social sites expect these in the main folder
+)
+IMAGE_TYPES = (".png", ".svg", ".webp", ".jpg", ".jpeg", ".gif", ".avif", ".ico")
 OUR_HOSTS = {"herfixtures.com", "www.herfixtures.com"}
 IMAGE_HOSTS = ("espncdn.com", "api-sports.io", "flagcdn.com", "imgur.com", "wikimedia.org")
 OUTSIDE = r"""(?:https?:)?//([\w.-]+\.[a-z]{2,})(?::\d+)?"""
@@ -163,9 +169,12 @@ for f in sorted(set(pages + data)):
         problems.append(f"{f}: loads an image from {h}; save it in assets/ instead (the site loads no images from other domains)")
     named |= set(re.findall(r"/assets/(?:crests|flags)/[\w./-]+\.(?:png|svg|webp)", text))
 on_disk = {"/" + str(p.relative_to(ROOT)) for d in ("assets/crests", "assets/flags") for p in (ROOT / d).rglob("*.*") if p.name not in (".DS_Store", "SOURCES.md")}
-for p in sorted((ROOT / "assets").glob("*")):
-    if p.suffix.lower() in (".png", ".svg", ".webp", ".jpg", ".jpeg", ".gif", ".avif", ".ico"):
-        problems.append(f"assets/{p.name} is loose in assets/; images live in assets/crests/, assets/flags/ or another named folder")
+every_file = subprocess.run(["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard"], cwd=ROOT,
+                            capture_output=True, text=True, check=True).stdout.split("\0")  # new files count too
+for f in sorted(set(every_file)):
+    folder = f.rpartition("/")[0] + "/"
+    if f.lower().endswith(IMAGE_TYPES) and (ROOT / f).is_file() and f not in IMAGE_PLACES and folder not in IMAGE_PLACES:
+        problems.append(f"{f}: images live only in the places listed in IMAGE_PLACES (scripts/check_repo.py)")
 for f in sorted(named - on_disk):
     problems.append(f"{f} is used on the site but the file doesn't exist")
 for f in sorted(set(crest_files) - on_disk):
