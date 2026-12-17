@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:45:41Z",
+  "updated": "2026-12-17T21:57:06Z",
   "version": 2,
   "rules": {
     "results_days": 3,
@@ -16,24 +16,7 @@
       "name": "Frauen-Bundesliga",
       "short": "Frauen-BL",
       "sport": "football",
-      "results": [
-        {
-          "kickoff": "2026-12-14T17:00:00Z",
-          "date": "2026-12-14",
-          "tbc": false,
-          "top": {
-            "name": "Leverkusen",
-            "logo": "/assets/crests/football/bayer-leverkusen.png",
-            "score": 1
-          },
-          "bottom": {
-            "name": "Köln",
-            "logo": "/assets/crests/football/1-fc-koln.png",
-            "score": 1
-          },
-          "winner": "draw"
-        }
-      ],
+      "results": [],
       "upcoming": [
         {
           "kickoff": "2026-12-18T17:30:00Z",
@@ -1188,21 +1171,6 @@
           },
           "winner": "home",
           "kickoff": "2026-12-15T01:00:00Z"
-        },
-        {
-          "league": "Frauen-BL",
-          "home": {
-            "name": "Leverkusen",
-            "logo": "/assets/crests/football/bayer-leverkusen.png",
-            "score": 1
-          },
-          "away": {
-            "name": "Köln",
-            "logo": "/assets/crests/football/1-fc-koln.png",
-            "score": 1
-          },
-          "winner": "draw",
-          "kickoff": "2026-12-14T17:00:00Z"
         }
       ],
       "livegame": [],
