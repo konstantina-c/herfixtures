@@ -9,16 +9,6 @@
    "name": "CD Tenerife"
   }
  },
- "af-liga-f-1573664@herfixtures.com": {
-  "away": {
-   "logo": "https://media.api-sports.io/football/teams/15224.png",
-   "name": "Real Madrid"
-  },
-  "home": {
-   "logo": "https://media.api-sports.io/football/teams/17168.png",
-   "name": "Alavés"
-  }
- },
  "af-liga-f-1573665@herfixtures.com": {
   "away": {
    "logo": "https://media.api-sports.io/football/teams/15225.png",
@@ -59,16 +49,6 @@
    "name": "Granada"
   }
  },
- "af-liga-f-1573669@herfixtures.com": {
-  "away": {
-   "logo": "https://media.api-sports.io/football/teams/19896.png",
-   "name": "FC Badalona"
-  },
-  "home": {
-   "logo": "https://media.api-sports.io/football/teams/1921.png",
-   "name": "Madrid CFF"
-  }
- },
  "af-liga-f-1573670@herfixtures.com": {
   "away": {
    "logo": "https://media.api-sports.io/football/teams/1910.png",
@@ -77,16 +57,6 @@
   "home": {
    "logo": "https://media.api-sports.io/football/teams/1912.png",
    "name": "Real Sociedad"
-  }
- },
- "af-liga-f-1573671@herfixtures.com": {
-  "away": {
-   "logo": "https://media.api-sports.io/football/teams/1918.png",
-   "name": "Barcelona"
-  },
-  "home": {
-   "logo": "https://media.api-sports.io/football/teams/1909.png",
-   "name": "Valencia"
   }
  }
 }
