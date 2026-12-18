@@ -661,7 +661,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Paris FC vs Marseille (5–1)
 DTSTART:20261211T200000Z
 DTEND:20261211T220000Z
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580962@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nParis FC vs Marseille\nStatus: Match 
  Finished\nVenue: Stade Jean-Bouin\, Paris\n\nFixtures by HerFixtures.com 
@@ -672,7 +672,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ FC Fleury 91 vs Le Havre (6–2)
 DTSTART:20261212T170000Z
 DTEND:20261212T190000Z
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580959@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nFC Fleury 91 vs Le Havre\nStatus: Mat
  ch Finished\nVenue: Stade Auguste Gentelet\, Fleury-Merogis\n\nFixtures by
@@ -683,7 +683,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Montpellier vs Strasbourg (1–2)
 DTSTART:20261212T170000Z
 DTEND:20261212T190000Z
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580960@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nMontpellier vs Strasbourg\nStatus: Ma
  tch Finished\nVenue: Stade Jules Rimet\, Montpellier\n\nFixtures by HerFix
@@ -694,7 +694,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Nantes vs OL Lyonnes (0–6)
 DTSTART:20261212T200000Z
 DTEND:20261212T220000Z
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580961@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nNantes vs OL Lyonnes\nStatus: Match F
  inished\nVenue: Stade Marcel Saupin\, Nantes\n\nFixtures by HerFixtures.co
@@ -705,7 +705,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Toulouse vs Paris Saint-Germain (0–1)
 DTSTART:20261212T170000Z
 DTEND:20261212T190000Z
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1581017@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nToulouse vs Paris Saint-Germain\nStat
  us: Match Finished\nVenue: Stade de la Ramée\, Toulouse\n\nFixtures by He
@@ -716,7 +716,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Saint-Malo vs Lens (1–1)
 DTSTART:20261212T170000Z
 DTEND:20261212T190000Z
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1585119@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nSaint-Malo vs Lens\nStatus: Match Fin
  ished\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
@@ -726,10 +726,10 @@ BEGIN:VEVENT
 SUMMARY:⚽ Marseille vs Montpellier
 DTSTART:20261218T200000Z
 DTEND:20261218T220000Z
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580964@herfixtures.com
-DESCRIPTION:Première Ligue 2026/27\nMarseille vs Montpellier\nStatus: Not
-  Started\nVenue: Centre d'entrainement Robert-Louis-Dreyfus\, Marseille\n
+DESCRIPTION:Première Ligue 2026/27\nMarseille vs Montpellier\nStatus: Sec
+ ond Half\nVenue: Centre d'entrainement Robert-Louis-Dreyfus\, Marseille\n
  \nFixtures by HerFixtures.com — Women's Sports on Your Calendar
 URL:https://herfixtures.com
 END:VEVENT
@@ -737,7 +737,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ OL Lyonnes vs FC Fleury 91
 DTSTART:20261219T200000Z
 DTEND:20261219T220000Z
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580963@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nOL Lyonnes vs FC Fleury 91\nStatus: N
  ot Started\nVenue: Groupama Stadium\, Lyon\n\nFixtures by HerFixtures.com 
@@ -748,7 +748,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Strasbourg vs Paris Saint-Germain
 DTSTART:20261219T170000Z
 DTEND:20261219T190000Z
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580965@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nStrasbourg vs Paris Saint-Germain\nSt
  atus: Not Started\nVenue: Stade de la Meinau\, Strasbourg\n\nFixtures by H
@@ -759,7 +759,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Le Havre vs Toulouse
 DTSTART:20261219T170000Z
 DTEND:20261219T190000Z
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1581018@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nLe Havre vs Toulouse\nStatus: Not Sta
  rted\nVenue: Stade Océane\, Le Havre\n\nFixtures by HerFixtures.com — W
@@ -770,7 +770,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Nantes vs Saint-Malo
 DTSTART:20261219T170000Z
 DTEND:20261219T190000Z
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1581019@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nNantes vs Saint-Malo\nStatus: Not Sta
  rted\nVenue: Stade Marcel Saupin\, Nantes\n\nFixtures by HerFixtures.com 
@@ -781,7 +781,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Lens vs Paris FC
 DTSTART:20261219T170000Z
 DTEND:20261219T190000Z
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1585120@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nLens vs Paris FC\nStatus: Not Started
  \nVenue: Degouve-Brabant Stadium\, Arras\n\nFixtures by HerFixtures.com 
@@ -792,7 +792,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Saint-Malo vs Paris FC
 DTSTART:20270113T180000Z
 DTEND:20270113T200000Z
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1581009@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nSaint-Malo vs Paris FC\nStatus: Resch
  eduled\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
@@ -802,7 +802,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Le Havre vs Marseille (time TBC)
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580966@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nLe Havre vs Marseille\nStatus: Not St
  arted\nKick-off time not confirmed yet. Your calendar updates automaticall
@@ -814,7 +814,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Paris FC vs OL Lyonnes (time TBC)
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580967@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nParis FC vs OL Lyonnes\nStatus: Not S
  tarted\nKick-off time not confirmed yet. Your calendar updates automatical
@@ -826,7 +826,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Strasbourg vs Nantes (time TBC)
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580968@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nStrasbourg vs Nantes\nStatus: Not Sta
  rted\nKick-off time not confirmed yet. Your calendar updates automatically
@@ -838,7 +838,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ FC Fleury 91 vs Saint-Malo (time TBC)
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1581020@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nFC Fleury 91 vs Saint-Malo\nStatus: N
  ot Started\nKick-off time not confirmed yet. Your calendar updates automat
@@ -850,7 +850,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Toulouse vs Montpellier (time TBC)
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1581021@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nToulouse vs Montpellier\nStatus: Not 
  Started\nKick-off time not confirmed yet. Your calendar updates automatica
@@ -862,7 +862,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Paris Saint-Germain vs Lens (time TBC)
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1585121@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nParis Saint-Germain vs Lens\nStatus: 
  Not Started\nKick-off time not confirmed yet. Your calendar updates automa
@@ -874,7 +874,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ OL Lyonnes vs Le Havre (time TBC)
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580969@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nOL Lyonnes vs Le Havre\nStatus: Not S
  tarted\nKick-off time not confirmed yet. Your calendar updates automatical
@@ -886,7 +886,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Marseille vs Strasbourg (time TBC)
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580970@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nMarseille vs Strasbourg\nStatus: Not 
  Started\nKick-off time not confirmed yet. Your calendar updates automatica
@@ -898,7 +898,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Montpellier vs Paris FC (time TBC)
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580971@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nMontpellier vs Paris FC\nStatus: Not 
  Started\nKick-off time not confirmed yet. Your calendar updates automatica
@@ -910,7 +910,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Nantes vs Paris Saint-Germain (time TBC)
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580972@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nNantes vs Paris Saint-Germain\nStatus
  : Not Started\nKick-off time not confirmed yet. Your calendar updates auto
@@ -922,7 +922,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Saint-Malo vs Toulouse (time TBC)
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1581022@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nSaint-Malo vs Toulouse\nStatus: Not S
  tarted\nKick-off time not confirmed yet. Your calendar updates automatical
@@ -934,7 +934,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ FC Fleury 91 vs Lens (time TBC)
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1585122@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nFC Fleury 91 vs Lens\nStatus: Not Sta
  rted\nKick-off time not confirmed yet. Your calendar updates automatically
@@ -946,7 +946,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Le Havre vs Strasbourg (time TBC)
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580973@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nLe Havre vs Strasbourg\nStatus: Not S
  tarted\nKick-off time not confirmed yet. Your calendar updates automatical
@@ -958,7 +958,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Marseille vs OL Lyonnes (time TBC)
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580974@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nMarseille vs OL Lyonnes\nStatus: Not 
  Started\nKick-off time not confirmed yet. Your calendar updates automatica
@@ -970,7 +970,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Paris Saint-Germain vs Paris FC (time TBC)
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580975@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nParis Saint-Germain vs Paris FC\nStat
  us: Not Started\nKick-off time not confirmed yet. Your calendar updates au
@@ -982,7 +982,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Montpellier vs Saint-Malo (time TBC)
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1581023@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nMontpellier vs Saint-Malo\nStatus: No
  t Started\nKick-off time not confirmed yet. Your calendar updates automati
@@ -994,7 +994,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Toulouse vs FC Fleury 91 (time TBC)
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1581024@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nToulouse vs FC Fleury 91\nStatus: Not
   Started\nKick-off time not confirmed yet. Your calendar updates automatic
@@ -1006,7 +1006,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Lens vs Nantes (time TBC)
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1585123@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nLens vs Nantes\nStatus: Not Started\n
  Kick-off time not confirmed yet. Your calendar updates automatically once 
@@ -1018,7 +1018,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ FC Fleury 91 vs Montpellier (time TBC)
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580976@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nFC Fleury 91 vs Montpellier\nStatus: 
  Not Started\nKick-off time not confirmed yet. Your calendar updates automa
@@ -1030,7 +1030,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ OL Lyonnes vs Paris Saint-Germain (time TBC)
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580977@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nOL Lyonnes vs Paris Saint-Germain\nSt
  atus: Not Started\nKick-off time not confirmed yet. Your calendar updates 
@@ -1042,7 +1042,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Nantes vs Marseille (time TBC)
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580978@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nNantes vs Marseille\nStatus: Not Star
  ted\nKick-off time not confirmed yet. Your calendar updates automatically 
@@ -1054,7 +1054,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Paris FC vs Toulouse (time TBC)
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1581025@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nParis FC vs Toulouse\nStatus: Not Sta
  rted\nKick-off time not confirmed yet. Your calendar updates automatically
@@ -1066,7 +1066,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Saint-Malo vs Le Havre (time TBC)
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1581026@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nSaint-Malo vs Le Havre\nStatus: Not S
  tarted\nKick-off time not confirmed yet. Your calendar updates automatical
@@ -1078,7 +1078,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Strasbourg vs Lens (time TBC)
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1585124@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nStrasbourg vs Lens\nStatus: Not Start
  ed\nKick-off time not confirmed yet. Your calendar updates automatically o
@@ -1090,7 +1090,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ FC Fleury 91 vs Paris FC (time TBC)
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580979@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nFC Fleury 91 vs Paris FC\nStatus: Not
   Started\nKick-off time not confirmed yet. Your calendar updates automatic
@@ -1102,7 +1102,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Montpellier vs Nantes (time TBC)
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580980@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nMontpellier vs Nantes\nStatus: Not St
  arted\nKick-off time not confirmed yet. Your calendar updates automaticall
@@ -1114,7 +1114,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Paris Saint-Germain vs Marseille (time TBC)
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580981@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nParis Saint-Germain vs Marseille\nSta
  tus: Not Started\nKick-off time not confirmed yet. Your calendar updates a
@@ -1126,7 +1126,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Saint-Malo vs Strasbourg (time TBC)
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1581027@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nSaint-Malo vs Strasbourg\nStatus: Not
   Started\nKick-off time not confirmed yet. Your calendar updates automatic
@@ -1138,7 +1138,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Toulouse vs OL Lyonnes (time TBC)
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1581028@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nToulouse vs OL Lyonnes\nStatus: Not S
  tarted\nKick-off time not confirmed yet. Your calendar updates automatical
@@ -1150,7 +1150,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Lens vs Le Havre (time TBC)
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1585125@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nLens vs Le Havre\nStatus: Not Started
  \nKick-off time not confirmed yet. Your calendar updates automatically onc
@@ -1162,7 +1162,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Le Havre vs Montpellier (time TBC)
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580982@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nLe Havre vs Montpellier\nStatus: Not 
  Started\nKick-off time not confirmed yet. Your calendar updates automatica
@@ -1174,7 +1174,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Nantes vs Paris FC (time TBC)
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580983@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nNantes vs Paris FC\nStatus: Not Start
  ed\nKick-off time not confirmed yet. Your calendar updates automatically o
@@ -1186,7 +1186,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Paris Saint-Germain vs FC Fleury 91 (time TBC)
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580984@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nParis Saint-Germain vs FC Fleury 91\n
  Status: Not Started\nKick-off time not confirmed yet. Your calendar update
@@ -1198,7 +1198,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Strasbourg vs OL Lyonnes (time TBC)
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580985@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nStrasbourg vs OL Lyonnes\nStatus: Not
   Started\nKick-off time not confirmed yet. Your calendar updates automatic
@@ -1210,7 +1210,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Marseille vs Saint-Malo (time TBC)
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1581029@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nMarseille vs Saint-Malo\nStatus: Not 
  Started\nKick-off time not confirmed yet. Your calendar updates automatica
@@ -1222,7 +1222,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Toulouse vs Lens (time TBC)
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1585126@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nToulouse vs Lens\nStatus: Not Started
  \nKick-off time not confirmed yet. Your calendar updates automatically onc
@@ -1234,7 +1234,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Le Havre vs FC Fleury 91 (time TBC)
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580986@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nLe Havre vs FC Fleury 91\nStatus: Not
   Started\nKick-off time not confirmed yet. Your calendar updates automatic
@@ -1246,7 +1246,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ OL Lyonnes vs Nantes (time TBC)
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580987@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nOL Lyonnes vs Nantes\nStatus: Not Sta
  rted\nKick-off time not confirmed yet. Your calendar updates automatically
@@ -1258,7 +1258,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Montpellier vs Paris Saint-Germain (time TBC)
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580988@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nMontpellier vs Paris Saint-Germain\nS
  tatus: Not Started\nKick-off time not confirmed yet. Your calendar updates
@@ -1270,7 +1270,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Paris FC vs Strasbourg (time TBC)
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580989@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nParis FC vs Strasbourg\nStatus: Not S
  tarted\nKick-off time not confirmed yet. Your calendar updates automatical
@@ -1282,7 +1282,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Marseille vs Toulouse (time TBC)
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1581030@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nMarseille vs Toulouse\nStatus: Not St
  arted\nKick-off time not confirmed yet. Your calendar updates automaticall
@@ -1294,7 +1294,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Lens vs Saint-Malo (time TBC)
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1585127@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nLens vs Saint-Malo\nStatus: Not Start
  ed\nKick-off time not confirmed yet. Your calendar updates automatically o
@@ -1306,7 +1306,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ FC Fleury 91 vs Marseille (time TBC)
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580990@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nFC Fleury 91 vs Marseille\nStatus: No
  t Started\nKick-off time not confirmed yet. Your calendar updates automati
@@ -1318,7 +1318,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Paris FC vs Le Havre (time TBC)
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580991@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nParis FC vs Le Havre\nStatus: Not Sta
  rted\nKick-off time not confirmed yet. Your calendar updates automatically
@@ -1330,7 +1330,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Strasbourg vs Montpellier (time TBC)
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580992@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nStrasbourg vs Montpellier\nStatus: No
  t Started\nKick-off time not confirmed yet. Your calendar updates automati
@@ -1342,7 +1342,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Saint-Malo vs Paris Saint-Germain (time TBC)
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1581031@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nSaint-Malo vs Paris Saint-Germain\nSt
  atus: Not Started\nKick-off time not confirmed yet. Your calendar updates 
@@ -1354,7 +1354,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Toulouse vs Nantes (time TBC)
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1581032@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nToulouse vs Nantes\nStatus: Not Start
  ed\nKick-off time not confirmed yet. Your calendar updates automatically o
@@ -1366,7 +1366,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ OL Lyonnes vs Lens (time TBC)
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1585128@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nOL Lyonnes vs Lens\nStatus: Not Start
  ed\nKick-off time not confirmed yet. Your calendar updates automatically o
@@ -1378,7 +1378,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Marseille vs Paris FC (time TBC)
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580993@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nMarseille vs Paris FC\nStatus: Not St
  arted\nKick-off time not confirmed yet. Your calendar updates automaticall
@@ -1390,7 +1390,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Nantes vs Le Havre (time TBC)
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580994@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nNantes vs Le Havre\nStatus: Not Start
  ed\nKick-off time not confirmed yet. Your calendar updates automatically o
@@ -1402,7 +1402,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Strasbourg vs FC Fleury 91 (time TBC)
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580995@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nStrasbourg vs FC Fleury 91\nStatus: N
  ot Started\nKick-off time not confirmed yet. Your calendar updates automat
@@ -1414,7 +1414,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Paris Saint-Germain vs Toulouse (time TBC)
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1581033@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nParis Saint-Germain vs Toulouse\nStat
  us: Not Started\nKick-off time not confirmed yet. Your calendar updates au
@@ -1426,7 +1426,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Saint-Malo vs OL Lyonnes (time TBC)
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1581034@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nSaint-Malo vs OL Lyonnes\nStatus: Not
   Started\nKick-off time not confirmed yet. Your calendar updates automatic
@@ -1438,7 +1438,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Montpellier vs Lens (time TBC)
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1585129@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nMontpellier vs Lens\nStatus: Not Star
  ted\nKick-off time not confirmed yet. Your calendar updates automatically 
@@ -1450,7 +1450,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ FC Fleury 91 vs Nantes (time TBC)
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580996@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nFC Fleury 91 vs Nantes\nStatus: Not S
  tarted\nKick-off time not confirmed yet. Your calendar updates automatical
@@ -1462,7 +1462,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Le Havre vs Paris Saint-Germain (time TBC)
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580997@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nLe Havre vs Paris Saint-Germain\nStat
  us: Not Started\nKick-off time not confirmed yet. Your calendar updates au
@@ -1474,7 +1474,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ OL Lyonnes vs Montpellier (time TBC)
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1580998@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nOL Lyonnes vs Montpellier\nStatus: No
  t Started\nKick-off time not confirmed yet. Your calendar updates automati
@@ -1486,7 +1486,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Paris FC vs Saint-Malo (time TBC)
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1581035@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nParis FC vs Saint-Malo\nStatus: Not S
  tarted\nKick-off time not confirmed yet. Your calendar updates automatical
@@ -1498,7 +1498,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Toulouse vs Strasbourg (time TBC)
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1581036@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nToulouse vs Strasbourg\nStatus: Not S
  tarted\nKick-off time not confirmed yet. Your calendar updates automatical
@@ -1510,7 +1510,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Lens vs Marseille (time TBC)
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
-DTSTAMP:20261218T122352Z
+DTSTAMP:20261218T214755Z
 UID:af-premiere-ligue-1585130@herfixtures.com
 DESCRIPTION:Première Ligue 2026/27\nLens vs Marseille\nStatus: Not Starte
  d\nKick-off time not confirmed yet. Your calendar updates automatically on
