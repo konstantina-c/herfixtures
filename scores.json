@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T11:47:21Z",
+  "updated": "2026-12-19T21:05:50Z",
   "version": 2,
   "rules": {
     "results_days": 3,
@@ -18,6 +18,38 @@
       "sport": "football",
       "results": [
         {
+          "kickoff": "2026-12-19T13:00:00Z",
+          "date": "2026-12-19",
+          "tbc": false,
+          "top": {
+            "name": "Nürnberg",
+            "logo": "/assets/crests/football/1-fc-nurnberg.png",
+            "score": 2
+          },
+          "bottom": {
+            "name": "Bremen",
+            "logo": "/assets/crests/football/sv-werder-bremen.png",
+            "score": 1
+          },
+          "winner": "top"
+        },
+        {
+          "kickoff": "2026-12-19T11:00:00Z",
+          "date": "2026-12-19",
+          "tbc": false,
+          "top": {
+            "name": "Köln",
+            "logo": "/assets/crests/football/1-fc-koln.png",
+            "score": 2
+          },
+          "bottom": {
+            "name": "Stuttgart",
+            "logo": "/assets/crests/football/vfb-stuttgart.png",
+            "score": 0
+          },
+          "winner": "top"
+        },
+        {
           "kickoff": "2026-12-18T17:30:00Z",
           "date": "2026-12-18",
           "tbc": false,
@@ -35,20 +67,6 @@
         }
       ],
       "upcoming": [
-        {
-          "kickoff": "2026-12-19T13:00:00Z",
-          "date": "2026-12-19",
-          "tbc": false,
-          "top": {
-            "name": "Nürnberg",
-            "logo": "/assets/crests/football/1-fc-nurnberg.png"
-          },
-          "bottom": {
-            "name": "Bremen",
-            "logo": "/assets/crests/football/sv-werder-bremen.png"
-          },
-          "winner": null
-        },
         {
           "kickoff": "2026-12-20T13:00:00Z",
           "date": "2026-12-20",
@@ -106,31 +124,14 @@
           "winner": null
         }
       ],
-      "next_date": "2026-12-19"
+      "next_date": "2026-12-20"
     },
     {
       "id": "liga-f",
       "name": "Liga F",
       "short": "Liga F",
       "sport": "football",
-      "results": [
-        {
-          "kickoff": "2026-12-16T19:00:00Z",
-          "date": "2026-12-16",
-          "tbc": false,
-          "top": {
-            "name": "CD Tenerife",
-            "logo": "/assets/crests/football/cd-tenerife.png",
-            "score": 1
-          },
-          "bottom": {
-            "name": "Alavés",
-            "logo": "/assets/crests/football/alaves.png",
-            "score": 0
-          },
-          "winner": "top"
-        }
-      ],
+      "results": [],
       "upcoming": [],
       "next_date": "2027-01-10"
     },
@@ -139,21 +140,22 @@
       "name": "WSL",
       "short": "WSL",
       "sport": "football",
-      "results": [],
-      "upcoming": [
+      "results": [
         {
           "kickoff": "2026-12-19T12:45:00Z",
           "date": "2026-12-19",
           "tbc": false,
           "top": {
             "name": "Aston Villa",
-            "logo": "/assets/crests/football/aston-villa.png"
+            "logo": "/assets/crests/football/aston-villa.png",
+            "score": 0
           },
           "bottom": {
             "name": "London City",
-            "logo": "/assets/crests/football/london-city-lionesses.png"
+            "logo": "/assets/crests/football/london-city-lionesses.png",
+            "score": 1
           },
-          "winner": null
+          "winner": "bottom"
         },
         {
           "kickoff": "2026-12-19T12:45:00Z",
@@ -161,14 +163,18 @@
           "tbc": false,
           "top": {
             "name": "Brighton",
-            "logo": "/assets/crests/football/brighton.png"
+            "logo": "/assets/crests/football/brighton.png",
+            "score": 1
           },
           "bottom": {
             "name": "Chelsea",
-            "logo": "/assets/crests/football/chelsea.png"
+            "logo": "/assets/crests/football/chelsea.png",
+            "score": 2
           },
-          "winner": null
-        },
+          "winner": "bottom"
+        }
+      ],
+      "upcoming": [
         {
           "kickoff": "2026-12-20T12:00:00Z",
           "date": "2026-12-20",
@@ -240,7 +246,7 @@
           "winner": null
         }
       ],
-      "next_date": "2026-12-19"
+      "next_date": "2026-12-20"
     },
     {
       "id": "premiere-ligue",
@@ -248,6 +254,70 @@
       "short": "Première Ligue",
       "sport": "football",
       "results": [
+        {
+          "kickoff": "2026-12-19T17:00:00Z",
+          "date": "2026-12-19",
+          "tbc": false,
+          "top": {
+            "name": "Strasbourg",
+            "logo": "/assets/crests/football/strasbourg.png",
+            "score": 0
+          },
+          "bottom": {
+            "name": "Paris Saint-Germain",
+            "logo": "/assets/crests/football/paris-saint-germain.png",
+            "score": 1
+          },
+          "winner": "bottom"
+        },
+        {
+          "kickoff": "2026-12-19T17:00:00Z",
+          "date": "2026-12-19",
+          "tbc": false,
+          "top": {
+            "name": "Le Havre",
+            "logo": "/assets/crests/football/le-havre.png",
+            "score": 0
+          },
+          "bottom": {
+            "name": "Toulouse",
+            "logo": "/assets/crests/football/toulouse.png",
+            "score": 0
+          },
+          "winner": "draw"
+        },
+        {
+          "kickoff": "2026-12-19T17:00:00Z",
+          "date": "2026-12-19",
+          "tbc": false,
+          "top": {
+            "name": "Nantes",
+            "logo": "/assets/crests/football/nantes.png",
+            "score": 2
+          },
+          "bottom": {
+            "name": "Saint-Malo",
+            "logo": "/assets/crests/football/saint-malo.png",
+            "score": 0
+          },
+          "winner": "top"
+        },
+        {
+          "kickoff": "2026-12-19T17:00:00Z",
+          "date": "2026-12-19",
+          "tbc": false,
+          "top": {
+            "name": "Lens",
+            "logo": "/assets/crests/football/lens.png",
+            "score": 3
+          },
+          "bottom": {
+            "name": "Paris FC",
+            "logo": "/assets/crests/football/paris-fc.png",
+            "score": 5
+          },
+          "winner": "bottom"
+        },
         {
           "kickoff": "2026-12-18T20:00:00Z",
           "date": "2026-12-18",
@@ -265,79 +335,8 @@
           "winner": "draw"
         }
       ],
-      "upcoming": [
-        {
-          "kickoff": "2026-12-19T17:00:00Z",
-          "date": "2026-12-19",
-          "tbc": false,
-          "top": {
-            "name": "Strasbourg",
-            "logo": "/assets/crests/football/strasbourg.png"
-          },
-          "bottom": {
-            "name": "Paris Saint-Germain",
-            "logo": "/assets/crests/football/paris-saint-germain.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-12-19T17:00:00Z",
-          "date": "2026-12-19",
-          "tbc": false,
-          "top": {
-            "name": "Le Havre",
-            "logo": "/assets/crests/football/le-havre.png"
-          },
-          "bottom": {
-            "name": "Toulouse",
-            "logo": "/assets/crests/football/toulouse.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-12-19T17:00:00Z",
-          "date": "2026-12-19",
-          "tbc": false,
-          "top": {
-            "name": "Nantes",
-            "logo": "/assets/crests/football/nantes.png"
-          },
-          "bottom": {
-            "name": "Saint-Malo",
-            "logo": "/assets/crests/football/saint-malo.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-12-19T17:00:00Z",
-          "date": "2026-12-19",
-          "tbc": false,
-          "top": {
-            "name": "Lens",
-            "logo": "/assets/crests/football/lens.png"
-          },
-          "bottom": {
-            "name": "Paris FC",
-            "logo": "/assets/crests/football/paris-fc.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-12-19T20:00:00Z",
-          "date": "2026-12-19",
-          "tbc": false,
-          "top": {
-            "name": "OL Lyonnes",
-            "logo": "/assets/crests/football/ol-lyonnes.png"
-          },
-          "bottom": {
-            "name": "FC Fleury 91",
-            "logo": "/assets/crests/football/fc-fleury-91.png"
-          },
-          "winner": null
-        }
-      ],
-      "next_date": "2026-12-19"
+      "upcoming": [],
+      "next_date": "2027-01-13"
     },
     {
       "id": "a-league-women",
@@ -345,6 +344,22 @@
       "short": "A-League",
       "sport": "football",
       "results": [
+        {
+          "kickoff": "2026-12-19T11:00:00Z",
+          "date": "2026-12-19",
+          "tbc": false,
+          "top": {
+            "name": "Perth Glory",
+            "logo": "/assets/crests/football/perth-glory.png",
+            "score": 3
+          },
+          "bottom": {
+            "name": "Western Sydney Wanderers",
+            "logo": "/assets/crests/football/western-sydney-wanderers.png",
+            "score": 0
+          },
+          "winner": "top"
+        },
         {
           "kickoff": "2026-12-19T06:00:00Z",
           "date": "2026-12-19",
@@ -459,20 +474,6 @@
       "results": [],
       "upcoming": [
         {
-          "kickoff": "2026-12-19T13:00:00Z",
-          "date": "2026-12-19",
-          "tbc": false,
-          "top": {
-            "name": "ADO Den Haag",
-            "logo": "/assets/crests/football/ado-den-haag.png"
-          },
-          "bottom": {
-            "name": "PEC Zwolle",
-            "logo": "/assets/crests/football/pec-zwolle.png"
-          },
-          "winner": null
-        },
-        {
           "kickoff": "2026-12-20T11:15:00Z",
           "date": "2026-12-20",
           "tbc": false,
@@ -529,7 +530,7 @@
           "winner": null
         }
       ],
-      "next_date": "2026-12-19"
+      "next_date": "2026-12-20"
     },
     {
       "id": "serie-a-women",
@@ -546,6 +547,22 @@
       "short": "NCAA",
       "sport": "basketball",
       "results": [
+        {
+          "kickoff": "2026-12-19T19:00:00Z",
+          "date": "2026-12-19",
+          "tbc": false,
+          "top": {
+            "name": "Wake Forest",
+            "logo": "/assets/crests/basketball/ncaa-154.png",
+            "score": 65
+          },
+          "bottom": {
+            "name": "#21 Virginia Tech",
+            "logo": "/assets/crests/basketball/ncaa-259.png",
+            "score": 81
+          },
+          "winner": "bottom"
+        },
         {
           "kickoff": "2026-12-19T01:30:00Z",
           "date": "2026-12-19",
@@ -689,39 +706,9 @@
             "score": 68
           },
           "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-17T00:00:00Z",
-          "date": "2026-12-17",
-          "tbc": false,
-          "top": {
-            "name": "UAlbany",
-            "logo": "/assets/crests/basketball/ncaa-399.png",
-            "score": 50
-          },
-          "bottom": {
-            "name": "#1 South Carolina",
-            "logo": "/assets/crests/basketball/ncaa-2579.png",
-            "score": 111
-          },
-          "winner": "bottom"
         }
       ],
       "upcoming": [
-        {
-          "kickoff": "2026-12-19T19:00:00Z",
-          "date": "2026-12-19",
-          "tbc": false,
-          "top": {
-            "name": "Wake Forest",
-            "logo": "/assets/crests/basketball/ncaa-154.png"
-          },
-          "bottom": {
-            "name": "#21 Virginia Tech",
-            "logo": "/assets/crests/basketball/ncaa-259.png"
-          },
-          "winner": null
-        },
         {
           "kickoff": "2026-12-19T23:00:00Z",
           "date": "2026-12-19",
@@ -847,6 +834,20 @@
             "logo": "/assets/crests/basketball/ncaa-356.png"
           },
           "winner": null
+        },
+        {
+          "kickoff": "2026-12-20T20:30:00Z",
+          "date": "2026-12-20",
+          "tbc": false,
+          "top": {
+            "name": "#6 Kentucky",
+            "logo": "/assets/crests/basketball/ncaa-96.png"
+          },
+          "bottom": {
+            "name": "Virginia",
+            "logo": "/assets/crests/basketball/ncaa-258.png"
+          },
+          "winner": null
         }
       ],
       "next_date": "2026-12-19"
@@ -856,154 +857,9 @@
       "name": "Women's Champions League",
       "short": "Women's UCL",
       "sport": "football",
-      "results": [
-        {
-          "kickoff": "2026-12-16T20:00:00Z",
-          "date": "2026-12-16",
-          "tbc": false,
-          "top": {
-            "name": "Roma",
-            "logo": "/assets/crests/football/roma.png",
-            "score": 1
-          },
-          "bottom": {
-            "name": "Real Madrid",
-            "logo": "/assets/crests/football/real-madrid.png",
-            "score": 6
-          },
-          "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-16T20:00:00Z",
-          "date": "2026-12-16",
-          "tbc": false,
-          "top": {
-            "name": "Bayern Munich",
-            "logo": "/assets/crests/football/bayern-munich.png",
-            "score": 4
-          },
-          "bottom": {
-            "name": "Barcelona",
-            "logo": "/assets/crests/football/barcelona.png",
-            "score": 2
-          },
-          "winner": "top"
-        },
-        {
-          "kickoff": "2026-12-16T20:00:00Z",
-          "date": "2026-12-16",
-          "tbc": false,
-          "top": {
-            "name": "Internazionale",
-            "logo": "/assets/crests/football/inter.png",
-            "score": 1
-          },
-          "bottom": {
-            "name": "Arsenal",
-            "logo": "/assets/crests/football/arsenal.png",
-            "score": 6
-          },
-          "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-16T20:00:00Z",
-          "date": "2026-12-16",
-          "tbc": false,
-          "top": {
-            "name": "HB Køge",
-            "logo": "/assets/crests/football/hb-koge.png",
-            "score": 3
-          },
-          "bottom": {
-            "name": "Benfica",
-            "logo": "/assets/crests/football/benfica.png",
-            "score": 3
-          },
-          "winner": "draw"
-        },
-        {
-          "kickoff": "2026-12-16T20:00:00Z",
-          "date": "2026-12-16",
-          "tbc": false,
-          "top": {
-            "name": "OH Leuven",
-            "logo": "/assets/crests/football/oh-leuven.png",
-            "score": 0
-          },
-          "bottom": {
-            "name": "Chelsea",
-            "logo": "/assets/crests/football/chelsea.png",
-            "score": 4
-          },
-          "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-16T20:00:00Z",
-          "date": "2026-12-16",
-          "tbc": false,
-          "top": {
-            "name": "Manchester City",
-            "logo": "/assets/crests/football/manchester-city.png",
-            "score": 3
-          },
-          "bottom": {
-            "name": "Austria Vienna",
-            "logo": "/assets/crests/football/austria-vienna.png",
-            "score": 0
-          },
-          "winner": "top"
-        },
-        {
-          "kickoff": "2026-12-16T20:00:00Z",
-          "date": "2026-12-16",
-          "tbc": false,
-          "top": {
-            "name": "OL Lyonnes",
-            "logo": "/assets/crests/football/ol-lyonnes.png",
-            "score": 2
-          },
-          "bottom": {
-            "name": "BK Häcken",
-            "logo": "/assets/crests/football/bk-hacken.png",
-            "score": 0
-          },
-          "winner": "top"
-        },
-        {
-          "kickoff": "2026-12-16T20:00:00Z",
-          "date": "2026-12-16",
-          "tbc": false,
-          "top": {
-            "name": "Paris Saint-Germain",
-            "logo": "/assets/crests/football/paris-saint-germain.png",
-            "score": 1
-          },
-          "bottom": {
-            "name": "Juventus",
-            "logo": "/assets/crests/football/juventus.png",
-            "score": 0
-          },
-          "winner": "top"
-        },
-        {
-          "kickoff": "2026-12-16T20:00:00Z",
-          "date": "2026-12-16",
-          "tbc": false,
-          "top": {
-            "name": "Servette",
-            "logo": "/assets/crests/football/servette.png",
-            "score": 0
-          },
-          "bottom": {
-            "name": "Paris FC",
-            "logo": "/assets/crests/football/paris-fc.png",
-            "score": 1
-          },
-          "winner": "bottom"
-        }
-      ],
+      "results": [],
       "upcoming": [],
-      "next_date": null
+      "next_date": "2027-02-03"
     },
     {
       "id": "euroleague-women",
@@ -1021,6 +877,141 @@
       "sport": "mixed",
       "slug": "all",
       "postgame": [
+        {
+          "league": "NCAA",
+          "home": {
+            "name": "Wake Forest",
+            "logo": "/assets/crests/basketball/ncaa-154.png",
+            "score": 65
+          },
+          "away": {
+            "name": "#21 Virginia Tech",
+            "logo": "/assets/crests/basketball/ncaa-259.png",
+            "score": 81
+          },
+          "winner": "away",
+          "kickoff": "2026-12-19T19:00:00Z"
+        },
+        {
+          "league": "Première Ligue",
+          "home": {
+            "name": "Strasbourg",
+            "logo": "/assets/crests/football/strasbourg.png",
+            "score": 0
+          },
+          "away": {
+            "name": "Paris Saint-Germain",
+            "logo": "/assets/crests/football/paris-saint-germain.png",
+            "score": 1
+          },
+          "winner": "away",
+          "kickoff": "2026-12-19T17:00:00Z"
+        },
+        {
+          "league": "Première Ligue",
+          "home": {
+            "name": "Le Havre",
+            "logo": "/assets/crests/football/le-havre.png",
+            "score": 0
+          },
+          "away": {
+            "name": "Toulouse",
+            "logo": "/assets/crests/football/toulouse.png",
+            "score": 0
+          },
+          "winner": "draw",
+          "kickoff": "2026-12-19T17:00:00Z"
+        },
+        {
+          "league": "Première Ligue",
+          "home": {
+            "name": "Nantes",
+            "logo": "/assets/crests/football/nantes.png",
+            "score": 2
+          },
+          "away": {
+            "name": "Saint-Malo",
+            "logo": "/assets/crests/football/saint-malo.png",
+            "score": 0
+          },
+          "winner": "home",
+          "kickoff": "2026-12-19T17:00:00Z"
+        },
+        {
+          "league": "Frauen-BL",
+          "home": {
+            "name": "Nürnberg",
+            "logo": "/assets/crests/football/1-fc-nurnberg.png",
+            "score": 2
+          },
+          "away": {
+            "name": "Bremen",
+            "logo": "/assets/crests/football/sv-werder-bremen.png",
+            "score": 1
+          },
+          "winner": "home",
+          "kickoff": "2026-12-19T13:00:00Z"
+        },
+        {
+          "league": "WSL",
+          "home": {
+            "name": "Aston Villa",
+            "logo": "/assets/crests/football/aston-villa.png",
+            "score": 0
+          },
+          "away": {
+            "name": "London City",
+            "logo": "/assets/crests/football/london-city-lionesses.png",
+            "score": 1
+          },
+          "winner": "away",
+          "kickoff": "2026-12-19T12:45:00Z"
+        },
+        {
+          "league": "WSL",
+          "home": {
+            "name": "Brighton",
+            "logo": "/assets/crests/football/brighton.png",
+            "score": 1
+          },
+          "away": {
+            "name": "Chelsea",
+            "logo": "/assets/crests/football/chelsea.png",
+            "score": 2
+          },
+          "winner": "away",
+          "kickoff": "2026-12-19T12:45:00Z"
+        },
+        {
+          "league": "Frauen-BL",
+          "home": {
+            "name": "Köln",
+            "logo": "/assets/crests/football/1-fc-koln.png",
+            "score": 2
+          },
+          "away": {
+            "name": "Stuttgart",
+            "logo": "/assets/crests/football/vfb-stuttgart.png",
+            "score": 0
+          },
+          "winner": "home",
+          "kickoff": "2026-12-19T11:00:00Z"
+        },
+        {
+          "league": "A-League",
+          "home": {
+            "name": "Perth Glory",
+            "logo": "/assets/crests/football/perth-glory.png",
+            "score": 3
+          },
+          "away": {
+            "name": "Western Sydney Wanderers",
+            "logo": "/assets/crests/football/western-sydney-wanderers.png",
+            "score": 0
+          },
+          "winner": "home",
+          "kickoff": "2026-12-19T11:00:00Z"
+        },
         {
           "league": "A-League",
           "home": {
@@ -1065,229 +1056,10 @@
           },
           "winner": "away",
           "kickoff": "2026-12-19T02:00:00Z"
-        },
-        {
-          "league": "NCAA",
-          "home": {
-            "name": "Belmont",
-            "logo": "/assets/crests/basketball/ncaa-2057.png",
-            "score": 52
-          },
-          "away": {
-            "name": "#14 Vanderbilt",
-            "logo": "/assets/crests/basketball/ncaa-238.png",
-            "score": 85
-          },
-          "winner": "away",
-          "kickoff": "2026-12-19T01:30:00Z"
-        },
-        {
-          "league": "NCAA",
-          "home": {
-            "name": "Western Illinois",
-            "logo": "/assets/crests/basketball/ncaa-2710.png",
-            "score": 43
-          },
-          "away": {
-            "name": "#18 Illinois",
-            "logo": "/assets/crests/basketball/ncaa-356.png",
-            "score": 85
-          },
-          "winner": "away",
-          "kickoff": "2026-12-19T00:00:00Z"
-        },
-        {
-          "league": "NCAA",
-          "home": {
-            "name": "#24 Baylor",
-            "logo": "/assets/crests/basketball/ncaa-239.png",
-            "score": 86
-          },
-          "away": {
-            "name": "Tennessee",
-            "logo": "/assets/crests/basketball/ncaa-2633.png",
-            "score": 88
-          },
-          "winner": "away",
-          "kickoff": "2026-12-18T23:00:00Z"
-        },
-        {
-          "league": "Première Ligue",
-          "home": {
-            "name": "Marseille",
-            "logo": "/assets/crests/football/marseille.png",
-            "score": 1
-          },
-          "away": {
-            "name": "Montpellier",
-            "logo": "/assets/crests/football/montpellier.png",
-            "score": 1
-          },
-          "winner": "draw",
-          "kickoff": "2026-12-18T20:00:00Z"
-        },
-        {
-          "league": "Frauen-BL",
-          "home": {
-            "name": "Frankfurt",
-            "logo": "/assets/crests/football/eintracht-frankfurt.png",
-            "score": 3
-          },
-          "away": {
-            "name": "Freiburg",
-            "logo": "/assets/crests/football/sc-freiburg.png",
-            "score": 0
-          },
-          "winner": "home",
-          "kickoff": "2026-12-18T17:30:00Z"
-        },
-        {
-          "league": "Women's UCL",
-          "home": {
-            "name": "Roma",
-            "logo": "/assets/crests/football/roma.png",
-            "score": 1
-          },
-          "away": {
-            "name": "Real Madrid",
-            "logo": "/assets/crests/football/real-madrid.png",
-            "score": 6
-          },
-          "winner": "away",
-          "kickoff": "2026-12-16T20:00:00Z"
-        },
-        {
-          "league": "Women's UCL",
-          "home": {
-            "name": "Bayern Munich",
-            "logo": "/assets/crests/football/bayern-munich.png",
-            "score": 4
-          },
-          "away": {
-            "name": "Barcelona",
-            "logo": "/assets/crests/football/barcelona.png",
-            "score": 2
-          },
-          "winner": "home",
-          "kickoff": "2026-12-16T20:00:00Z"
-        },
-        {
-          "league": "Women's UCL",
-          "home": {
-            "name": "Internazionale",
-            "logo": "/assets/crests/football/inter.png",
-            "score": 1
-          },
-          "away": {
-            "name": "Arsenal",
-            "logo": "/assets/crests/football/arsenal.png",
-            "score": 6
-          },
-          "winner": "away",
-          "kickoff": "2026-12-16T20:00:00Z"
-        },
-        {
-          "league": "Liga F",
-          "home": {
-            "name": "CD Tenerife",
-            "logo": "/assets/crests/football/cd-tenerife.png",
-            "score": 1
-          },
-          "away": {
-            "name": "Alavés",
-            "logo": "/assets/crests/football/alaves.png",
-            "score": 0
-          },
-          "winner": "home",
-          "kickoff": "2026-12-16T19:00:00Z"
         }
       ],
       "livegame": [],
       "pregame": [
-        {
-          "league": "WSL",
-          "home": {
-            "name": "Aston Villa",
-            "logo": "/assets/crests/football/aston-villa.png"
-          },
-          "away": {
-            "name": "London City",
-            "logo": "/assets/crests/football/london-city-lionesses.png"
-          },
-          "kickoff": "2026-12-19T12:45:00Z"
-        },
-        {
-          "league": "WSL",
-          "home": {
-            "name": "Brighton",
-            "logo": "/assets/crests/football/brighton.png"
-          },
-          "away": {
-            "name": "Chelsea",
-            "logo": "/assets/crests/football/chelsea.png"
-          },
-          "kickoff": "2026-12-19T12:45:00Z"
-        },
-        {
-          "league": "Frauen-BL",
-          "home": {
-            "name": "Nürnberg",
-            "logo": "/assets/crests/football/1-fc-nurnberg.png"
-          },
-          "away": {
-            "name": "Bremen",
-            "logo": "/assets/crests/football/sv-werder-bremen.png"
-          },
-          "kickoff": "2026-12-19T13:00:00Z"
-        },
-        {
-          "league": "Eredivisie",
-          "home": {
-            "name": "ADO Den Haag",
-            "logo": "/assets/crests/football/ado-den-haag.png"
-          },
-          "away": {
-            "name": "PEC Zwolle",
-            "logo": "/assets/crests/football/pec-zwolle.png"
-          },
-          "kickoff": "2026-12-19T13:00:00Z"
-        },
-        {
-          "league": "Première Ligue",
-          "home": {
-            "name": "Strasbourg",
-            "logo": "/assets/crests/football/strasbourg.png"
-          },
-          "away": {
-            "name": "Paris Saint-Germain",
-            "logo": "/assets/crests/football/paris-saint-germain.png"
-          },
-          "kickoff": "2026-12-19T17:00:00Z"
-        },
-        {
-          "league": "Première Ligue",
-          "home": {
-            "name": "Le Havre",
-            "logo": "/assets/crests/football/le-havre.png"
-          },
-          "away": {
-            "name": "Toulouse",
-            "logo": "/assets/crests/football/toulouse.png"
-          },
-          "kickoff": "2026-12-19T17:00:00Z"
-        },
-        {
-          "league": "NCAA",
-          "home": {
-            "name": "Wake Forest",
-            "logo": "/assets/crests/basketball/ncaa-154.png"
-          },
-          "away": {
-            "name": "#21 Virginia Tech",
-            "logo": "/assets/crests/basketball/ncaa-259.png"
-          },
-          "kickoff": "2026-12-19T19:00:00Z"
-        },
         {
           "league": "NCAA",
           "home": {
@@ -1299,6 +1071,18 @@
             "logo": "/assets/crests/basketball/ncaa-150.png"
           },
           "kickoff": "2026-12-19T23:00:00Z"
+        },
+        {
+          "league": "NCAA",
+          "home": {
+            "name": "#1 South Carolina",
+            "logo": "/assets/crests/basketball/ncaa-2579.png"
+          },
+          "away": {
+            "name": "#10 UCLA",
+            "logo": "/assets/crests/basketball/ncaa-26.png"
+          },
+          "kickoff": "2026-12-20T01:30:00Z"
         },
         {
           "league": "A-League",
@@ -1337,6 +1121,42 @@
           "kickoff": "2026-12-20T11:15:00Z"
         },
         {
+          "league": "Eredivisie",
+          "home": {
+            "name": "PSV",
+            "logo": "/assets/crests/football/psv.png"
+          },
+          "away": {
+            "name": "Feyenoord",
+            "logo": "/assets/crests/football/feyenoord.png"
+          },
+          "kickoff": "2026-12-20T11:15:00Z"
+        },
+        {
+          "league": "WSL",
+          "home": {
+            "name": "Man City",
+            "logo": "/assets/crests/football/manchester-city.png"
+          },
+          "away": {
+            "name": "Everton",
+            "logo": "/assets/crests/football/everton.png"
+          },
+          "kickoff": "2026-12-20T12:00:00Z"
+        },
+        {
+          "league": "WSL",
+          "home": {
+            "name": "Charlton",
+            "logo": "/assets/crests/football/charlton-athletic.png"
+          },
+          "away": {
+            "name": "Arsenal",
+            "logo": "/assets/crests/football/arsenal.png"
+          },
+          "kickoff": "2026-12-20T12:00:00Z"
+        },
+        {
           "league": "Frauen-BL",
           "home": {
             "name": "Leipzig",
@@ -1347,6 +1167,18 @@
             "logo": "/assets/crests/football/tsg-hoffenheim.png"
           },
           "kickoff": "2026-12-20T13:00:00Z"
+        },
+        {
+          "league": "Frauen-BL",
+          "home": {
+            "name": "Hamburg",
+            "logo": "/assets/crests/football/hamburger-sv.png"
+          },
+          "away": {
+            "name": "Bayern",
+            "logo": "/assets/crests/football/bayern-munich.png"
+          },
+          "kickoff": "2026-12-20T15:00:00Z"
         }
       ]
     }

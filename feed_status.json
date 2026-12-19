@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T11:47:21+00:00",
+  "generated": "2026-12-19T21:05:50+00:00",
   "for_date": "2026-12-19",
   "feeds": {
     "euroleague-women": {
@@ -10,9 +10,9 @@
       "rule": "in-season"
     },
     "ucl-women": {
-      "next_game": null,
-      "upcoming_games": 0,
-      "text": "Winter break",
+      "next_game": "2027-02-03",
+      "upcoming_games": 8,
+      "text": "Back 3 February",
       "style": "offseason",
       "rule": "break"
     },

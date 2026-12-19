@@ -74,12 +74,34 @@ BEGIN:VEVENT
 SUMMARY:⚽ Manchester City vs Austria Vienna (3–0)
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
-DTSTAMP:20261219T114718Z
+DTSTAMP:20261219T210546Z
 UID:af-ucl-women-1638320@herfixtures.com
 DESCRIPTION:Women's Champions League 2026/27 · League Stage - 6\nManchest
- er City vs Austria Vienna\nStatus: Match Finished\nVenue: Manchester Regio
- nal Arena\, Manchester\n\nFixtures by HerFixtures.com — Women's Sports o
- n Your Calendar
+ er City vs Austria Vienna\nStatus: Match Finished\nVenue: Academy Stadium
+ \, Manchester\n\nFixtures by HerFixtures.com — Women's Sports on Your Ca
+ lendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Benfica vs Manchester City
+DTSTART:20270203T200000Z
+DTEND:20270203T220000Z
+DTSTAMP:20261219T210546Z
+UID:af-ucl-women-1659983@herfixtures.com
+DESCRIPTION:Women's Champions League 2026/27 · Round of 16\nBenfica vs Ma
+ nchester City\nStatus: Not Started\nVenue: adidas Benfica Campus\, Seixal
+ \n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Manchester City vs Benfica
+DTSTART:20270210T174500Z
+DTEND:20270210T194500Z
+DTSTAMP:20261219T210546Z
+UID:af-ucl-women-1659986@herfixtures.com
+DESCRIPTION:Women's Champions League 2026/27 · Round of 16\nManchester Ci
+ ty vs Benfica\nStatus: Not Started\nVenue: Academy Stadium\, Manchester\n
+ \nFixtures by HerFixtures.com — Women's Sports on Your Calendar
 URL:https://herfixtures.com
 END:VEVENT
 END:VCALENDAR
