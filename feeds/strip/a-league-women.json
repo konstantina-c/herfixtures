@@ -48,5 +48,25 @@
    "logo": "https://media.api-sports.io/football/teams/1968.png",
    "name": "Sydney FC"
   }
+ },
+ "af-a-league-women-1632142@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1968.png",
+   "name": "Sydney FC"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1971.png",
+   "name": "Melbourne City"
+  }
+ },
+ "af-a-league-women-1632143@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/22292.png",
+   "name": "Central Coast Mariners"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1972.png",
+   "name": "Adelaide United"
+  }
  }
 }

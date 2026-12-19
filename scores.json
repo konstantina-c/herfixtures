@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T21:48:11Z",
+  "updated": "2026-12-19T11:47:21Z",
   "version": 2,
   "rules": {
     "results_days": 3,
@@ -35,20 +35,6 @@
         }
       ],
       "upcoming": [
-        {
-          "kickoff": "2026-12-19T11:00:00Z",
-          "date": "2026-12-19",
-          "tbc": false,
-          "top": {
-            "name": "Köln",
-            "logo": "/assets/crests/football/1-fc-koln.png"
-          },
-          "bottom": {
-            "name": "Stuttgart",
-            "logo": "/assets/crests/football/vfb-stuttgart.png"
-          },
-          "winner": null
-        },
         {
           "kickoff": "2026-12-19T13:00:00Z",
           "date": "2026-12-19",
@@ -261,7 +247,24 @@
       "name": "Première Ligue",
       "short": "Première Ligue",
       "sport": "football",
-      "results": [],
+      "results": [
+        {
+          "kickoff": "2026-12-18T20:00:00Z",
+          "date": "2026-12-18",
+          "tbc": false,
+          "top": {
+            "name": "Marseille",
+            "logo": "/assets/crests/football/marseille.png",
+            "score": 1
+          },
+          "bottom": {
+            "name": "Montpellier",
+            "logo": "/assets/crests/football/montpellier.png",
+            "score": 1
+          },
+          "winner": "draw"
+        }
+      ],
       "upcoming": [
         {
           "kickoff": "2026-12-19T17:00:00Z",
@@ -341,50 +344,41 @@
       "name": "A-League Women",
       "short": "A-League",
       "sport": "football",
-      "results": [],
-      "upcoming": [
-        {
-          "kickoff": "2026-12-19T05:55:00Z",
-          "date": "2026-12-19",
-          "tbc": false,
-          "top": {
-            "name": "Melbourne City",
-            "logo": "/assets/crests/football/melbourne-city.png"
-          },
-          "bottom": {
-            "name": "Melbourne Victory",
-            "logo": "/assets/crests/football/melbourne-victory.png"
-          },
-          "winner": null
-        },
+      "results": [
         {
           "kickoff": "2026-12-19T06:00:00Z",
           "date": "2026-12-19",
           "tbc": false,
           "top": {
             "name": "Canberra United",
-            "logo": "/assets/crests/football/canberra-united.svg"
+            "logo": "/assets/crests/football/canberra-united.svg",
+            "score": 1
           },
           "bottom": {
             "name": "Newcastle Jets",
-            "logo": "/assets/crests/football/newcastle-jets.png"
+            "logo": "/assets/crests/football/newcastle-jets.png",
+            "score": 0
           },
-          "winner": null
+          "winner": "top"
         },
         {
-          "kickoff": "2026-12-19T11:00:00Z",
+          "kickoff": "2026-12-19T05:55:00Z",
           "date": "2026-12-19",
           "tbc": false,
           "top": {
-            "name": "Perth Glory",
-            "logo": "/assets/crests/football/perth-glory.png"
+            "name": "Melbourne City",
+            "logo": "/assets/crests/football/melbourne-city.png",
+            "score": 0
           },
           "bottom": {
-            "name": "Western Sydney Wanderers",
-            "logo": "/assets/crests/football/western-sydney-wanderers.png"
+            "name": "Melbourne Victory",
+            "logo": "/assets/crests/football/melbourne-victory.png",
+            "score": 1
           },
-          "winner": null
-        },
+          "winner": "bottom"
+        }
+      ],
+      "upcoming": [
         {
           "kickoff": "2026-12-20T02:00:00Z",
           "date": "2026-12-20",
@@ -414,29 +408,32 @@
           "winner": null
         }
       ],
-      "next_date": "2026-12-19"
+      "next_date": "2026-12-20"
     },
     {
       "id": "liga-mx-femenil",
       "name": "Liga MX Femenil",
       "short": "Liga MX",
       "sport": "football",
-      "results": [],
-      "upcoming": [
+      "results": [
         {
           "kickoff": "2026-12-19T02:00:00Z",
           "date": "2026-12-19",
           "tbc": false,
           "top": {
             "name": "Monterrey",
-            "logo": "/assets/crests/football/monterrey.png"
+            "logo": "/assets/crests/football/monterrey.png",
+            "score": 2
           },
           "bottom": {
             "name": "América",
-            "logo": "/assets/crests/football/america.png"
+            "logo": "/assets/crests/football/america.png",
+            "score": 4
           },
-          "winner": null
-        },
+          "winner": "bottom"
+        }
+      ],
+      "upcoming": [
         {
           "kickoff": "2026-12-23T02:00:00Z",
           "date": "2026-12-23",
@@ -452,7 +449,7 @@
           "winner": null
         }
       ],
-      "next_date": "2026-12-19"
+      "next_date": "2026-12-23"
     },
     {
       "id": "eredivisie-women",
@@ -549,6 +546,54 @@
       "short": "NCAA",
       "sport": "basketball",
       "results": [
+        {
+          "kickoff": "2026-12-19T01:30:00Z",
+          "date": "2026-12-19",
+          "tbc": false,
+          "top": {
+            "name": "Belmont",
+            "logo": "/assets/crests/basketball/ncaa-2057.png",
+            "score": 52
+          },
+          "bottom": {
+            "name": "#14 Vanderbilt",
+            "logo": "/assets/crests/basketball/ncaa-238.png",
+            "score": 85
+          },
+          "winner": "bottom"
+        },
+        {
+          "kickoff": "2026-12-19T00:00:00Z",
+          "date": "2026-12-19",
+          "tbc": false,
+          "top": {
+            "name": "Western Illinois",
+            "logo": "/assets/crests/basketball/ncaa-2710.png",
+            "score": 43
+          },
+          "bottom": {
+            "name": "#18 Illinois",
+            "logo": "/assets/crests/basketball/ncaa-356.png",
+            "score": 85
+          },
+          "winner": "bottom"
+        },
+        {
+          "kickoff": "2026-12-18T23:00:00Z",
+          "date": "2026-12-18",
+          "tbc": false,
+          "top": {
+            "name": "#24 Baylor",
+            "logo": "/assets/crests/basketball/ncaa-239.png",
+            "score": 86
+          },
+          "bottom": {
+            "name": "Tennessee",
+            "logo": "/assets/crests/basketball/ncaa-2633.png",
+            "score": 88
+          },
+          "winner": "bottom"
+        },
         {
           "kickoff": "2026-12-18T16:00:00Z",
           "date": "2026-12-18",
@@ -660,99 +705,9 @@
             "score": 111
           },
           "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-17T00:00:00Z",
-          "date": "2026-12-17",
-          "tbc": false,
-          "top": {
-            "name": "#16 Duke",
-            "logo": "/assets/crests/basketball/ncaa-150.png",
-            "score": 65
-          },
-          "bottom": {
-            "name": "#10 UCLA",
-            "logo": "/assets/crests/basketball/ncaa-26.png",
-            "score": 56
-          },
-          "winner": "top"
-        },
-        {
-          "kickoff": "2026-12-17T00:00:00Z",
-          "date": "2026-12-17",
-          "tbc": false,
-          "top": {
-            "name": "Creighton",
-            "logo": "/assets/crests/basketball/ncaa-156.png",
-            "score": 52
-          },
-          "bottom": {
-            "name": "#11 UConn",
-            "logo": "/assets/crests/basketball/ncaa-41.png",
-            "score": 85
-          },
-          "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-16T23:30:00Z",
-          "date": "2026-12-16",
-          "tbc": false,
-          "top": {
-            "name": "Miami (OH)",
-            "logo": "/assets/crests/basketball/ncaa-193.png",
-            "score": 68
-          },
-          "bottom": {
-            "name": "#17 Ohio State",
-            "logo": "/assets/crests/basketball/ncaa-194.png",
-            "score": 79
-          },
-          "winner": "bottom"
         }
       ],
       "upcoming": [
-        {
-          "kickoff": "2026-12-18T23:00:00Z",
-          "date": "2026-12-18",
-          "tbc": false,
-          "top": {
-            "name": "#24 Baylor",
-            "logo": "/assets/crests/basketball/ncaa-239.png"
-          },
-          "bottom": {
-            "name": "Tennessee",
-            "logo": "/assets/crests/basketball/ncaa-2633.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-12-19T00:00:00Z",
-          "date": "2026-12-19",
-          "tbc": false,
-          "top": {
-            "name": "Western Illinois",
-            "logo": "/assets/crests/basketball/ncaa-2710.png"
-          },
-          "bottom": {
-            "name": "#18 Illinois",
-            "logo": "/assets/crests/basketball/ncaa-356.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-12-19T01:30:00Z",
-          "date": "2026-12-19",
-          "tbc": false,
-          "top": {
-            "name": "Belmont",
-            "logo": "/assets/crests/basketball/ncaa-2057.png"
-          },
-          "bottom": {
-            "name": "#14 Vanderbilt",
-            "logo": "/assets/crests/basketball/ncaa-238.png"
-          },
-          "winner": null
-        },
         {
           "kickoff": "2026-12-19T19:00:00Z",
           "date": "2026-12-19",
@@ -850,9 +805,51 @@
             "logo": "/assets/crests/basketball/ncaa-145.png"
           },
           "winner": null
+        },
+        {
+          "kickoff": "2026-12-20T19:00:00Z",
+          "date": "2026-12-20",
+          "tbc": false,
+          "top": {
+            "name": "#23 West Virginia",
+            "logo": "/assets/crests/basketball/ncaa-277.png"
+          },
+          "bottom": {
+            "name": "UCF",
+            "logo": "/assets/crests/basketball/ncaa-2116.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-20T20:00:00Z",
+          "date": "2026-12-20",
+          "tbc": false,
+          "top": {
+            "name": "Cincinnati",
+            "logo": "/assets/crests/basketball/ncaa-2132.png"
+          },
+          "bottom": {
+            "name": "#12 TCU",
+            "logo": "/assets/crests/basketball/ncaa-2628.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-20T20:00:00Z",
+          "date": "2026-12-20",
+          "tbc": false,
+          "top": {
+            "name": "Wright State",
+            "logo": "/assets/crests/basketball/ncaa-2750.png"
+          },
+          "bottom": {
+            "name": "#18 Illinois",
+            "logo": "/assets/crests/basketball/ncaa-356.png"
+          },
+          "winner": null
         }
       ],
-      "next_date": "2026-12-18"
+      "next_date": "2026-12-19"
     },
     {
       "id": "ucl-women",
@@ -1025,6 +1022,111 @@
       "slug": "all",
       "postgame": [
         {
+          "league": "A-League",
+          "home": {
+            "name": "Canberra United",
+            "logo": "/assets/crests/football/canberra-united.svg",
+            "score": 1
+          },
+          "away": {
+            "name": "Newcastle Jets",
+            "logo": "/assets/crests/football/newcastle-jets.png",
+            "score": 0
+          },
+          "winner": "home",
+          "kickoff": "2026-12-19T06:00:00Z"
+        },
+        {
+          "league": "A-League",
+          "home": {
+            "name": "Melbourne City",
+            "logo": "/assets/crests/football/melbourne-city.png",
+            "score": 0
+          },
+          "away": {
+            "name": "Melbourne Victory",
+            "logo": "/assets/crests/football/melbourne-victory.png",
+            "score": 1
+          },
+          "winner": "away",
+          "kickoff": "2026-12-19T05:55:00Z"
+        },
+        {
+          "league": "Liga MX",
+          "home": {
+            "name": "Monterrey",
+            "logo": "/assets/crests/football/monterrey.png",
+            "score": 2
+          },
+          "away": {
+            "name": "América",
+            "logo": "/assets/crests/football/america.png",
+            "score": 4
+          },
+          "winner": "away",
+          "kickoff": "2026-12-19T02:00:00Z"
+        },
+        {
+          "league": "NCAA",
+          "home": {
+            "name": "Belmont",
+            "logo": "/assets/crests/basketball/ncaa-2057.png",
+            "score": 52
+          },
+          "away": {
+            "name": "#14 Vanderbilt",
+            "logo": "/assets/crests/basketball/ncaa-238.png",
+            "score": 85
+          },
+          "winner": "away",
+          "kickoff": "2026-12-19T01:30:00Z"
+        },
+        {
+          "league": "NCAA",
+          "home": {
+            "name": "Western Illinois",
+            "logo": "/assets/crests/basketball/ncaa-2710.png",
+            "score": 43
+          },
+          "away": {
+            "name": "#18 Illinois",
+            "logo": "/assets/crests/basketball/ncaa-356.png",
+            "score": 85
+          },
+          "winner": "away",
+          "kickoff": "2026-12-19T00:00:00Z"
+        },
+        {
+          "league": "NCAA",
+          "home": {
+            "name": "#24 Baylor",
+            "logo": "/assets/crests/basketball/ncaa-239.png",
+            "score": 86
+          },
+          "away": {
+            "name": "Tennessee",
+            "logo": "/assets/crests/basketball/ncaa-2633.png",
+            "score": 88
+          },
+          "winner": "away",
+          "kickoff": "2026-12-18T23:00:00Z"
+        },
+        {
+          "league": "Première Ligue",
+          "home": {
+            "name": "Marseille",
+            "logo": "/assets/crests/football/marseille.png",
+            "score": 1
+          },
+          "away": {
+            "name": "Montpellier",
+            "logo": "/assets/crests/football/montpellier.png",
+            "score": 1
+          },
+          "winner": "draw",
+          "kickoff": "2026-12-18T20:00:00Z"
+        },
+        {
           "league": "Frauen-BL",
           "home": {
             "name": "Frankfurt",
@@ -1038,51 +1140,6 @@
           },
           "winner": "home",
           "kickoff": "2026-12-18T17:30:00Z"
-        },
-        {
-          "league": "NCAA",
-          "home": {
-            "name": "UMBC",
-            "logo": "/assets/crests/basketball/ncaa-2378.png",
-            "score": 54
-          },
-          "away": {
-            "name": "#19 Maryland",
-            "logo": "/assets/crests/basketball/ncaa-120.png",
-            "score": 83
-          },
-          "winner": "away",
-          "kickoff": "2026-12-18T16:00:00Z"
-        },
-        {
-          "league": "NCAA",
-          "home": {
-            "name": "#25 Arizona State",
-            "logo": "/assets/crests/basketball/ncaa-9.png",
-            "score": 74
-          },
-          "away": {
-            "name": "Stanford",
-            "logo": "/assets/crests/basketball/ncaa-24.png",
-            "score": 53
-          },
-          "winner": "home",
-          "kickoff": "2026-12-18T03:00:00Z"
-        },
-        {
-          "league": "NCAA",
-          "home": {
-            "name": "Santa Clara",
-            "logo": "/assets/crests/basketball/ncaa-2541.png",
-            "score": 47
-          },
-          "away": {
-            "name": "#15 Washington",
-            "logo": "/assets/crests/basketball/ncaa-264.png",
-            "score": 96
-          },
-          "winner": "away",
-          "kickoff": "2026-12-18T03:00:00Z"
         },
         {
           "league": "Women's UCL",
@@ -1147,78 +1204,6 @@
       ],
       "livegame": [],
       "pregame": [
-        {
-          "league": "NCAA",
-          "home": {
-            "name": "#24 Baylor",
-            "logo": "/assets/crests/basketball/ncaa-239.png"
-          },
-          "away": {
-            "name": "Tennessee",
-            "logo": "/assets/crests/basketball/ncaa-2633.png"
-          },
-          "kickoff": "2026-12-18T23:00:00Z"
-        },
-        {
-          "league": "NCAA",
-          "home": {
-            "name": "Western Illinois",
-            "logo": "/assets/crests/basketball/ncaa-2710.png"
-          },
-          "away": {
-            "name": "#18 Illinois",
-            "logo": "/assets/crests/basketball/ncaa-356.png"
-          },
-          "kickoff": "2026-12-19T00:00:00Z"
-        },
-        {
-          "league": "Liga MX",
-          "home": {
-            "name": "Monterrey",
-            "logo": "/assets/crests/football/monterrey.png"
-          },
-          "away": {
-            "name": "América",
-            "logo": "/assets/crests/football/america.png"
-          },
-          "kickoff": "2026-12-19T02:00:00Z"
-        },
-        {
-          "league": "A-League",
-          "home": {
-            "name": "Melbourne City",
-            "logo": "/assets/crests/football/melbourne-city.png"
-          },
-          "away": {
-            "name": "Melbourne Victory",
-            "logo": "/assets/crests/football/melbourne-victory.png"
-          },
-          "kickoff": "2026-12-19T05:55:00Z"
-        },
-        {
-          "league": "A-League",
-          "home": {
-            "name": "Canberra United",
-            "logo": "/assets/crests/football/canberra-united.svg"
-          },
-          "away": {
-            "name": "Newcastle Jets",
-            "logo": "/assets/crests/football/newcastle-jets.png"
-          },
-          "kickoff": "2026-12-19T06:00:00Z"
-        },
-        {
-          "league": "Frauen-BL",
-          "home": {
-            "name": "Köln",
-            "logo": "/assets/crests/football/1-fc-koln.png"
-          },
-          "away": {
-            "name": "Stuttgart",
-            "logo": "/assets/crests/football/vfb-stuttgart.png"
-          },
-          "kickoff": "2026-12-19T11:00:00Z"
-        },
         {
           "league": "WSL",
           "home": {
@@ -1290,6 +1275,78 @@
             "logo": "/assets/crests/football/toulouse.png"
           },
           "kickoff": "2026-12-19T17:00:00Z"
+        },
+        {
+          "league": "NCAA",
+          "home": {
+            "name": "Wake Forest",
+            "logo": "/assets/crests/basketball/ncaa-154.png"
+          },
+          "away": {
+            "name": "#21 Virginia Tech",
+            "logo": "/assets/crests/basketball/ncaa-259.png"
+          },
+          "kickoff": "2026-12-19T19:00:00Z"
+        },
+        {
+          "league": "NCAA",
+          "home": {
+            "name": "#3 Texas",
+            "logo": "/assets/crests/basketball/ncaa-251.png"
+          },
+          "away": {
+            "name": "#16 Duke",
+            "logo": "/assets/crests/basketball/ncaa-150.png"
+          },
+          "kickoff": "2026-12-19T23:00:00Z"
+        },
+        {
+          "league": "A-League",
+          "home": {
+            "name": "Wellington Phoenix",
+            "logo": "/assets/crests/football/wellington-phoenix.png"
+          },
+          "away": {
+            "name": "Brisbane Roar",
+            "logo": "/assets/crests/football/brisbane-roar.png"
+          },
+          "kickoff": "2026-12-20T02:00:00Z"
+        },
+        {
+          "league": "A-League",
+          "home": {
+            "name": "Sydney FC",
+            "logo": "/assets/crests/football/sydney-fc.png"
+          },
+          "away": {
+            "name": "Central Coast Mariners",
+            "logo": "/assets/crests/football/central-coast-mariners.png"
+          },
+          "kickoff": "2026-12-20T06:00:00Z"
+        },
+        {
+          "league": "Eredivisie",
+          "home": {
+            "name": "FC Twente",
+            "logo": "/assets/crests/football/fc-twente.png"
+          },
+          "away": {
+            "name": "AZ",
+            "logo": "/assets/crests/football/az.png"
+          },
+          "kickoff": "2026-12-20T11:15:00Z"
+        },
+        {
+          "league": "Frauen-BL",
+          "home": {
+            "name": "Leipzig",
+            "logo": "/assets/crests/football/rb-leipzig.png"
+          },
+          "away": {
+            "name": "Hoffenheim",
+            "logo": "/assets/crests/football/tsg-hoffenheim.png"
+          },
+          "kickoff": "2026-12-20T13:00:00Z"
         }
       ]
     }
