@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T21:05:50+00:00",
-  "for_date": "2026-12-19",
+  "generated": "2026-12-20T11:54:45+00:00",
+  "for_date": "2026-12-20",
   "feeds": {
     "euroleague-women": {
       "next_game": "2027-01-06",
@@ -17,8 +17,8 @@
       "rule": "break"
     },
     "frauen-bundesliga": {
-      "next_game": "2026-12-19",
-      "upcoming_games": 97,
+      "next_game": "2026-12-20",
+      "upcoming_games": 95,
       "text": "Season in progress",
       "style": "live",
       "rule": "in-season"
@@ -31,36 +31,36 @@
       "rule": "in-season"
     },
     "wsl": {
-      "next_game": "2026-12-19",
-      "upcoming_games": 98,
+      "next_game": "2026-12-20",
+      "upcoming_games": 96,
       "text": "Season in progress",
       "style": "live",
       "rule": "in-season"
     },
     "premiere-ligue": {
-      "next_game": "2026-12-19",
-      "upcoming_games": 66,
+      "next_game": "2027-01-13",
+      "upcoming_games": 61,
       "text": "Season in progress",
       "style": "live",
       "rule": "in-season"
     },
     "a-league-women": {
-      "next_game": "2026-12-19",
-      "upcoming_games": 76,
+      "next_game": "2026-12-20",
+      "upcoming_games": 73,
       "text": "Season in progress",
       "style": "live",
       "rule": "in-season"
     },
     "liga-mx-femenil": {
-      "next_game": "2026-12-19",
-      "upcoming_games": 2,
+      "next_game": "2026-12-23",
+      "upcoming_games": 1,
       "text": "Final 16–20 Dec",
       "style": "live",
       "rule": "highlight"
     },
     "eredivisie-women": {
-      "next_game": "2026-12-19",
-      "upcoming_games": 35,
+      "next_game": "2026-12-20",
+      "upcoming_games": 34,
       "text": "Season in progress",
       "style": "live",
       "rule": "in-season"
@@ -80,8 +80,8 @@
       "rule": "off-season"
     },
     "ncaa-wbb": {
-      "next_game": "2026-12-19",
-      "upcoming_games": 381,
+      "next_game": "2026-12-20",
+      "upcoming_games": 377,
       "text": "Season in progress",
       "style": "live",
       "rule": "in-season"

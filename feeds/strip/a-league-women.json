@@ -68,5 +68,15 @@
    "logo": "https://media.api-sports.io/football/teams/1972.png",
    "name": "Adelaide United"
   }
+ },
+ "af-a-league-women-1632144@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1970.png",
+   "name": "Canberra United"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1974.png",
+   "name": "Western Sydney Wanderers"
+  }
  }
 }
