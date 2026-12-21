@@ -78,5 +78,15 @@
    "logo": "https://media.api-sports.io/football/teams/1974.png",
    "name": "Western Sydney Wanderers"
   }
+ },
+ "af-a-league-women-1632145@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/17905.png",
+   "name": "Wellington Phoenix"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1976.png",
+   "name": "Melbourne Victory"
+  }
  }
 }

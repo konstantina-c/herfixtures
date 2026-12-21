@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T21:22:34+00:00",
-  "for_date": "2026-12-20",
+  "generated": "2026-12-21T14:49:02+00:00",
+  "for_date": "2026-12-21",
   "feeds": {
     "euroleague-women": {
       "next_game": "2027-01-06",
@@ -17,8 +17,8 @@
       "rule": "break"
     },
     "frauen-bundesliga": {
-      "next_game": "2026-12-20",
-      "upcoming_games": 95,
+      "next_game": "2026-12-21",
+      "upcoming_games": 92,
       "text": "Season in progress",
       "style": "live",
       "rule": "in-season"
@@ -31,8 +31,8 @@
       "rule": "in-season"
     },
     "wsl": {
-      "next_game": "2026-12-20",
-      "upcoming_games": 96,
+      "next_game": "2027-01-09",
+      "upcoming_games": 91,
       "text": "Season in progress",
       "style": "live",
       "rule": "in-season"
@@ -45,8 +45,8 @@
       "rule": "in-season"
     },
     "a-league-women": {
-      "next_game": "2026-12-20",
-      "upcoming_games": 73,
+      "next_game": "2026-12-27",
+      "upcoming_games": 71,
       "text": "Season in progress",
       "style": "live",
       "rule": "in-season"
@@ -54,13 +54,13 @@
     "liga-mx-femenil": {
       "next_game": "2026-12-23",
       "upcoming_games": 1,
-      "text": "Final 16–20 Dec",
-      "style": "live",
-      "rule": "highlight"
+      "text": "Back 23 December",
+      "style": "offseason",
+      "rule": "break"
     },
     "eredivisie-women": {
-      "next_game": "2026-12-20",
-      "upcoming_games": 34,
+      "next_game": "2027-01-17",
+      "upcoming_games": 30,
       "text": "Season in progress",
       "style": "live",
       "rule": "in-season"
@@ -80,8 +80,8 @@
       "rule": "off-season"
     },
     "ncaa-wbb": {
-      "next_game": "2026-12-20",
-      "upcoming_games": 377,
+      "next_game": "2026-12-21",
+      "upcoming_games": 365,
       "text": "Season in progress",
       "style": "live",
       "rule": "in-season"
