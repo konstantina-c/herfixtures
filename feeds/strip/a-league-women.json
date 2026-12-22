@@ -88,5 +88,15 @@
    "logo": "https://media.api-sports.io/football/teams/1976.png",
    "name": "Melbourne Victory"
   }
+ },
+ "af-a-league-women-1632146@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1969.png",
+   "name": "Perth Glory"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1973.png",
+   "name": "Brisbane Roar"
+  }
  }
 }
