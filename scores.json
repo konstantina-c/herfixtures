@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T00:18:52Z",
+  "updated": "2026-12-22T13:48:08Z",
   "version": 2,
   "rules": {
     "results_days": 3,
@@ -77,38 +77,6 @@
           "bottom": {
             "name": "Hoffenheim",
             "logo": "/assets/crests/football/tsg-hoffenheim.png",
-            "score": 0
-          },
-          "winner": "top"
-        },
-        {
-          "kickoff": "2026-12-19T13:00:00Z",
-          "date": "2026-12-19",
-          "tbc": false,
-          "top": {
-            "name": "Nürnberg",
-            "logo": "/assets/crests/football/1-fc-nurnberg.png",
-            "score": 2
-          },
-          "bottom": {
-            "name": "Bremen",
-            "logo": "/assets/crests/football/sv-werder-bremen.png",
-            "score": 1
-          },
-          "winner": "top"
-        },
-        {
-          "kickoff": "2026-12-19T11:00:00Z",
-          "date": "2026-12-19",
-          "tbc": false,
-          "top": {
-            "name": "Köln",
-            "logo": "/assets/crests/football/1-fc-koln.png",
-            "score": 2
-          },
-          "bottom": {
-            "name": "Stuttgart",
-            "logo": "/assets/crests/football/vfb-stuttgart.png",
             "score": 0
           },
           "winner": "top"
@@ -209,38 +177,6 @@
             "name": "Arsenal",
             "logo": "/assets/crests/football/arsenal.png",
             "score": 3
-          },
-          "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-19T12:45:00Z",
-          "date": "2026-12-19",
-          "tbc": false,
-          "top": {
-            "name": "Aston Villa",
-            "logo": "/assets/crests/football/aston-villa.png",
-            "score": 0
-          },
-          "bottom": {
-            "name": "London City",
-            "logo": "/assets/crests/football/london-city-lionesses.png",
-            "score": 1
-          },
-          "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-19T12:45:00Z",
-          "date": "2026-12-19",
-          "tbc": false,
-          "top": {
-            "name": "Brighton",
-            "logo": "/assets/crests/football/brighton.png",
-            "score": 1
-          },
-          "bottom": {
-            "name": "Chelsea",
-            "logo": "/assets/crests/football/chelsea.png",
-            "score": 2
           },
           "winner": "bottom"
         }
@@ -375,54 +311,6 @@
             "score": 0
           },
           "winner": "top"
-        },
-        {
-          "kickoff": "2026-12-19T11:00:00Z",
-          "date": "2026-12-19",
-          "tbc": false,
-          "top": {
-            "name": "Perth Glory",
-            "logo": "/assets/crests/football/perth-glory.png",
-            "score": 3
-          },
-          "bottom": {
-            "name": "Western Sydney Wanderers",
-            "logo": "/assets/crests/football/western-sydney-wanderers.png",
-            "score": 0
-          },
-          "winner": "top"
-        },
-        {
-          "kickoff": "2026-12-19T06:00:00Z",
-          "date": "2026-12-19",
-          "tbc": false,
-          "top": {
-            "name": "Canberra United",
-            "logo": "/assets/crests/football/canberra-united.svg",
-            "score": 1
-          },
-          "bottom": {
-            "name": "Newcastle Jets",
-            "logo": "/assets/crests/football/newcastle-jets.png",
-            "score": 0
-          },
-          "winner": "top"
-        },
-        {
-          "kickoff": "2026-12-19T05:55:00Z",
-          "date": "2026-12-19",
-          "tbc": false,
-          "top": {
-            "name": "Melbourne City",
-            "logo": "/assets/crests/football/melbourne-city.png",
-            "score": 0
-          },
-          "bottom": {
-            "name": "Melbourne Victory",
-            "logo": "/assets/crests/football/melbourne-victory.png",
-            "score": 1
-          },
-          "winner": "bottom"
         }
       ],
       "upcoming": [
@@ -467,6 +355,20 @@
             "logo": "/assets/crests/football/canberra-united.svg"
           },
           "winner": null
+        },
+        {
+          "kickoff": "2026-12-29T05:50:00Z",
+          "date": "2026-12-29",
+          "tbc": false,
+          "top": {
+            "name": "Melbourne Victory",
+            "logo": "/assets/crests/football/melbourne-victory.png"
+          },
+          "bottom": {
+            "name": "Wellington Phoenix",
+            "logo": "/assets/crests/football/wellington-phoenix.png"
+          },
+          "winner": null
         }
       ],
       "next_date": "2026-12-27"
@@ -476,24 +378,7 @@
       "name": "Liga MX Femenil",
       "short": "Liga MX",
       "sport": "football",
-      "results": [
-        {
-          "kickoff": "2026-12-19T02:00:00Z",
-          "date": "2026-12-19",
-          "tbc": false,
-          "top": {
-            "name": "Monterrey",
-            "logo": "/assets/crests/football/monterrey.png",
-            "score": 2
-          },
-          "bottom": {
-            "name": "América",
-            "logo": "/assets/crests/football/america.png",
-            "score": 4
-          },
-          "winner": "bottom"
-        }
-      ],
+      "results": [],
       "upcoming": [
         {
           "kickoff": "2026-12-23T02:00:00Z",
@@ -581,22 +466,6 @@
             "score": 0
           },
           "winner": "top"
-        },
-        {
-          "kickoff": "2026-12-19T13:00:00Z",
-          "date": "2026-12-19",
-          "tbc": false,
-          "top": {
-            "name": "ADO Den Haag",
-            "logo": "/assets/crests/football/ado-den-haag.png",
-            "score": 1
-          },
-          "bottom": {
-            "name": "PEC Zwolle",
-            "logo": "/assets/crests/football/pec-zwolle.png",
-            "score": 5
-          },
-          "winner": "bottom"
         }
       ],
       "upcoming": [],
@@ -902,6 +771,20 @@
           "bottom": {
             "name": "Pittsburgh",
             "logo": "/assets/crests/basketball/ncaa-221.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-29T00:30:00Z",
+          "date": "2026-12-29",
+          "tbc": false,
+          "top": {
+            "name": "Little Rock",
+            "logo": "/assets/crests/basketball/ncaa-2031.png"
+          },
+          "bottom": {
+            "name": "#13 Vanderbilt",
+            "logo": "/assets/crests/basketball/ncaa-238.png"
           },
           "winner": null
         }
