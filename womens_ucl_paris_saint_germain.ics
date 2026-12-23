@@ -84,7 +84,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Paris Saint-Germain vs Juventus (1–0)
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
-DTSTAMP:20261222T225405Z
+DTSTAMP:20261223T132952Z
 UID:af-ucl-women-1638329@herfixtures.com
 DESCRIPTION:Women's Champions League 2026/27 · League Stage - 6\nParis Sa
  int-Germain vs Juventus\nStatus: Match Finished\nVenue: Parc des Princes\,
@@ -95,7 +95,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Paris Saint-Germain vs Arsenal
 DTSTART:20270204T200000Z
 DTEND:20270204T220000Z
-DTSTAMP:20261222T225405Z
+DTSTAMP:20261223T132952Z
 UID:af-ucl-women-1659985@herfixtures.com
 DESCRIPTION:Women's Champions League 2026/27 · Round of 16\nParis Saint-G
  ermain vs Arsenal\nStatus: Not Started\nVenue: Paris Saint-Germain Trainin
@@ -107,7 +107,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ Arsenal vs Paris Saint-Germain
 DTSTART:20270211T200000Z
 DTEND:20270211T220000Z
-DTSTAMP:20261222T225405Z
+DTSTAMP:20261223T132952Z
 UID:af-ucl-women-1659989@herfixtures.com
 DESCRIPTION:Women's Champions League 2026/27 · Round of 16\nArsenal vs Pa
  ris Saint-Germain\nStatus: Not Started\nVenue: Emirates Stadium\, London\n

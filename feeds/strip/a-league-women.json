@@ -98,5 +98,15 @@
    "logo": "https://media.api-sports.io/football/teams/1973.png",
    "name": "Brisbane Roar"
   }
+ },
+ "af-a-league-women-1632147@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1971.png",
+   "name": "Melbourne City"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/22292.png",
+   "name": "Central Coast Mariners"
+  }
  }
 }
