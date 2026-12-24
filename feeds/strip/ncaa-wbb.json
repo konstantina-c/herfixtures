@@ -29,6 +29,16 @@
    "name": "#7 LSU"
   }
  },
+ "espn-ncaa-wbb-401912824@herfixtures.com": {
+  "away": {
+   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
+   "name": "#6 LSU"
+  },
+  "home": {
+   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
+   "name": "Auburn"
+  }
+ },
  "espn-ncaa-wbb-401912827@herfixtures.com": {
   "away": {
    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
@@ -47,6 +57,36 @@
   "home": {
    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
    "name": "Georgia"
+  }
+ },
+ "espn-ncaa-wbb-401912829@herfixtures.com": {
+  "away": {
+   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
+   "name": "#22 Oklahoma"
+  },
+  "home": {
+   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
+   "name": "#21 Ole Miss"
+  }
+ },
+ "espn-ncaa-wbb-401912830@herfixtures.com": {
+  "away": {
+   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
+   "name": "Alabama"
+  },
+  "home": {
+   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
+   "name": "#1 South Carolina"
+  }
+ },
+ "espn-ncaa-wbb-401912831@herfixtures.com": {
+  "away": {
+   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/8.png",
+   "name": "Arkansas"
+  },
+  "home": {
+   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
+   "name": "#13 Vanderbilt"
   }
  },
  "espn-ncaa-wbb-401912976@herfixtures.com": {
@@ -77,16 +117,6 @@
   "home": {
    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
    "name": "#20 Ole Miss"
-  }
- },
- "espn-ncaa-wbb-401915935@herfixtures.com": {
-  "away": {
-   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-   "name": "#3 Texas"
-  },
-  "home": {
-   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
-   "name": "#16 Duke"
   }
  },
  "espn-ncaa-wbb-401915936@herfixtures.com": {
@@ -179,16 +209,6 @@
    "name": "Boston College"
   }
  },
- "espn-ncaa-wbb-401918266@herfixtures.com": {
-  "away": {
-   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
-   "name": "Wake Forest"
-  },
-  "home": {
-   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
-   "name": "#21 Virginia Tech"
-  }
- },
  "espn-ncaa-wbb-401918267@herfixtures.com": {
   "away": {
    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png",
@@ -229,6 +249,16 @@
    "name": "#7 Notre Dame"
   }
  },
+ "espn-ncaa-wbb-401918271@herfixtures.com": {
+  "away": {
+   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
+   "name": "#15 Duke"
+  },
+  "home": {
+   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
+   "name": "Virginia"
+  }
+ },
  "espn-ncaa-wbb-401918277@herfixtures.com": {
   "away": {
    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
@@ -247,16 +277,6 @@
   "home": {
    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
    "name": "#22 Oklahoma"
-  }
- },
- "espn-ncaa-wbb-401918837@herfixtures.com": {
-  "away": {
-   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2057.png",
-   "name": "Belmont"
-  },
-  "home": {
-   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
-   "name": "#14 Vanderbilt"
   }
  },
  "espn-ncaa-wbb-401918838@herfixtures.com": {
@@ -369,6 +389,26 @@
    "name": "#14 UCLA"
   }
  },
+ "espn-ncaa-wbb-401922066@herfixtures.com": {
+  "away": {
+   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+   "name": "#8 Iowa"
+  },
+  "home": {
+   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
+   "name": "Michigan State"
+  }
+ },
+ "espn-ncaa-wbb-401922067@herfixtures.com": {
+  "away": {
+   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
+   "name": "#2 Michigan"
+  },
+  "home": {
+   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png",
+   "name": "Purdue"
+  }
+ },
  "espn-ncaa-wbb-401922858@herfixtures.com": {
   "away": {
    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png",
@@ -467,16 +507,6 @@
   "home": {
    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
    "name": "#15 Washington"
-  }
- },
- "espn-ncaa-wbb-401927065@herfixtures.com": {
-  "away": {
-   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2710.png",
-   "name": "Western Illinois"
-  },
-  "home": {
-   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
-   "name": "#18 Illinois"
   }
  },
  "espn-ncaa-wbb-401927066@herfixtures.com": {

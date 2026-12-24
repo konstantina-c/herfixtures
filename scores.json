@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T22:45:50Z",
+  "updated": "2026-12-24T13:37:51Z",
   "version": 2,
   "rules": {
     "results_days": 3,
@@ -138,6 +138,20 @@
           "bottom": {
             "name": "Perth Glory",
             "logo": "/assets/crests/football/perth-glory.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-31T05:50:00Z",
+          "date": "2026-12-31",
+          "tbc": false,
+          "top": {
+            "name": "Central Coast Mariners",
+            "logo": "/assets/crests/football/central-coast-mariners.png"
+          },
+          "bottom": {
+            "name": "Melbourne City",
+            "logo": "/assets/crests/football/melbourne-city.png"
           },
           "winner": null
         }
@@ -321,38 +335,6 @@
             "score": 81
           },
           "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-21T03:00:00Z",
-          "date": "2026-12-21",
-          "tbc": false,
-          "top": {
-            "name": "#16 Duke",
-            "logo": "/assets/crests/basketball/ncaa-150.png",
-            "score": 75
-          },
-          "bottom": {
-            "name": "#4 USC",
-            "logo": "/assets/crests/basketball/ncaa-30.png",
-            "score": 82
-          },
-          "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-21T01:30:00Z",
-          "date": "2026-12-21",
-          "tbc": false,
-          "top": {
-            "name": "#17 Ohio State",
-            "logo": "/assets/crests/basketball/ncaa-194.png",
-            "score": 77
-          },
-          "bottom": {
-            "name": "Stanford",
-            "logo": "/assets/crests/basketball/ncaa-24.png",
-            "score": 63
-          },
-          "winner": "top"
         }
       ],
       "upcoming": [
@@ -601,7 +583,32 @@
         }
       ],
       "livegame": [],
-      "pregame": []
+      "pregame": [
+        {
+          "league": "A-League",
+          "home": {
+            "name": "Melbourne City",
+            "logo": "/assets/crests/football/melbourne-city.png"
+          },
+          "away": {
+            "name": "Sydney FC",
+            "logo": "/assets/crests/football/sydney-fc.png"
+          },
+          "kickoff": "2026-12-27T04:15:00Z"
+        },
+        {
+          "league": "A-League",
+          "home": {
+            "name": "Adelaide United",
+            "logo": "/assets/crests/football/adelaide-united.png"
+          },
+          "away": {
+            "name": "Central Coast Mariners",
+            "logo": "/assets/crests/football/central-coast-mariners.png"
+          },
+          "kickoff": "2026-12-27T05:50:00Z"
+        }
+      ]
     }
   }
 }
