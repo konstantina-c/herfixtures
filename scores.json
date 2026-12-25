@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T22:40:54Z",
+  "updated": "2026-12-25T13:28:12Z",
   "version": 2,
   "rules": {
     "results_days": 3,
@@ -135,6 +135,20 @@
           "bottom": {
             "name": "Melbourne City",
             "logo": "/assets/crests/football/melbourne-city.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2027-01-01T06:00:00Z",
+          "date": "2027-01-01",
+          "tbc": false,
+          "top": {
+            "name": "Newcastle Jets",
+            "logo": "/assets/crests/football/newcastle-jets.png"
+          },
+          "bottom": {
+            "name": "Wellington Phoenix",
+            "logo": "/assets/crests/football/wellington-phoenix.png"
           },
           "winner": null
         }
