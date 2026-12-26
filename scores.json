@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T12:46:05Z",
+  "updated": "2026-12-26T21:37:30Z",
   "version": 2,
   "rules": {
     "results_days": 3,
@@ -229,24 +229,7 @@
       "name": "NCAA Women's Basketball",
       "short": "NCAA",
       "sport": "basketball",
-      "results": [
-        {
-          "kickoff": "2026-12-23T18:00:00Z",
-          "date": "2026-12-23",
-          "tbc": false,
-          "top": {
-            "name": "#11 UConn",
-            "logo": "/assets/crests/basketball/ncaa-41.png",
-            "score": 99
-          },
-          "bottom": {
-            "name": "Villanova",
-            "logo": "/assets/crests/basketball/ncaa-222.png",
-            "score": 79
-          },
-          "winner": "top"
-        }
-      ],
+      "results": [],
       "upcoming": [
         {
           "kickoff": "2026-12-27T20:00:00Z",
@@ -415,23 +398,7 @@
       "name": "All competitions",
       "sport": "mixed",
       "slug": "all",
-      "postgame": [
-        {
-          "league": "NCAA",
-          "home": {
-            "name": "#11 UConn",
-            "logo": "/assets/crests/basketball/ncaa-41.png",
-            "score": 99
-          },
-          "away": {
-            "name": "Villanova",
-            "logo": "/assets/crests/basketball/ncaa-222.png",
-            "score": 79
-          },
-          "winner": "home",
-          "kickoff": "2026-12-23T18:00:00Z"
-        }
-      ],
+      "postgame": [],
       "livegame": [],
       "pregame": [
         {
