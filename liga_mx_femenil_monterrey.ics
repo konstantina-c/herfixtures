@@ -213,22 +213,179 @@ BEGIN:VEVENT
 SUMMARY:⚽ Monterrey vs América (2–4)
 DTSTART:20261219T020000Z
 DTEND:20261219T040000Z
-DTSTAMP:20261225T224037Z
+DTSTAMP:20261226T124557Z
 UID:af-liga-mx-femenil-1657652@herfixtures.com
 DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nMonte
- rrey vs América\nStatus: Match Finished\nVenue: Estadio BBVA\, Monterrey
- \n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+ rrey vs América\nStatus: Match Finished\nVenue: Cancha El Barrial\, Santi
+ ago\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
 URL:https://herfixtures.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⚽ América vs Monterrey (3–3)
 DTSTART:20261223T020000Z
 DTEND:20261223T040000Z
-DTSTAMP:20261225T224037Z
+DTSTAMP:20261226T124557Z
 UID:af-liga-mx-femenil-1657653@herfixtures.com
 DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAmér
  ica vs Monterrey\nStatus: Match Finished\nVenue: Estadio Banorte\, Mexico 
  City\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Monterrey vs Tijuana
+DTSTART:20270113T010000Z
+DTEND:20270113T030000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666798@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nMonte
+ rrey vs Tijuana\nStatus: Not Started\nVenue: Cancha El Barrial\, Santiago
+ \n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Monterrey vs Puebla (time TBC)
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666806@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nMonte
+ rrey vs Puebla\nStatus: Not Started\nKick-off time not confirmed yet. Your
+  calendar updates automatically once it is.\nVenue: Cancha El Barrial\, Sa
+ ntiago\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ León vs Monterrey
+DTSTART:20270125T230000Z
+DTEND:20270126T010000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666814@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nLeón
+  vs Monterrey\nStatus: Not Started\n\nFixtures by HerFixtures.com — Wome
+ n's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Monterrey vs Querétaro
+DTSTART:20270131T230000Z
+DTEND:20270201T010000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666824@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nMonte
+ rrey vs Querétaro\nStatus: Not Started\nVenue: Cancha El Barrial\, Santia
+ go\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Atlante vs Monterrey
+DTSTART:20270206T180000Z
+DTEND:20270206T200000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666831@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAtlan
+ te vs Monterrey\nStatus: Not Started\n\nFixtures by HerFixtures.com — Wo
+ men's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Monterrey vs Santos
+DTSTART:20270213T020000Z
+DTEND:20270213T040000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666843@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nMonte
+ rrey vs Santos\nStatus: Not Started\nVenue: Cancha El Barrial\, Santiago\n
+ \nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Cruz Azul vs Monterrey
+DTSTART:20270216T000000Z
+DTEND:20270216T020000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666850@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nCruz 
+ Azul vs Monterrey\nStatus: Not Started\nVenue: Estadio Centenario\, Cuerna
+ vaca\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ América vs Monterrey
+DTSTART:20270221T230000Z
+DTEND:20270222T010000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666858@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAmér
+ ica vs Monterrey\nStatus: Not Started\nVenue: Estadio Banorte\, Mexico Cit
+ y\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Monterrey vs Pachuca
+DTSTART:20270313T020000Z
+DTEND:20270313T040000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666864@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nMonte
+ rrey vs Pachuca\nStatus: Not Started\nVenue: Cancha El Barrial\, Santiago
+ \n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Atlético de San Luis vs Monterrey (time TBC)
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666874@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAtlé
+ tico de San Luis vs Monterrey\nStatus: Not Started\nKick-off time not conf
+ irmed yet. Your calendar updates automatically once it is.\nVenue: Estadio
+  Libertad Financiera\n\nFixtures by HerFixtures.com — Women's Sports on 
+ Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Monterrey vs FC Juárez
+DTSTART:20270328T010000Z
+DTEND:20270328T030000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666885@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nMonte
+ rrey vs FC Juárez\nStatus: Not Started\nVenue: Cancha El Barrial\, Santia
+ go\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Atlas vs Monterrey
+DTSTART:20270403T010000Z
+DTEND:20270403T030000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666891@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAtlas
+  vs Monterrey\nStatus: Not Started\nVenue: Estadio Jalisco\, Guadalajara\n
+ \nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Monterrey vs Tigres UANL
+DTSTART:20270410T020000Z
+DTEND:20270410T040000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666900@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nMonte
+ rrey vs Tigres UANL\nStatus: Not Started\nVenue: Cancha El Barrial\, Santi
+ ago\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Toluca vs Monterrey
+DTSTART:20270501T000000Z
+DTEND:20270501T020000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666912@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nToluc
+ a vs Monterrey\nStatus: Not Started\n\nFixtures by HerFixtures.com — Wom
+ en's Sports on Your Calendar
 URL:https://herfixtures.com
 END:VEVENT
 END:VCALENDAR

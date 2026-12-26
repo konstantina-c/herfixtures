@@ -213,22 +213,181 @@ BEGIN:VEVENT
 SUMMARY:⚽ Monterrey vs América (2–4)
 DTSTART:20261219T020000Z
 DTEND:20261219T040000Z
-DTSTAMP:20261225T224037Z
+DTSTAMP:20261226T124557Z
 UID:af-liga-mx-femenil-1657652@herfixtures.com
 DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nMonte
- rrey vs América\nStatus: Match Finished\nVenue: Estadio BBVA\, Monterrey
- \n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+ rrey vs América\nStatus: Match Finished\nVenue: Cancha El Barrial\, Santi
+ ago\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
 URL:https://herfixtures.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⚽ América vs Monterrey (3–3)
 DTSTART:20261223T020000Z
 DTEND:20261223T040000Z
-DTSTAMP:20261225T224037Z
+DTSTAMP:20261226T124557Z
 UID:af-liga-mx-femenil-1657653@herfixtures.com
 DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAmér
  ica vs Monterrey\nStatus: Match Finished\nVenue: Estadio Banorte\, Mexico 
  City\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Toluca vs América
+DTSTART:20270112T020000Z
+DTEND:20270112T040000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666797@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nToluc
+ a vs América\nStatus: Not Started\n\nFixtures by HerFixtures.com — Wome
+ n's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Querétaro vs América
+DTSTART:20270117T010600Z
+DTEND:20270117T030600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666802@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nQuer
+ étaro vs América\nStatus: Not Started\nVenue: Estadio La Corregidora\n\n
+ Fixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ América vs Pumas UNAM
+DTSTART:20270122T010000Z
+DTEND:20270122T030000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666808@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAmér
+ ica vs Pumas UNAM\nStatus: Not Started\nVenue: Estadio Banorte\, Mexico Ci
+ ty\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Atlas vs América
+DTSTART:20270205T030600Z
+DTEND:20270205T050600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666826@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAtlas
+  vs América\nStatus: Not Started\nVenue: Estadio Jalisco\, Guadalajara\n
+ \nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ América vs Necaxa
+DTSTART:20270210T214500Z
+DTEND:20270210T234500Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666839@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAmér
+ ica vs Necaxa\nStatus: Not Started\nVenue: Estadio Banorte\, Mexico City\n
+ \nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Puebla vs América
+DTSTART:20270214T180000Z
+DTEND:20270214T200000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666847@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nPuebl
+ a vs América\nStatus: Not Started\n\nFixtures by HerFixtures.com — Wome
+ n's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ América vs Monterrey
+DTSTART:20270221T230000Z
+DTEND:20270222T010000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666858@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAmér
+ ica vs Monterrey\nStatus: Not Started\nVenue: Estadio Banorte\, Mexico Cit
+ y\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ América vs León
+DTSTART:20270315T214500Z
+DTEND:20270315T234500Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666869@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAmér
+ ica vs León\nStatus: Not Started\nVenue: Estadio Banorte\, Mexico City\n
+ \nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ FC Juárez vs América
+DTSTART:20270320T030600Z
+DTEND:20270320T050600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666873@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nFC Ju
+ árez vs América\nStatus: Not Started\n\nFixtures by HerFixtures.com — 
+ Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ América vs Atlético de San Luis
+DTSTART:20270324T214500Z
+DTEND:20270324T234500Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666825@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAmér
+ ica vs Atlético de San Luis\nStatus: Not Started\nVenue: Estadio Banorte
+ \, Mexico City\n\nFixtures by HerFixtures.com — Women's Sports on Your C
+ alendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Pachuca vs América (time TBC)
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666884@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nPachu
+ ca vs América\nStatus: Not Started\nKick-off time not confirmed yet. Your
+  calendar updates automatically once it is.\nVenue: Estadio Miguel Hidalgo
+ \, Pachuca de Soto\n\nFixtures by HerFixtures.com — Women's Sports on Yo
+ ur Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ América vs Santos
+DTSTART:20270402T214500Z
+DTEND:20270402T234500Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666889@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAmér
+ ica vs Santos\nStatus: Not Started\nVenue: Estadio Banorte\, Mexico City\n
+ \nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ América vs Guadalajara (time TBC)
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666904@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAmér
+ ica vs Guadalajara\nStatus: Not Started\nKick-off time not confirmed yet. 
+ Your calendar updates automatically once it is.\nVenue: Estadio Banorte\, 
+ Mexico City\n\nFixtures by HerFixtures.com — Women's Sports on Your Cale
+ ndar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Tijuana vs América
+DTSTART:20270501T031000Z
+DTEND:20270501T051000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666915@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nTijua
+ na vs América\nStatus: Not Started\nVenue: Estadio Caliente\, Tijuana\n\n
+ Fixtures by HerFixtures.com — Women's Sports on Your Calendar
 URL:https://herfixtures.com
 END:VEVENT
 END:VCALENDAR

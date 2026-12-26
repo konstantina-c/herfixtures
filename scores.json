@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T22:40:51Z",
+  "updated": "2026-12-26T12:46:05Z",
   "version": 2,
   "rules": {
     "results_days": 3,
@@ -97,7 +97,7 @@
           "winner": null
         },
         {
-          "kickoff": "2026-12-29T05:50:00Z",
+          "kickoff": "2026-12-29T05:15:00Z",
           "date": "2026-12-29",
           "tbc": false,
           "top": {
@@ -151,6 +151,48 @@
             "logo": "/assets/crests/football/wellington-phoenix.png"
           },
           "winner": null
+        },
+        {
+          "kickoff": "2027-01-02T05:50:00Z",
+          "date": "2027-01-02",
+          "tbc": false,
+          "top": {
+            "name": "Sydney FC",
+            "logo": "/assets/crests/football/sydney-fc.png"
+          },
+          "bottom": {
+            "name": "Brisbane Roar",
+            "logo": "/assets/crests/football/brisbane-roar.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2027-01-02T06:00:00Z",
+          "date": "2027-01-02",
+          "tbc": false,
+          "top": {
+            "name": "Canberra United",
+            "logo": "/assets/crests/football/canberra-united.svg"
+          },
+          "bottom": {
+            "name": "Melbourne Victory",
+            "logo": "/assets/crests/football/melbourne-victory.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2027-01-02T07:00:00Z",
+          "date": "2027-01-02",
+          "tbc": false,
+          "top": {
+            "name": "Western Sydney Wanderers",
+            "logo": "/assets/crests/football/western-sydney-wanderers.png"
+          },
+          "bottom": {
+            "name": "Adelaide United",
+            "logo": "/assets/crests/football/adelaide-united.png"
+          },
+          "winner": null
         }
       ],
       "next_date": "2026-12-27"
@@ -160,26 +202,9 @@
       "name": "Liga MX Femenil",
       "short": "Liga MX",
       "sport": "football",
-      "results": [
-        {
-          "kickoff": "2026-12-23T02:00:00Z",
-          "date": "2026-12-23",
-          "tbc": false,
-          "top": {
-            "name": "América",
-            "logo": "/assets/crests/football/america.png",
-            "score": 3
-          },
-          "bottom": {
-            "name": "Monterrey",
-            "logo": "/assets/crests/football/monterrey.png",
-            "score": 3
-          },
-          "winner": "draw"
-        }
-      ],
+      "results": [],
       "upcoming": [],
-      "next_date": null
+      "next_date": "2027-01-10"
     },
     {
       "id": "eredivisie-women",
@@ -405,21 +430,6 @@
           },
           "winner": "home",
           "kickoff": "2026-12-23T18:00:00Z"
-        },
-        {
-          "league": "Liga MX",
-          "home": {
-            "name": "América",
-            "logo": "/assets/crests/football/america.png",
-            "score": 3
-          },
-          "away": {
-            "name": "Monterrey",
-            "logo": "/assets/crests/football/monterrey.png",
-            "score": 3
-          },
-          "winner": "draw",
-          "kickoff": "2026-12-23T02:00:00Z"
         }
       ],
       "livegame": [],

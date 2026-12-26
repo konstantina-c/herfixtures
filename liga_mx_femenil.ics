@@ -1567,22 +1567,1454 @@ BEGIN:VEVENT
 SUMMARY:⚽ Monterrey vs América (2–4)
 DTSTART:20261219T020000Z
 DTEND:20261219T040000Z
-DTSTAMP:20261225T224037Z
+DTSTAMP:20261226T124557Z
 UID:af-liga-mx-femenil-1657652@herfixtures.com
 DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nMonte
- rrey vs América\nStatus: Match Finished\nVenue: Estadio BBVA\, Monterrey
- \n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+ rrey vs América\nStatus: Match Finished\nVenue: Cancha El Barrial\, Santi
+ ago\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
 URL:https://herfixtures.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⚽ América vs Monterrey (3–3)
 DTSTART:20261223T020000Z
 DTEND:20261223T040000Z
-DTSTAMP:20261225T224037Z
+DTSTAMP:20261226T124557Z
 UID:af-liga-mx-femenil-1657653@herfixtures.com
 DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAmér
  ica vs Monterrey\nStatus: Match Finished\nVenue: Estadio Banorte\, Mexico 
  City\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Atlas vs FC Juárez
+DTSTART:20270110T010600Z
+DTEND:20270110T030600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666790@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAtlas
+  vs FC Juárez\nStatus: Not Started\nVenue: Estadio Jalisco\, Guadalajara
+ \n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Atlético de San Luis vs Atlante
+DTSTART:20270110T230000Z
+DTEND:20270111T010000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666791@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAtlé
+ tico de San Luis vs Atlante\nStatus: Not Started\nVenue: Estadio Libertad 
+ Financiera\n\nFixtures by HerFixtures.com — Women's Sports on Your Calen
+ dar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Necaxa vs Tigres UANL
+DTSTART:20270111T000000Z
+DTEND:20270111T020000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666792@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nNecax
+ a vs Tigres UANL\nStatus: Not Started\nVenue: Estadio Victoria\, Aguascali
+ entes\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Puebla vs Santos
+DTSTART:20270111T214500Z
+DTEND:20270111T234500Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666793@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nPuebl
+ a vs Santos\nStatus: Not Started\n\nFixtures by HerFixtures.com — Women'
+ s Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ León vs Guadalajara
+DTSTART:20270111T230000Z
+DTEND:20270112T010000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666794@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nLeón
+  vs Guadalajara\nStatus: Not Started\n\nFixtures by HerFixtures.com — Wo
+ men's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Pumas UNAM vs Cruz Azul
+DTSTART:20270112T000000Z
+DTEND:20270112T020000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666795@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nPumas
+  UNAM vs Cruz Azul\nStatus: Not Started\n\nFixtures by HerFixtures.com —
+  Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Pachuca vs Querétaro
+DTSTART:20270112T010600Z
+DTEND:20270112T030600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666796@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nPachu
+ ca vs Querétaro\nStatus: Not Started\nVenue: Estadio Miguel Hidalgo\, Pac
+ huca de Soto\n\nFixtures by HerFixtures.com — Women's Sports on Your Cal
+ endar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Toluca vs América
+DTSTART:20270112T020000Z
+DTEND:20270112T040000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666797@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nToluc
+ a vs América\nStatus: Not Started\n\nFixtures by HerFixtures.com — Wome
+ n's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Monterrey vs Tijuana
+DTSTART:20270113T010000Z
+DTEND:20270113T030000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666798@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nMonte
+ rrey vs Tijuana\nStatus: Not Started\nVenue: Cancha El Barrial\, Santiago
+ \n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Cruz Azul vs Necaxa
+DTSTART:20270116T010000Z
+DTEND:20270116T030000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666799@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nCruz 
+ Azul vs Necaxa\nStatus: Not Started\nVenue: Estadio Centenario\, Cuernavac
+ a\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Atlante vs Pachuca
+DTSTART:20270116T180000Z
+DTEND:20270116T200000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666800@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAtlan
+ te vs Pachuca\nStatus: Not Started\n\nFixtures by HerFixtures.com — Wome
+ n's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ FC Juárez vs Pumas UNAM
+DTSTART:20270116T230000Z
+DTEND:20270117T010000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666801@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nFC Ju
+ árez vs Pumas UNAM\nStatus: Not Started\n\nFixtures by HerFixtures.com 
+ — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Querétaro vs América
+DTSTART:20270117T010600Z
+DTEND:20270117T030600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666802@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nQuer
+ étaro vs América\nStatus: Not Started\nVenue: Estadio La Corregidora\n\n
+ Fixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Tijuana vs Tigres UANL
+DTSTART:20270117T031000Z
+DTEND:20270117T051000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666803@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nTijua
+ na vs Tigres UANL\nStatus: Not Started\nVenue: Estadio Caliente\, Tijuana
+ \n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Atlético de San Luis vs León (time TBC)
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666804@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAtlé
+ tico de San Luis vs León\nStatus: Not Started\nKick-off time not confirme
+ d yet. Your calendar updates automatically once it is.\nVenue: Estadio Lib
+ ertad Financiera\n\nFixtures by HerFixtures.com — Women's Sports on Your
+  Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Guadalajara vs Toluca (time TBC)
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666805@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nGuada
+ lajara vs Toluca\nStatus: Not Started\nKick-off time not confirmed yet. Yo
+ ur calendar updates automatically once it is.\nVenue: Estadio Akron\, Zapo
+ pan\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Monterrey vs Puebla (time TBC)
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666806@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nMonte
+ rrey vs Puebla\nStatus: Not Started\nKick-off time not confirmed yet. Your
+  calendar updates automatically once it is.\nVenue: Cancha El Barrial\, Sa
+ ntiago\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Santos vs Atlas
+DTSTART:20270119T010000Z
+DTEND:20270119T030000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666807@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nSanto
+ s vs Atlas\nStatus: Not Started\nVenue: Estadio Corona\n\nFixtures by HerF
+ ixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ América vs Pumas UNAM
+DTSTART:20270122T010000Z
+DTEND:20270122T030000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666808@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAmér
+ ica vs Pumas UNAM\nStatus: Not Started\nVenue: Estadio Banorte\, Mexico Ci
+ ty\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Necaxa vs Tijuana
+DTSTART:20270122T230000Z
+DTEND:20270123T010000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666809@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nNecax
+ a vs Tijuana\nStatus: Not Started\nVenue: Estadio Victoria\, Aguascaliente
+ s\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Querétaro vs FC Juárez
+DTSTART:20270123T230000Z
+DTEND:20270124T010000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666810@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nQuer
+ étaro vs FC Juárez\nStatus: Not Started\nVenue: Estadio La Corregidora\n
+ \nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Atlas vs Atlético de San Luis
+DTSTART:20270124T010600Z
+DTEND:20270124T030600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666811@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAtlas
+  vs Atlético de San Luis\nStatus: Not Started\nVenue: Estadio Jalisco\, G
+ uadalajara\n\nFixtures by HerFixtures.com — Women's Sports on Your Calen
+ dar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Puebla vs Pachuca
+DTSTART:20270124T180000Z
+DTEND:20270124T200000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666812@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nPuebl
+ a vs Pachuca\nStatus: Not Started\n\nFixtures by HerFixtures.com — Women
+ 's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Tigres UANL vs Cruz Azul
+DTSTART:20270124T230000Z
+DTEND:20270125T010000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666813@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nTigre
+ s UANL vs Cruz Azul\nStatus: Not Started\nVenue: Estadio Universitario\, S
+ an Nicolas de los Garza\n\nFixtures by HerFixtures.com — Women's Sports 
+ on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ León vs Monterrey
+DTSTART:20270125T230000Z
+DTEND:20270126T010000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666814@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nLeón
+  vs Monterrey\nStatus: Not Started\n\nFixtures by HerFixtures.com — Wome
+ n's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Toluca vs Atlante
+DTSTART:20270126T010000Z
+DTEND:20270126T030000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666815@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nToluc
+ a vs Atlante\nStatus: Not Started\n\nFixtures by HerFixtures.com — Women
+ 's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Santos vs Guadalajara
+DTSTART:20270126T010600Z
+DTEND:20270126T030600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666816@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nSanto
+ s vs Guadalajara\nStatus: Not Started\nVenue: Estadio Corona\n\nFixtures b
+ y HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Necaxa vs Guadalajara
+DTSTART:20270130T030600Z
+DTEND:20270130T050600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666817@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nNecax
+ a vs Guadalajara\nStatus: Not Started\nVenue: Estadio Victoria\, Aguascali
+ entes\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Atlante vs Santos
+DTSTART:20270130T180000Z
+DTEND:20270130T200000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666818@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAtlan
+ te vs Santos\nStatus: Not Started\n\nFixtures by HerFixtures.com — Women
+ 's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Cruz Azul vs FC Juárez (time TBC)
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666819@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nCruz 
+ Azul vs FC Juárez\nStatus: Not Started\nKick-off time not confirmed yet. 
+ Your calendar updates automatically once it is.\nVenue: Estadio Centenario
+ \, Cuernavaca\n\nFixtures by HerFixtures.com — Women's Sports on Your Ca
+ lendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Tigres UANL vs León (time TBC)
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666820@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nTigre
+ s UANL vs León\nStatus: Not Started\nKick-off time not confirmed yet. You
+ r calendar updates automatically once it is.\nVenue: Estadio Universitario
+ \, San Nicolas de los Garza\n\nFixtures by HerFixtures.com — Women's Spo
+ rts on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Pachuca vs Atlas
+DTSTART:20270131T010600Z
+DTEND:20270131T030600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666821@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nPachu
+ ca vs Atlas\nStatus: Not Started\nVenue: Estadio Miguel Hidalgo\, Pachuca 
+ de Soto\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Tijuana vs Puebla
+DTSTART:20270131T031000Z
+DTEND:20270131T051000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666822@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nTijua
+ na vs Puebla\nStatus: Not Started\nVenue: Estadio Caliente\, Tijuana\n\nFi
+ xtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Pumas UNAM vs Toluca
+DTSTART:20270131T180000Z
+DTEND:20270131T200000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666823@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nPumas
+  UNAM vs Toluca\nStatus: Not Started\n\nFixtures by HerFixtures.com — Wo
+ men's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Monterrey vs Querétaro
+DTSTART:20270131T230000Z
+DTEND:20270201T010000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666824@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nMonte
+ rrey vs Querétaro\nStatus: Not Started\nVenue: Cancha El Barrial\, Santia
+ go\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Atlas vs América
+DTSTART:20270205T030600Z
+DTEND:20270205T050600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666826@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAtlas
+  vs América\nStatus: Not Started\nVenue: Estadio Jalisco\, Guadalajara\n
+ \nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ León vs Toluca
+DTSTART:20270205T230000Z
+DTEND:20270206T010000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666827@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nLeón
+  vs Toluca\nStatus: Not Started\n\nFixtures by HerFixtures.com — Women's
+  Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Cruz Azul vs Querétaro
+DTSTART:20270206T000000Z
+DTEND:20270206T020000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666828@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nCruz 
+ Azul vs Querétaro\nStatus: Not Started\nVenue: Estadio Centenario\, Cuern
+ avaca\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ FC Juárez vs Puebla
+DTSTART:20270206T010600Z
+DTEND:20270206T030600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666829@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nFC Ju
+ árez vs Puebla\nStatus: Not Started\n\nFixtures by HerFixtures.com — Wo
+ men's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Santos vs Tigres UANL
+DTSTART:20270206T031000Z
+DTEND:20270206T051000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666830@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nSanto
+ s vs Tigres UANL\nStatus: Not Started\nVenue: Estadio Corona\n\nFixtures b
+ y HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Atlante vs Monterrey
+DTSTART:20270206T180000Z
+DTEND:20270206T200000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666831@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAtlan
+ te vs Monterrey\nStatus: Not Started\n\nFixtures by HerFixtures.com — Wo
+ men's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Atlético de San Luis vs Necaxa
+DTSTART:20270206T230000Z
+DTEND:20270207T010000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666832@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAtlé
+ tico de San Luis vs Necaxa\nStatus: Not Started\nVenue: Estadio Libertad F
+ inanciera\n\nFixtures by HerFixtures.com — Women's Sports on Your Calend
+ ar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Guadalajara vs Pachuca
+DTSTART:20270207T020000Z
+DTEND:20270207T040000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666833@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nGuada
+ lajara vs Pachuca\nStatus: Not Started\nVenue: Estadio Akron\, Zapopan\n\n
+ Fixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Pumas UNAM vs Tijuana
+DTSTART:20270207T180000Z
+DTEND:20270207T200000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666834@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nPumas
+  UNAM vs Tijuana\nStatus: Not Started\n\nFixtures by HerFixtures.com — W
+ omen's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Puebla vs Atlas
+DTSTART:20270209T230000Z
+DTEND:20270210T010000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666835@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nPuebl
+ a vs Atlas\nStatus: Not Started\n\nFixtures by HerFixtures.com — Women's
+  Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Querétaro vs León (time TBC)
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666836@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nQuer
+ étaro vs León\nStatus: Not Started\nKick-off time not confirmed yet. You
+ r calendar updates automatically once it is.\nVenue: Estadio La Corregidor
+ a\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Toluca vs Cruz Azul (time TBC)
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666837@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nToluc
+ a vs Cruz Azul\nStatus: Not Started\nKick-off time not confirmed yet. Your
+  calendar updates automatically once it is.\n\nFixtures by HerFixtures.com
+  — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Pachuca vs Tigres UANL
+DTSTART:20270210T030000Z
+DTEND:20270210T050000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666838@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nPachu
+ ca vs Tigres UANL\nStatus: Not Started\nVenue: Estadio Miguel Hidalgo\, Pa
+ chuca de Soto\n\nFixtures by HerFixtures.com — Women's Sports on Your Ca
+ lendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ América vs Necaxa
+DTSTART:20270210T214500Z
+DTEND:20270210T234500Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666839@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAmér
+ ica vs Necaxa\nStatus: Not Started\nVenue: Estadio Banorte\, Mexico City\n
+ \nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Atlético de San Luis vs Pumas UNAM (time TBC)
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666840@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAtlé
+ tico de San Luis vs Pumas UNAM\nStatus: Not Started\nKick-off time not con
+ firmed yet. Your calendar updates automatically once it is.\nVenue: Estadi
+ o Libertad Financiera\n\nFixtures by HerFixtures.com — Women's Sports on
+  Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Guadalajara vs Tijuana (time TBC)
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666841@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nGuada
+ lajara vs Tijuana\nStatus: Not Started\nKick-off time not confirmed yet. Y
+ our calendar updates automatically once it is.\nVenue: Estadio Akron\, Zap
+ opan\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ FC Juárez vs Atlante
+DTSTART:20270211T030000Z
+DTEND:20270211T050000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666842@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nFC Ju
+ árez vs Atlante\nStatus: Not Started\n\nFixtures by HerFixtures.com — W
+ omen's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Monterrey vs Santos
+DTSTART:20270213T020000Z
+DTEND:20270213T040000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666843@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nMonte
+ rrey vs Santos\nStatus: Not Started\nVenue: Cancha El Barrial\, Santiago\n
+ \nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Querétaro vs Atlante
+DTSTART:20270213T230000Z
+DTEND:20270214T010000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666844@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nQuer
+ étaro vs Atlante\nStatus: Not Started\nVenue: Estadio La Corregidora\n\nF
+ ixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Tigres UANL vs Toluca
+DTSTART:20270214T010600Z
+DTEND:20270214T030600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666845@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nTigre
+ s UANL vs Toluca\nStatus: Not Started\nVenue: Estadio Universitario\, San 
+ Nicolas de los Garza\n\nFixtures by HerFixtures.com — Women's Sports on 
+ Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ León vs Atlas
+DTSTART:20270214T031000Z
+DTEND:20270214T051000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666846@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nLeón
+  vs Atlas\nStatus: Not Started\n\nFixtures by HerFixtures.com — Women's 
+ Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Puebla vs América
+DTSTART:20270214T180000Z
+DTEND:20270214T200000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666847@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nPuebl
+ a vs América\nStatus: Not Started\n\nFixtures by HerFixtures.com — Wome
+ n's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Tijuana vs Atlético de San Luis
+DTSTART:20270215T030000Z
+DTEND:20270215T050000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666848@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nTijua
+ na vs Atlético de San Luis\nStatus: Not Started\nVenue: Estadio Caliente
+ \, Tijuana\n\nFixtures by HerFixtures.com — Women's Sports on Your Calen
+ dar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Necaxa vs Pachuca
+DTSTART:20270215T230000Z
+DTEND:20270216T010000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666849@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nNecax
+ a vs Pachuca\nStatus: Not Started\nVenue: Estadio Victoria\, Aguascaliente
+ s\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Cruz Azul vs Monterrey
+DTSTART:20270216T000000Z
+DTEND:20270216T020000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666850@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nCruz 
+ Azul vs Monterrey\nStatus: Not Started\nVenue: Estadio Centenario\, Cuerna
+ vaca\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Santos vs FC Juárez
+DTSTART:20270216T010600Z
+DTEND:20270216T030600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666851@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nSanto
+ s vs FC Juárez\nStatus: Not Started\nVenue: Estadio Corona\n\nFixtures by
+  HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Pumas UNAM vs Guadalajara
+DTSTART:20270216T020000Z
+DTEND:20270216T040000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666852@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nPumas
+  UNAM vs Guadalajara\nStatus: Not Started\n\nFixtures by HerFixtures.com 
+ — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Atlas vs Pumas UNAM
+DTSTART:20270220T010000Z
+DTEND:20270220T030000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666853@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAtlas
+  vs Pumas UNAM\nStatus: Not Started\nVenue: Estadio Jalisco\, Guadalajara
+ \n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Atlante vs Cruz Azul
+DTSTART:20270220T180000Z
+DTEND:20270220T200000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666854@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAtlan
+ te vs Cruz Azul\nStatus: Not Started\n\nFixtures by HerFixtures.com — Wo
+ men's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ FC Juárez vs Tigres UANL
+DTSTART:20270221T010000Z
+DTEND:20270221T030000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666855@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nFC Ju
+ árez vs Tigres UANL\nStatus: Not Started\n\nFixtures by HerFixtures.com 
+ — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Atlético de San Luis vs Guadalajara
+DTSTART:20270221T020000Z
+DTEND:20270221T040000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666856@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAtlé
+ tico de San Luis vs Guadalajara\nStatus: Not Started\nVenue: Estadio Liber
+ tad Financiera\n\nFixtures by HerFixtures.com — Women's Sports on Your C
+ alendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Necaxa vs Puebla
+DTSTART:20270221T220000Z
+DTEND:20270222T000000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666857@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nNecax
+ a vs Puebla\nStatus: Not Started\nVenue: Estadio Victoria\, Aguascalientes
+ \n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ América vs Monterrey
+DTSTART:20270221T230000Z
+DTEND:20270222T010000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666858@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAmér
+ ica vs Monterrey\nStatus: Not Started\nVenue: Estadio Banorte\, Mexico Cit
+ y\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ León vs Santos
+DTSTART:20270222T230000Z
+DTEND:20270223T010000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666859@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nLeón
+  vs Santos\nStatus: Not Started\n\nFixtures by HerFixtures.com — Women's
+  Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Toluca vs Querétaro
+DTSTART:20270223T000000Z
+DTEND:20270223T020000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666860@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nToluc
+ a vs Querétaro\nStatus: Not Started\n\nFixtures by HerFixtures.com — Wo
+ men's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Pachuca vs Tijuana
+DTSTART:20270223T010600Z
+DTEND:20270223T030600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666861@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nPachu
+ ca vs Tijuana\nStatus: Not Started\nVenue: Estadio Miguel Hidalgo\, Pachuc
+ a de Soto\n\nFixtures by HerFixtures.com — Women's Sports on Your Calend
+ ar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Tigres UANL vs Atlas (time TBC)
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666862@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nTigre
+ s UANL vs Atlas\nStatus: Not Started\nKick-off time not confirmed yet. You
+ r calendar updates automatically once it is.\nVenue: Estadio Universitario
+ \, San Nicolas de los Garza\n\nFixtures by HerFixtures.com — Women's Spo
+ rts on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Toluca vs Necaxa (time TBC)
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666863@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nToluc
+ a vs Necaxa\nStatus: Not Started\nKick-off time not confirmed yet. Your ca
+ lendar updates automatically once it is.\n\nFixtures by HerFixtures.com 
+ — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Monterrey vs Pachuca
+DTSTART:20270313T020000Z
+DTEND:20270313T040000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666864@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nMonte
+ rrey vs Pachuca\nStatus: Not Started\nVenue: Cancha El Barrial\, Santiago
+ \n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Tijuana vs FC Juárez
+DTSTART:20270313T020600Z
+DTEND:20270313T040600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666865@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nTijua
+ na vs FC Juárez\nStatus: Not Started\nVenue: Estadio Caliente\, Tijuana\n
+ \nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Atlante vs Puebla
+DTSTART:20270313T180000Z
+DTEND:20270313T200000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666866@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAtlan
+ te vs Puebla\nStatus: Not Started\n\nFixtures by HerFixtures.com — Women
+ 's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Querétaro vs Pumas UNAM
+DTSTART:20270314T230000Z
+DTEND:20270315T010000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666867@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nQuer
+ étaro vs Pumas UNAM\nStatus: Not Started\nVenue: Estadio La Corregidora\n
+ \nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Guadalajara vs Cruz Azul
+DTSTART:20270315T010600Z
+DTEND:20270315T030600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666868@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nGuada
+ lajara vs Cruz Azul\nStatus: Not Started\nVenue: Estadio Akron\, Zapopan\n
+ \nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ América vs León
+DTSTART:20270315T214500Z
+DTEND:20270315T234500Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666869@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAmér
+ ica vs León\nStatus: Not Started\nVenue: Estadio Banorte\, Mexico City\n
+ \nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Santos vs Atlético de San Luis
+DTSTART:20270316T010600Z
+DTEND:20270316T030600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666870@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nSanto
+ s vs Atlético de San Luis\nStatus: Not Started\nVenue: Estadio Corona\n\n
+ Fixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Pumas UNAM vs Santos
+DTSTART:20270320T000000Z
+DTEND:20270320T020000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666871@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nPumas
+  UNAM vs Santos\nStatus: Not Started\n\nFixtures by HerFixtures.com — Wo
+ men's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Atlas vs Querétaro
+DTSTART:20270320T010000Z
+DTEND:20270320T030000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666872@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAtlas
+  vs Querétaro\nStatus: Not Started\nVenue: Estadio Jalisco\, Guadalajara
+ \n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ FC Juárez vs América
+DTSTART:20270320T030600Z
+DTEND:20270320T050600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666873@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nFC Ju
+ árez vs América\nStatus: Not Started\n\nFixtures by HerFixtures.com — 
+ Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Atlético de San Luis vs Monterrey (time TBC)
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666874@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAtlé
+ tico de San Luis vs Monterrey\nStatus: Not Started\nKick-off time not conf
+ irmed yet. Your calendar updates automatically once it is.\nVenue: Estadio
+  Libertad Financiera\n\nFixtures by HerFixtures.com — Women's Sports on 
+ Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Cruz Azul vs Pachuca (time TBC)
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666875@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nCruz 
+ Azul vs Pachuca\nStatus: Not Started\nKick-off time not confirmed yet. You
+ r calendar updates automatically once it is.\nVenue: Estadio Centenario\, 
+ Cuernavaca\n\nFixtures by HerFixtures.com — Women's Sports on Your Calen
+ dar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Puebla vs Toluca
+DTSTART:20270321T180000Z
+DTEND:20270321T200000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666876@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nPuebl
+ a vs Toluca\nStatus: Not Started\n\nFixtures by HerFixtures.com — Women'
+ s Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Tigres UANL vs Guadalajara
+DTSTART:20270321T230000Z
+DTEND:20270322T010000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666877@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nTigre
+ s UANL vs Guadalajara\nStatus: Not Started\nVenue: Estadio Universitario\,
+  San Nicolas de los Garza\n\nFixtures by HerFixtures.com — Women's Sport
+ s on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Necaxa vs Atlante
+DTSTART:20270322T010600Z
+DTEND:20270322T030600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666878@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nNecax
+ a vs Atlante\nStatus: Not Started\nVenue: Estadio Victoria\, Aguascaliente
+ s\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ León vs Tijuana
+DTSTART:20270322T230000Z
+DTEND:20270323T010000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666879@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nLeón
+  vs Tijuana\nStatus: Not Started\n\nFixtures by HerFixtures.com — Women'
+ s Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ América vs Atlético de San Luis
+DTSTART:20270324T214500Z
+DTEND:20270324T234500Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666825@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAmér
+ ica vs Atlético de San Luis\nStatus: Not Started\nVenue: Estadio Banorte
+ \, Mexico City\n\nFixtures by HerFixtures.com — Women's Sports on Your C
+ alendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Querétaro vs Tigres UANL
+DTSTART:20270327T010000Z
+DTEND:20270327T030000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666880@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nQuer
+ étaro vs Tigres UANL\nStatus: Not Started\nVenue: Estadio La Corregidora
+ \n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Tijuana vs Atlas
+DTSTART:20270327T030600Z
+DTEND:20270327T050600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666881@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nTijua
+ na vs Atlas\nStatus: Not Started\nVenue: Estadio Caliente\, Tijuana\n\nFix
+ tures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Atlante vs León
+DTSTART:20270327T180000Z
+DTEND:20270327T200000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666882@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAtlan
+ te vs León\nStatus: Not Started\n\nFixtures by HerFixtures.com — Women'
+ s Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Cruz Azul vs Atlético de San Luis (time TBC)
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666883@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nCruz 
+ Azul vs Atlético de San Luis\nStatus: Not Started\nKick-off time not conf
+ irmed yet. Your calendar updates automatically once it is.\nVenue: Estadio
+  Centenario\, Cuernavaca\n\nFixtures by HerFixtures.com — Women's Sports
+  on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Pachuca vs América (time TBC)
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666884@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nPachu
+ ca vs América\nStatus: Not Started\nKick-off time not confirmed yet. Your
+  calendar updates automatically once it is.\nVenue: Estadio Miguel Hidalgo
+ \, Pachuca de Soto\n\nFixtures by HerFixtures.com — Women's Sports on Yo
+ ur Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Monterrey vs FC Juárez
+DTSTART:20270328T010000Z
+DTEND:20270328T030000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666885@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nMonte
+ rrey vs FC Juárez\nStatus: Not Started\nVenue: Cancha El Barrial\, Santia
+ go\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Guadalajara vs Puebla
+DTSTART:20270328T010600Z
+DTEND:20270328T030600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666886@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nGuada
+ lajara vs Puebla\nStatus: Not Started\nVenue: Estadio Akron\, Zapopan\n\nF
+ ixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Pumas UNAM vs Necaxa
+DTSTART:20270328T180000Z
+DTEND:20270328T200000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666887@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nPumas
+  UNAM vs Necaxa\nStatus: Not Started\n\nFixtures by HerFixtures.com — Wo
+ men's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Santos vs Toluca
+DTSTART:20270330T010600Z
+DTEND:20270330T030600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666888@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nSanto
+ s vs Toluca\nStatus: Not Started\nVenue: Estadio Corona\n\nFixtures by Her
+ Fixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ América vs Santos
+DTSTART:20270402T214500Z
+DTEND:20270402T234500Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666889@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAmér
+ ica vs Santos\nStatus: Not Started\nVenue: Estadio Banorte\, Mexico City\n
+ \nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Toluca vs Atlético de San Luis
+DTSTART:20270403T000000Z
+DTEND:20270403T020000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666890@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nToluc
+ a vs Atlético de San Luis\nStatus: Not Started\n\nFixtures by HerFixtures
+ .com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Atlas vs Monterrey
+DTSTART:20270403T010000Z
+DTEND:20270403T030000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666891@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAtlas
+  vs Monterrey\nStatus: Not Started\nVenue: Estadio Jalisco\, Guadalajara\n
+ \nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Tijuana vs Querétaro
+DTSTART:20270403T030600Z
+DTEND:20270403T050600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666892@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nTijua
+ na vs Querétaro\nStatus: Not Started\nVenue: Estadio Caliente\, Tijuana\n
+ \nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Tigres UANL vs Pumas UNAM
+DTSTART:20270404T010000Z
+DTEND:20270404T030000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666893@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nTigre
+ s UANL vs Pumas UNAM\nStatus: Not Started\nVenue: Estadio Universitario\, 
+ San Nicolas de los Garza\n\nFixtures by HerFixtures.com — Women's Sports
+  on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Necaxa vs León
+DTSTART:20270404T030600Z
+DTEND:20270404T050600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666894@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nNecax
+ a vs León\nStatus: Not Started\nVenue: Estadio Victoria\, Aguascalientes
+ \n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Puebla vs Cruz Azul
+DTSTART:20270404T180000Z
+DTEND:20270404T200000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666895@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nPuebl
+ a vs Cruz Azul\nStatus: Not Started\n\nFixtures by HerFixtures.com — Wom
+ en's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Guadalajara vs Atlante
+DTSTART:20270405T000600Z
+DTEND:20270405T020600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666896@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nGuada
+ lajara vs Atlante\nStatus: Not Started\nVenue: Estadio Akron\, Zapopan\n\n
+ Fixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Pachuca vs FC Juárez
+DTSTART:20270406T010600Z
+DTEND:20270406T030600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666897@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nPachu
+ ca vs FC Juárez\nStatus: Not Started\nVenue: Estadio Miguel Hidalgo\, Pac
+ huca de Soto\n\nFixtures by HerFixtures.com — Women's Sports on Your Cal
+ endar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Pumas UNAM vs Pachuca
+DTSTART:20270410T000000Z
+DTEND:20270410T020000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666898@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nPumas
+  UNAM vs Pachuca\nStatus: Not Started\n\nFixtures by HerFixtures.com — W
+ omen's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ FC Juárez vs Toluca
+DTSTART:20270410T010000Z
+DTEND:20270410T030000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666899@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nFC Ju
+ árez vs Toluca\nStatus: Not Started\n\nFixtures by HerFixtures.com — Wo
+ men's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Monterrey vs Tigres UANL
+DTSTART:20270410T020000Z
+DTEND:20270410T040000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666900@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nMonte
+ rrey vs Tigres UANL\nStatus: Not Started\nVenue: Cancha El Barrial\, Santi
+ ago\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Atlante vs Tijuana
+DTSTART:20270410T180000Z
+DTEND:20270410T200000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666901@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAtlan
+ te vs Tijuana\nStatus: Not Started\n\nFixtures by HerFixtures.com — Wome
+ n's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Atlas vs Necaxa
+DTSTART:20270411T030000Z
+DTEND:20270411T050000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666902@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAtlas
+  vs Necaxa\nStatus: Not Started\nVenue: Estadio Jalisco\, Guadalajara\n\nF
+ ixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Atlético de San Luis vs Puebla (time TBC)
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666903@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAtlé
+ tico de San Luis vs Puebla\nStatus: Not Started\nKick-off time not confirm
+ ed yet. Your calendar updates automatically once it is.\nVenue: Estadio Li
+ bertad Financiera\n\nFixtures by HerFixtures.com — Women's Sports on You
+ r Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ América vs Guadalajara (time TBC)
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666904@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nAmér
+ ica vs Guadalajara\nStatus: Not Started\nKick-off time not confirmed yet. 
+ Your calendar updates automatically once it is.\nVenue: Estadio Banorte\, 
+ Mexico City\n\nFixtures by HerFixtures.com — Women's Sports on Your Cale
+ ndar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ León vs Cruz Azul
+DTSTART:20270412T230000Z
+DTEND:20270413T010000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666905@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nLeón
+  vs Cruz Azul\nStatus: Not Started\n\nFixtures by HerFixtures.com — Wome
+ n's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Santos vs Querétaro
+DTSTART:20270413T010600Z
+DTEND:20270413T030600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666906@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nSanto
+ s vs Querétaro\nStatus: Not Started\nVenue: Estadio Corona\n\nFixtures by
+  HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Cruz Azul vs Santos
+DTSTART:20270430T000000Z
+DTEND:20270430T020000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666907@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nCruz 
+ Azul vs Santos\nStatus: Not Started\nVenue: Estadio Centenario\, Cuernavac
+ a\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ FC Juárez vs León
+DTSTART:20270430T010000Z
+DTEND:20270430T030000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666908@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nFC Ju
+ árez vs León\nStatus: Not Started\n\nFixtures by HerFixtures.com — Wom
+ en's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Querétaro vs Necaxa
+DTSTART:20270430T030600Z
+DTEND:20270430T050600Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666909@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nQuer
+ étaro vs Necaxa\nStatus: Not Started\nVenue: Estadio La Corregidora\n\nFi
+ xtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Puebla vs Pumas UNAM
+DTSTART:20270430T214500Z
+DTEND:20270430T234500Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666910@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nPuebl
+ a vs Pumas UNAM\nStatus: Not Started\n\nFixtures by HerFixtures.com — Wo
+ men's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Pachuca vs Atlético de San Luis
+DTSTART:20270430T230000Z
+DTEND:20270501T010000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666911@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nPachu
+ ca vs Atlético de San Luis\nStatus: Not Started\nVenue: Estadio Miguel Hi
+ dalgo\, Pachuca de Soto\n\nFixtures by HerFixtures.com — Women's Sports 
+ on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Toluca vs Monterrey
+DTSTART:20270501T000000Z
+DTEND:20270501T020000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666912@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nToluc
+ a vs Monterrey\nStatus: Not Started\n\nFixtures by HerFixtures.com — Wom
+ en's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Guadalajara vs Atlas (time TBC)
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666913@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nGuada
+ lajara vs Atlas\nStatus: Not Started\nKick-off time not confirmed yet. You
+ r calendar updates automatically once it is.\nVenue: Estadio Akron\, Zapop
+ an\n\nFixtures by HerFixtures.com — Women's Sports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Tigres UANL vs Atlante (time TBC)
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666914@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nTigre
+ s UANL vs Atlante\nStatus: Not Started\nKick-off time not confirmed yet. Y
+ our calendar updates automatically once it is.\nVenue: Estadio Universitar
+ io\, San Nicolas de los Garza\n\nFixtures by HerFixtures.com — Women's S
+ ports on Your Calendar
+URL:https://herfixtures.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Tijuana vs América
+DTSTART:20270501T031000Z
+DTEND:20270501T051000Z
+DTSTAMP:20261226T124557Z
+UID:af-liga-mx-femenil-1666915@herfixtures.com
+DESCRIPTION:Liga MX Femenil 2026/27 (Apertura 2026 + Clausura 2027)\nTijua
+ na vs América\nStatus: Not Started\nVenue: Estadio Caliente\, Tijuana\n\n
+ Fixtures by HerFixtures.com — Women's Sports on Your Calendar
 URL:https://herfixtures.com
 END:VEVENT
 END:VCALENDAR
