@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T21:37:30Z",
+  "updated": "2026-12-27T12:02:28Z",
   "version": 2,
   "rules": {
     "results_days": 3,
@@ -52,36 +52,41 @@
       "name": "A-League Women",
       "short": "A-League",
       "sport": "football",
-      "results": [],
-      "upcoming": [
-        {
-          "kickoff": "2026-12-27T04:15:00Z",
-          "date": "2026-12-27",
-          "tbc": false,
-          "top": {
-            "name": "Melbourne City",
-            "logo": "/assets/crests/football/melbourne-city.png"
-          },
-          "bottom": {
-            "name": "Sydney FC",
-            "logo": "/assets/crests/football/sydney-fc.png"
-          },
-          "winner": null
-        },
+      "results": [
         {
           "kickoff": "2026-12-27T05:50:00Z",
           "date": "2026-12-27",
           "tbc": false,
           "top": {
             "name": "Adelaide United",
-            "logo": "/assets/crests/football/adelaide-united.png"
+            "logo": "/assets/crests/football/adelaide-united.png",
+            "score": 2
           },
           "bottom": {
             "name": "Central Coast Mariners",
-            "logo": "/assets/crests/football/central-coast-mariners.png"
+            "logo": "/assets/crests/football/central-coast-mariners.png",
+            "score": 1
           },
-          "winner": null
+          "winner": "top"
         },
+        {
+          "kickoff": "2026-12-27T04:15:00Z",
+          "date": "2026-12-27",
+          "tbc": false,
+          "top": {
+            "name": "Melbourne City",
+            "logo": "/assets/crests/football/melbourne-city.png",
+            "score": 5
+          },
+          "bottom": {
+            "name": "Sydney FC",
+            "logo": "/assets/crests/football/sydney-fc.png",
+            "score": 0
+          },
+          "winner": "top"
+        }
+      ],
+      "upcoming": [
         {
           "kickoff": "2026-12-28T06:00:00Z",
           "date": "2026-12-28",
@@ -93,20 +98,6 @@
           "bottom": {
             "name": "Canberra United",
             "logo": "/assets/crests/football/canberra-united.svg"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-12-29T05:15:00Z",
-          "date": "2026-12-29",
-          "tbc": false,
-          "top": {
-            "name": "Melbourne Victory",
-            "logo": "/assets/crests/football/melbourne-victory.png"
-          },
-          "bottom": {
-            "name": "Wellington Phoenix",
-            "logo": "/assets/crests/football/wellington-phoenix.png"
           },
           "winner": null
         },
@@ -195,7 +186,7 @@
           "winner": null
         }
       ],
-      "next_date": "2026-12-27"
+      "next_date": "2026-12-28"
     },
     {
       "id": "liga-mx-femenil",
@@ -398,33 +389,40 @@
       "name": "All competitions",
       "sport": "mixed",
       "slug": "all",
-      "postgame": [],
-      "livegame": [],
-      "pregame": [
-        {
-          "league": "A-League",
-          "home": {
-            "name": "Melbourne City",
-            "logo": "/assets/crests/football/melbourne-city.png"
-          },
-          "away": {
-            "name": "Sydney FC",
-            "logo": "/assets/crests/football/sydney-fc.png"
-          },
-          "kickoff": "2026-12-27T04:15:00Z"
-        },
+      "postgame": [
         {
           "league": "A-League",
           "home": {
             "name": "Adelaide United",
-            "logo": "/assets/crests/football/adelaide-united.png"
+            "logo": "/assets/crests/football/adelaide-united.png",
+            "score": 2
           },
           "away": {
             "name": "Central Coast Mariners",
-            "logo": "/assets/crests/football/central-coast-mariners.png"
+            "logo": "/assets/crests/football/central-coast-mariners.png",
+            "score": 1
           },
+          "winner": "home",
           "kickoff": "2026-12-27T05:50:00Z"
         },
+        {
+          "league": "A-League",
+          "home": {
+            "name": "Melbourne City",
+            "logo": "/assets/crests/football/melbourne-city.png",
+            "score": 5
+          },
+          "away": {
+            "name": "Sydney FC",
+            "logo": "/assets/crests/football/sydney-fc.png",
+            "score": 0
+          },
+          "winner": "home",
+          "kickoff": "2026-12-27T04:15:00Z"
+        }
+      ],
+      "livegame": [],
+      "pregame": [
         {
           "league": "NCAA",
           "home": {
@@ -448,6 +446,30 @@
             "logo": "/assets/crests/basketball/ncaa-145.png"
           },
           "kickoff": "2026-12-27T20:00:00Z"
+        },
+        {
+          "league": "A-League",
+          "home": {
+            "name": "Western Sydney Wanderers",
+            "logo": "/assets/crests/football/western-sydney-wanderers.png"
+          },
+          "away": {
+            "name": "Canberra United",
+            "logo": "/assets/crests/football/canberra-united.svg"
+          },
+          "kickoff": "2026-12-28T06:00:00Z"
+        },
+        {
+          "league": "A-League",
+          "home": {
+            "name": "Brisbane Roar",
+            "logo": "/assets/crests/football/brisbane-roar.png"
+          },
+          "away": {
+            "name": "Perth Glory",
+            "logo": "/assets/crests/football/perth-glory.png"
+          },
+          "kickoff": "2026-12-30T05:50:00Z"
         }
       ]
     }
