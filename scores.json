@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:57:34Z",
+  "updated": "2026-12-27T22:01:24Z",
   "version": 2,
   "rules": {
     "results_days": 3,
@@ -220,36 +220,25 @@
       "name": "NCAA Women's Basketball",
       "short": "NCAA",
       "sport": "basketball",
-      "results": [],
-      "upcoming": [
-        {
-          "kickoff": "2026-12-27T20:00:00Z",
-          "date": "2026-12-27",
-          "tbc": false,
-          "top": {
-            "name": "Alcorn State",
-            "logo": "/assets/crests/basketball/ncaa-2016.png"
-          },
-          "bottom": {
-            "name": "#6 LSU",
-            "logo": "/assets/crests/basketball/ncaa-99.png"
-          },
-          "winner": null
-        },
+      "results": [
         {
           "kickoff": "2026-12-27T20:00:00Z",
           "date": "2026-12-27",
           "tbc": false,
           "top": {
             "name": "Mississippi Valley State",
-            "logo": "/assets/crests/basketball/ncaa-2400.png"
+            "logo": "/assets/crests/basketball/ncaa-2400.png",
+            "score": 51
           },
           "bottom": {
             "name": "#21 Ole Miss",
-            "logo": "/assets/crests/basketball/ncaa-145.png"
+            "logo": "/assets/crests/basketball/ncaa-145.png",
+            "score": 94
           },
-          "winner": null
-        },
+          "winner": "bottom"
+        }
+      ],
+      "upcoming": [
         {
           "kickoff": "2026-12-28T19:00:00Z",
           "date": "2026-12-28",
@@ -361,9 +350,37 @@
             "logo": "/assets/crests/basketball/ncaa-356.png"
           },
           "winner": null
+        },
+        {
+          "kickoff": "2026-12-29T20:00:00Z",
+          "date": "2026-12-29",
+          "tbc": false,
+          "top": {
+            "name": "#4 USC",
+            "logo": "/assets/crests/basketball/ncaa-30.png"
+          },
+          "bottom": {
+            "name": "Wisconsin",
+            "logo": "/assets/crests/basketball/ncaa-275.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-29T23:00:00Z",
+          "date": "2026-12-29",
+          "tbc": false,
+          "top": {
+            "name": "Michigan State",
+            "logo": "/assets/crests/basketball/ncaa-127.png"
+          },
+          "bottom": {
+            "name": "#2 Michigan",
+            "logo": "/assets/crests/basketball/ncaa-130.png"
+          },
+          "winner": null
         }
       ],
-      "next_date": "2026-12-27"
+      "next_date": "2026-12-28"
     },
     {
       "id": "ucl-women",
@@ -390,6 +407,21 @@
       "sport": "mixed",
       "slug": "all",
       "postgame": [
+        {
+          "league": "NCAA",
+          "home": {
+            "name": "Mississippi Valley State",
+            "logo": "/assets/crests/basketball/ncaa-2400.png",
+            "score": 51
+          },
+          "away": {
+            "name": "#21 Ole Miss",
+            "logo": "/assets/crests/basketball/ncaa-145.png",
+            "score": 94
+          },
+          "winner": "away",
+          "kickoff": "2026-12-27T20:00:00Z"
+        },
         {
           "league": "A-League",
           "home": {
@@ -424,30 +456,6 @@
       "livegame": [],
       "pregame": [
         {
-          "league": "NCAA",
-          "home": {
-            "name": "Alcorn State",
-            "logo": "/assets/crests/basketball/ncaa-2016.png"
-          },
-          "away": {
-            "name": "#6 LSU",
-            "logo": "/assets/crests/basketball/ncaa-99.png"
-          },
-          "kickoff": "2026-12-27T20:00:00Z"
-        },
-        {
-          "league": "NCAA",
-          "home": {
-            "name": "Mississippi Valley State",
-            "logo": "/assets/crests/basketball/ncaa-2400.png"
-          },
-          "away": {
-            "name": "#21 Ole Miss",
-            "logo": "/assets/crests/basketball/ncaa-145.png"
-          },
-          "kickoff": "2026-12-27T20:00:00Z"
-        },
-        {
           "league": "A-League",
           "home": {
             "name": "Western Sydney Wanderers",
@@ -458,6 +466,30 @@
             "logo": "/assets/crests/football/canberra-united.svg"
           },
           "kickoff": "2026-12-28T06:00:00Z"
+        },
+        {
+          "league": "NCAA",
+          "home": {
+            "name": "Charleston",
+            "logo": "/assets/crests/basketball/ncaa-232.png"
+          },
+          "away": {
+            "name": "#18 Virginia Tech",
+            "logo": "/assets/crests/basketball/ncaa-259.png"
+          },
+          "kickoff": "2026-12-28T19:00:00Z"
+        },
+        {
+          "league": "NCAA",
+          "home": {
+            "name": "Kent State",
+            "logo": "/assets/crests/basketball/ncaa-2309.png"
+          },
+          "away": {
+            "name": "#5 Kentucky",
+            "logo": "/assets/crests/basketball/ncaa-96.png"
+          },
+          "kickoff": "2026-12-28T20:00:00Z"
         },
         {
           "league": "A-League",
