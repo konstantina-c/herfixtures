@@ -1516,7 +1516,8 @@ async function subscribeHer(emailId, leagueId, btn) {
     if (res.ok) {
       // Only "was there a suggestion": the text itself stays in Beehiiv, never in GA4.
       gtag('event', 'email_signup', { suggested: league ? 'yes' : 'no' });
-      btn.textContent = "✓ You're on the list!";
+      // Double opt-in (Beehiiv): nobody is on the list until they confirm by email.
+      btn.textContent = 'Check your inbox to confirm';
       btn.style.background = 'var(--blue)';
       document.getElementById(emailId).value = '';
       document.getElementById(leagueId).value = '';
