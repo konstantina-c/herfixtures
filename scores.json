@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T22:01:24Z",
+  "updated": "2026-12-28T16:06:33Z",
   "version": 2,
   "rules": {
     "results_days": 3,
@@ -54,6 +54,22 @@
       "sport": "football",
       "results": [
         {
+          "kickoff": "2026-12-28T06:00:00Z",
+          "date": "2026-12-28",
+          "tbc": false,
+          "top": {
+            "name": "Western Sydney Wanderers",
+            "logo": "/assets/crests/football/western-sydney-wanderers.png",
+            "score": 1
+          },
+          "bottom": {
+            "name": "Canberra United",
+            "logo": "/assets/crests/football/canberra-united.svg",
+            "score": 2
+          },
+          "winner": "bottom"
+        },
+        {
           "kickoff": "2026-12-27T05:50:00Z",
           "date": "2026-12-27",
           "tbc": false,
@@ -87,20 +103,6 @@
         }
       ],
       "upcoming": [
-        {
-          "kickoff": "2026-12-28T06:00:00Z",
-          "date": "2026-12-28",
-          "tbc": false,
-          "top": {
-            "name": "Western Sydney Wanderers",
-            "logo": "/assets/crests/football/western-sydney-wanderers.png"
-          },
-          "bottom": {
-            "name": "Canberra United",
-            "logo": "/assets/crests/football/canberra-united.svg"
-          },
-          "winner": null
-        },
         {
           "kickoff": "2026-12-30T05:50:00Z",
           "date": "2026-12-30",
@@ -186,7 +188,7 @@
           "winner": null
         }
       ],
-      "next_date": "2026-12-28"
+      "next_date": "2026-12-30"
     },
     {
       "id": "liga-mx-femenil",
@@ -221,6 +223,22 @@
       "short": "NCAA",
       "sport": "basketball",
       "results": [
+        {
+          "kickoff": "2026-12-27T20:00:00Z",
+          "date": "2026-12-27",
+          "tbc": false,
+          "top": {
+            "name": "Alcorn State",
+            "logo": "/assets/crests/basketball/ncaa-2016.png",
+            "score": 37
+          },
+          "bottom": {
+            "name": "#6 LSU",
+            "logo": "/assets/crests/basketball/ncaa-99.png",
+            "score": 125
+          },
+          "winner": "bottom"
+        },
         {
           "kickoff": "2026-12-27T20:00:00Z",
           "date": "2026-12-27",
@@ -408,6 +426,36 @@
       "slug": "all",
       "postgame": [
         {
+          "league": "A-League",
+          "home": {
+            "name": "Western Sydney Wanderers",
+            "logo": "/assets/crests/football/western-sydney-wanderers.png",
+            "score": 1
+          },
+          "away": {
+            "name": "Canberra United",
+            "logo": "/assets/crests/football/canberra-united.svg",
+            "score": 2
+          },
+          "winner": "away",
+          "kickoff": "2026-12-28T06:00:00Z"
+        },
+        {
+          "league": "NCAA",
+          "home": {
+            "name": "Alcorn State",
+            "logo": "/assets/crests/basketball/ncaa-2016.png",
+            "score": 37
+          },
+          "away": {
+            "name": "#6 LSU",
+            "logo": "/assets/crests/basketball/ncaa-99.png",
+            "score": 125
+          },
+          "winner": "away",
+          "kickoff": "2026-12-27T20:00:00Z"
+        },
+        {
           "league": "NCAA",
           "home": {
             "name": "Mississippi Valley State",
@@ -456,18 +504,6 @@
       "livegame": [],
       "pregame": [
         {
-          "league": "A-League",
-          "home": {
-            "name": "Western Sydney Wanderers",
-            "logo": "/assets/crests/football/western-sydney-wanderers.png"
-          },
-          "away": {
-            "name": "Canberra United",
-            "logo": "/assets/crests/football/canberra-united.svg"
-          },
-          "kickoff": "2026-12-28T06:00:00Z"
-        },
-        {
           "league": "NCAA",
           "home": {
             "name": "Charleston",
@@ -502,6 +538,18 @@
             "logo": "/assets/crests/football/perth-glory.png"
           },
           "kickoff": "2026-12-30T05:50:00Z"
+        },
+        {
+          "league": "A-League",
+          "home": {
+            "name": "Central Coast Mariners",
+            "logo": "/assets/crests/football/central-coast-mariners.png"
+          },
+          "away": {
+            "name": "Melbourne City",
+            "logo": "/assets/crests/football/melbourne-city.png"
+          },
+          "kickoff": "2026-12-31T05:50:00Z"
         }
       ]
     }
