@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T01:41:24Z",
+  "updated": "2026-12-29T14:50:28Z",
   "version": 2,
   "rules": {
     "results_days": 3,
@@ -118,7 +118,7 @@
           "winner": null
         },
         {
-          "kickoff": "2026-12-31T05:50:00Z",
+          "kickoff": "2026-12-31T05:15:00Z",
           "date": "2026-12-31",
           "tbc": false,
           "top": {
@@ -223,6 +223,54 @@
       "short": "NCAA",
       "sport": "basketball",
       "results": [
+        {
+          "kickoff": "2026-12-29T01:00:00Z",
+          "date": "2026-12-29",
+          "tbc": false,
+          "top": {
+            "name": "Harvard",
+            "logo": "/assets/crests/basketball/ncaa-108.png",
+            "score": 60
+          },
+          "bottom": {
+            "name": "#3 Texas",
+            "logo": "/assets/crests/basketball/ncaa-251.png",
+            "score": 76
+          },
+          "winner": "bottom"
+        },
+        {
+          "kickoff": "2026-12-29T00:30:00Z",
+          "date": "2026-12-29",
+          "tbc": false,
+          "top": {
+            "name": "Little Rock",
+            "logo": "/assets/crests/basketball/ncaa-2031.png",
+            "score": 46
+          },
+          "bottom": {
+            "name": "#13 Vanderbilt",
+            "logo": "/assets/crests/basketball/ncaa-238.png",
+            "score": 98
+          },
+          "winner": "bottom"
+        },
+        {
+          "kickoff": "2026-12-29T00:00:00Z",
+          "date": "2026-12-29",
+          "tbc": false,
+          "top": {
+            "name": "#7 Notre Dame",
+            "logo": "/assets/crests/basketball/ncaa-87.png",
+            "score": 95
+          },
+          "bottom": {
+            "name": "Pittsburgh",
+            "logo": "/assets/crests/basketball/ncaa-221.png",
+            "score": 78
+          },
+          "winner": "top"
+        },
         {
           "kickoff": "2026-12-28T23:00:00Z",
           "date": "2026-12-28",
@@ -492,47 +540,47 @@
         {
           "league": "NCAA",
           "home": {
-            "name": "Gardner-Webb",
-            "logo": "/assets/crests/basketball/ncaa-2241.png",
-            "score": 38
+            "name": "Harvard",
+            "logo": "/assets/crests/basketball/ncaa-108.png",
+            "score": 60
           },
           "away": {
-            "name": "#1 South Carolina",
-            "logo": "/assets/crests/basketball/ncaa-2579.png",
-            "score": 107
+            "name": "#3 Texas",
+            "logo": "/assets/crests/basketball/ncaa-251.png",
+            "score": 76
           },
           "winner": "away",
-          "kickoff": "2026-12-28T23:00:00Z"
+          "kickoff": "2026-12-29T01:00:00Z"
         },
         {
           "league": "NCAA",
           "home": {
-            "name": "Syracuse",
-            "logo": "/assets/crests/basketball/ncaa-183.png",
-            "score": 55
+            "name": "Little Rock",
+            "logo": "/assets/crests/basketball/ncaa-2031.png",
+            "score": 46
           },
           "away": {
-            "name": "#15 Duke",
-            "logo": "/assets/crests/basketball/ncaa-150.png",
-            "score": 74
+            "name": "#13 Vanderbilt",
+            "logo": "/assets/crests/basketball/ncaa-238.png",
+            "score": 98
           },
           "winner": "away",
-          "kickoff": "2026-12-28T23:00:00Z"
+          "kickoff": "2026-12-29T00:30:00Z"
         },
         {
           "league": "NCAA",
           "home": {
-            "name": "Kent State",
-            "logo": "/assets/crests/basketball/ncaa-2309.png",
-            "score": 42
+            "name": "#7 Notre Dame",
+            "logo": "/assets/crests/basketball/ncaa-87.png",
+            "score": 95
           },
           "away": {
-            "name": "#5 Kentucky",
-            "logo": "/assets/crests/basketball/ncaa-96.png",
-            "score": 81
+            "name": "Pittsburgh",
+            "logo": "/assets/crests/basketball/ncaa-221.png",
+            "score": 78
           },
-          "winner": "away",
-          "kickoff": "2026-12-28T20:00:00Z"
+          "winner": "home",
+          "kickoff": "2026-12-29T00:00:00Z"
         },
         {
           "league": "A-League",
@@ -628,7 +676,7 @@
             "name": "Melbourne City",
             "logo": "/assets/crests/football/melbourne-city.png"
           },
-          "kickoff": "2026-12-31T05:50:00Z"
+          "kickoff": "2026-12-31T05:15:00Z"
         }
       ]
     }
