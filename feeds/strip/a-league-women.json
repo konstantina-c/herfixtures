@@ -98,5 +98,15 @@
    "logo": "https://media.api-sports.io/football/teams/1974.png",
    "name": "Western Sydney Wanderers"
   }
+ },
+ "af-a-league-women-1632152@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/1974.png",
+   "name": "Western Sydney Wanderers"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/1971.png",
+   "name": "Melbourne City"
+  }
  }
 }
