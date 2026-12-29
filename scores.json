@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T14:50:28Z",
+  "updated": "2026-12-29T23:21:22Z",
   "version": 2,
   "rules": {
     "results_days": 3,
@@ -224,6 +224,38 @@
       "sport": "basketball",
       "results": [
         {
+          "kickoff": "2026-12-29T20:00:00Z",
+          "date": "2026-12-29",
+          "tbc": false,
+          "top": {
+            "name": "#4 USC",
+            "logo": "/assets/crests/basketball/ncaa-30.png",
+            "score": 79
+          },
+          "bottom": {
+            "name": "Wisconsin",
+            "logo": "/assets/crests/basketball/ncaa-275.png",
+            "score": 55
+          },
+          "winner": "top"
+        },
+        {
+          "kickoff": "2026-12-29T18:00:00Z",
+          "date": "2026-12-29",
+          "tbc": false,
+          "top": {
+            "name": "#8 Iowa",
+            "logo": "/assets/crests/basketball/ncaa-2294.png",
+            "score": 85
+          },
+          "bottom": {
+            "name": "#19 Illinois",
+            "logo": "/assets/crests/basketball/ncaa-356.png",
+            "score": 61
+          },
+          "winner": "top"
+        },
+        {
           "kickoff": "2026-12-29T01:00:00Z",
           "date": "2026-12-29",
           "tbc": false,
@@ -350,67 +382,9 @@
             "score": 125
           },
           "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-27T20:00:00Z",
-          "date": "2026-12-27",
-          "tbc": false,
-          "top": {
-            "name": "Mississippi Valley State",
-            "logo": "/assets/crests/basketball/ncaa-2400.png",
-            "score": 51
-          },
-          "bottom": {
-            "name": "#21 Ole Miss",
-            "logo": "/assets/crests/basketball/ncaa-145.png",
-            "score": 94
-          },
-          "winner": "bottom"
         }
       ],
       "upcoming": [
-        {
-          "kickoff": "2026-12-29T18:00:00Z",
-          "date": "2026-12-29",
-          "tbc": false,
-          "top": {
-            "name": "#8 Iowa",
-            "logo": "/assets/crests/basketball/ncaa-2294.png"
-          },
-          "bottom": {
-            "name": "#19 Illinois",
-            "logo": "/assets/crests/basketball/ncaa-356.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-12-29T20:00:00Z",
-          "date": "2026-12-29",
-          "tbc": false,
-          "top": {
-            "name": "#4 USC",
-            "logo": "/assets/crests/basketball/ncaa-30.png"
-          },
-          "bottom": {
-            "name": "Wisconsin",
-            "logo": "/assets/crests/basketball/ncaa-275.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-12-29T23:00:00Z",
-          "date": "2026-12-29",
-          "tbc": false,
-          "top": {
-            "name": "Michigan State",
-            "logo": "/assets/crests/basketball/ncaa-127.png"
-          },
-          "bottom": {
-            "name": "#2 Michigan",
-            "logo": "/assets/crests/basketball/ncaa-130.png"
-          },
-          "winner": null
-        },
         {
           "kickoff": "2026-12-29T23:30:00Z",
           "date": "2026-12-29",
@@ -508,6 +482,48 @@
             "logo": "/assets/crests/basketball/ncaa-26.png"
           },
           "winner": null
+        },
+        {
+          "kickoff": "2026-12-31T17:00:00Z",
+          "date": "2026-12-31",
+          "tbc": false,
+          "top": {
+            "name": "#9 Louisville",
+            "logo": "/assets/crests/basketball/ncaa-97.png"
+          },
+          "bottom": {
+            "name": "Boston College",
+            "logo": "/assets/crests/basketball/ncaa-103.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-31T19:00:00Z",
+          "date": "2026-12-31",
+          "tbc": false,
+          "top": {
+            "name": "#3 Texas",
+            "logo": "/assets/crests/basketball/ncaa-251.png"
+          },
+          "bottom": {
+            "name": "Georgia",
+            "logo": "/assets/crests/basketball/ncaa-61.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-31T19:00:00Z",
+          "date": "2026-12-31",
+          "tbc": false,
+          "top": {
+            "name": "#18 Virginia Tech",
+            "logo": "/assets/crests/basketball/ncaa-259.png"
+          },
+          "bottom": {
+            "name": "Pittsburgh",
+            "logo": "/assets/crests/basketball/ncaa-221.png"
+          },
+          "winner": null
         }
       ],
       "next_date": "2026-12-29"
@@ -540,6 +556,36 @@
         {
           "league": "NCAA",
           "home": {
+            "name": "#4 USC",
+            "logo": "/assets/crests/basketball/ncaa-30.png",
+            "score": 79
+          },
+          "away": {
+            "name": "Wisconsin",
+            "logo": "/assets/crests/basketball/ncaa-275.png",
+            "score": 55
+          },
+          "winner": "home",
+          "kickoff": "2026-12-29T20:00:00Z"
+        },
+        {
+          "league": "NCAA",
+          "home": {
+            "name": "#8 Iowa",
+            "logo": "/assets/crests/basketball/ncaa-2294.png",
+            "score": 85
+          },
+          "away": {
+            "name": "#19 Illinois",
+            "logo": "/assets/crests/basketball/ncaa-356.png",
+            "score": 61
+          },
+          "winner": "home",
+          "kickoff": "2026-12-29T18:00:00Z"
+        },
+        {
+          "league": "NCAA",
+          "home": {
             "name": "Harvard",
             "logo": "/assets/crests/basketball/ncaa-108.png",
             "score": 60
@@ -551,36 +597,6 @@
           },
           "winner": "away",
           "kickoff": "2026-12-29T01:00:00Z"
-        },
-        {
-          "league": "NCAA",
-          "home": {
-            "name": "Little Rock",
-            "logo": "/assets/crests/basketball/ncaa-2031.png",
-            "score": 46
-          },
-          "away": {
-            "name": "#13 Vanderbilt",
-            "logo": "/assets/crests/basketball/ncaa-238.png",
-            "score": 98
-          },
-          "winner": "away",
-          "kickoff": "2026-12-29T00:30:00Z"
-        },
-        {
-          "league": "NCAA",
-          "home": {
-            "name": "#7 Notre Dame",
-            "logo": "/assets/crests/basketball/ncaa-87.png",
-            "score": 95
-          },
-          "away": {
-            "name": "Pittsburgh",
-            "logo": "/assets/crests/basketball/ncaa-221.png",
-            "score": 78
-          },
-          "winner": "home",
-          "kickoff": "2026-12-29T00:00:00Z"
         },
         {
           "league": "A-League",
@@ -633,26 +649,26 @@
         {
           "league": "NCAA",
           "home": {
-            "name": "#8 Iowa",
-            "logo": "/assets/crests/basketball/ncaa-2294.png"
+            "name": "Oregon",
+            "logo": "/assets/crests/basketball/ncaa-2483.png"
           },
           "away": {
-            "name": "#19 Illinois",
-            "logo": "/assets/crests/basketball/ncaa-356.png"
+            "name": "#17 Ohio State",
+            "logo": "/assets/crests/basketball/ncaa-194.png"
           },
-          "kickoff": "2026-12-29T18:00:00Z"
+          "kickoff": "2026-12-29T23:30:00Z"
         },
         {
           "league": "NCAA",
           "home": {
-            "name": "#4 USC",
-            "logo": "/assets/crests/basketball/ncaa-30.png"
+            "name": "#16 Washington",
+            "logo": "/assets/crests/basketball/ncaa-264.png"
           },
           "away": {
-            "name": "Wisconsin",
-            "logo": "/assets/crests/basketball/ncaa-275.png"
+            "name": "#25 Nebraska",
+            "logo": "/assets/crests/basketball/ncaa-158.png"
           },
-          "kickoff": "2026-12-29T20:00:00Z"
+          "kickoff": "2026-12-30T01:00:00Z"
         },
         {
           "league": "A-League",
