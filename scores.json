@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T23:21:22Z",
+  "updated": "2026-12-30T13:58:05Z",
   "version": 2,
   "rules": {
     "results_days": 3,
@@ -54,6 +54,22 @@
       "sport": "football",
       "results": [
         {
+          "kickoff": "2026-12-30T05:50:00Z",
+          "date": "2026-12-30",
+          "tbc": false,
+          "top": {
+            "name": "Brisbane Roar",
+            "logo": "/assets/crests/football/brisbane-roar.png",
+            "score": 0
+          },
+          "bottom": {
+            "name": "Perth Glory",
+            "logo": "/assets/crests/football/perth-glory.png",
+            "score": 1
+          },
+          "winner": "bottom"
+        },
+        {
           "kickoff": "2026-12-28T06:00:00Z",
           "date": "2026-12-28",
           "tbc": false,
@@ -68,55 +84,9 @@
             "score": 2
           },
           "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-27T05:50:00Z",
-          "date": "2026-12-27",
-          "tbc": false,
-          "top": {
-            "name": "Adelaide United",
-            "logo": "/assets/crests/football/adelaide-united.png",
-            "score": 2
-          },
-          "bottom": {
-            "name": "Central Coast Mariners",
-            "logo": "/assets/crests/football/central-coast-mariners.png",
-            "score": 1
-          },
-          "winner": "top"
-        },
-        {
-          "kickoff": "2026-12-27T04:15:00Z",
-          "date": "2026-12-27",
-          "tbc": false,
-          "top": {
-            "name": "Melbourne City",
-            "logo": "/assets/crests/football/melbourne-city.png",
-            "score": 5
-          },
-          "bottom": {
-            "name": "Sydney FC",
-            "logo": "/assets/crests/football/sydney-fc.png",
-            "score": 0
-          },
-          "winner": "top"
         }
       ],
       "upcoming": [
-        {
-          "kickoff": "2026-12-30T05:50:00Z",
-          "date": "2026-12-30",
-          "tbc": false,
-          "top": {
-            "name": "Brisbane Roar",
-            "logo": "/assets/crests/football/brisbane-roar.png"
-          },
-          "bottom": {
-            "name": "Perth Glory",
-            "logo": "/assets/crests/football/perth-glory.png"
-          },
-          "winner": null
-        },
         {
           "kickoff": "2026-12-31T05:15:00Z",
           "date": "2026-12-31",
@@ -186,9 +156,23 @@
             "logo": "/assets/crests/football/adelaide-united.png"
           },
           "winner": null
+        },
+        {
+          "kickoff": "2027-01-06T06:30:00Z",
+          "date": "2027-01-06",
+          "tbc": false,
+          "top": {
+            "name": "Melbourne City",
+            "logo": "/assets/crests/football/melbourne-city.png"
+          },
+          "bottom": {
+            "name": "Western Sydney Wanderers",
+            "logo": "/assets/crests/football/western-sydney-wanderers.png"
+          },
+          "winner": null
         }
       ],
-      "next_date": "2026-12-30"
+      "next_date": "2026-12-31"
     },
     {
       "id": "liga-mx-femenil",
@@ -223,6 +207,54 @@
       "short": "NCAA",
       "sport": "basketball",
       "results": [
+        {
+          "kickoff": "2026-12-30T01:00:00Z",
+          "date": "2026-12-30",
+          "tbc": false,
+          "top": {
+            "name": "#16 Washington",
+            "logo": "/assets/crests/basketball/ncaa-264.png",
+            "score": 75
+          },
+          "bottom": {
+            "name": "#25 Nebraska",
+            "logo": "/assets/crests/basketball/ncaa-158.png",
+            "score": 73
+          },
+          "winner": "top"
+        },
+        {
+          "kickoff": "2026-12-29T23:30:00Z",
+          "date": "2026-12-29",
+          "tbc": false,
+          "top": {
+            "name": "Oregon",
+            "logo": "/assets/crests/basketball/ncaa-2483.png",
+            "score": 43
+          },
+          "bottom": {
+            "name": "#17 Ohio State",
+            "logo": "/assets/crests/basketball/ncaa-194.png",
+            "score": 81
+          },
+          "winner": "bottom"
+        },
+        {
+          "kickoff": "2026-12-29T23:00:00Z",
+          "date": "2026-12-29",
+          "tbc": false,
+          "top": {
+            "name": "Michigan State",
+            "logo": "/assets/crests/basketball/ncaa-127.png",
+            "score": 78
+          },
+          "bottom": {
+            "name": "#2 Michigan",
+            "logo": "/assets/crests/basketball/ncaa-130.png",
+            "score": 89
+          },
+          "winner": "bottom"
+        },
         {
           "kickoff": "2026-12-29T20:00:00Z",
           "date": "2026-12-29",
@@ -334,85 +366,9 @@
             "score": 74
           },
           "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-28T20:00:00Z",
-          "date": "2026-12-28",
-          "tbc": false,
-          "top": {
-            "name": "Kent State",
-            "logo": "/assets/crests/basketball/ncaa-2309.png",
-            "score": 42
-          },
-          "bottom": {
-            "name": "#5 Kentucky",
-            "logo": "/assets/crests/basketball/ncaa-96.png",
-            "score": 81
-          },
-          "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-28T19:00:00Z",
-          "date": "2026-12-28",
-          "tbc": false,
-          "top": {
-            "name": "Charleston",
-            "logo": "/assets/crests/basketball/ncaa-232.png",
-            "score": 52
-          },
-          "bottom": {
-            "name": "#18 Virginia Tech",
-            "logo": "/assets/crests/basketball/ncaa-259.png",
-            "score": 88
-          },
-          "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-27T20:00:00Z",
-          "date": "2026-12-27",
-          "tbc": false,
-          "top": {
-            "name": "Alcorn State",
-            "logo": "/assets/crests/basketball/ncaa-2016.png",
-            "score": 37
-          },
-          "bottom": {
-            "name": "#6 LSU",
-            "logo": "/assets/crests/basketball/ncaa-99.png",
-            "score": 125
-          },
-          "winner": "bottom"
         }
       ],
       "upcoming": [
-        {
-          "kickoff": "2026-12-29T23:30:00Z",
-          "date": "2026-12-29",
-          "tbc": false,
-          "top": {
-            "name": "Oregon",
-            "logo": "/assets/crests/basketball/ncaa-2483.png"
-          },
-          "bottom": {
-            "name": "#17 Ohio State",
-            "logo": "/assets/crests/basketball/ncaa-194.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2026-12-30T01:00:00Z",
-          "date": "2026-12-30",
-          "tbc": false,
-          "top": {
-            "name": "#16 Washington",
-            "logo": "/assets/crests/basketball/ncaa-264.png"
-          },
-          "bottom": {
-            "name": "#25 Nebraska",
-            "logo": "/assets/crests/basketball/ncaa-158.png"
-          },
-          "winner": null
-        },
         {
           "kickoff": "2026-12-30T21:00:00Z",
           "date": "2026-12-30",
@@ -524,9 +480,37 @@
             "logo": "/assets/crests/basketball/ncaa-221.png"
           },
           "winner": null
+        },
+        {
+          "kickoff": "2026-12-31T20:00:00Z",
+          "date": "2026-12-31",
+          "tbc": false,
+          "top": {
+            "name": "#5 Kentucky",
+            "logo": "/assets/crests/basketball/ncaa-96.png"
+          },
+          "bottom": {
+            "name": "Florida",
+            "logo": "/assets/crests/basketball/ncaa-57.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2026-12-31T22:00:00Z",
+          "date": "2026-12-31",
+          "tbc": false,
+          "top": {
+            "name": "California",
+            "logo": "/assets/crests/basketball/ncaa-25.png"
+          },
+          "bottom": {
+            "name": "#7 Notre Dame",
+            "logo": "/assets/crests/basketball/ncaa-87.png"
+          },
+          "winner": null
         }
       ],
-      "next_date": "2026-12-29"
+      "next_date": "2026-12-30"
     },
     {
       "id": "ucl-women",
@@ -554,49 +538,64 @@
       "slug": "all",
       "postgame": [
         {
-          "league": "NCAA",
+          "league": "A-League",
           "home": {
-            "name": "#4 USC",
-            "logo": "/assets/crests/basketball/ncaa-30.png",
-            "score": 79
+            "name": "Brisbane Roar",
+            "logo": "/assets/crests/football/brisbane-roar.png",
+            "score": 0
           },
           "away": {
-            "name": "Wisconsin",
-            "logo": "/assets/crests/basketball/ncaa-275.png",
-            "score": 55
-          },
-          "winner": "home",
-          "kickoff": "2026-12-29T20:00:00Z"
-        },
-        {
-          "league": "NCAA",
-          "home": {
-            "name": "#8 Iowa",
-            "logo": "/assets/crests/basketball/ncaa-2294.png",
-            "score": 85
-          },
-          "away": {
-            "name": "#19 Illinois",
-            "logo": "/assets/crests/basketball/ncaa-356.png",
-            "score": 61
-          },
-          "winner": "home",
-          "kickoff": "2026-12-29T18:00:00Z"
-        },
-        {
-          "league": "NCAA",
-          "home": {
-            "name": "Harvard",
-            "logo": "/assets/crests/basketball/ncaa-108.png",
-            "score": 60
-          },
-          "away": {
-            "name": "#3 Texas",
-            "logo": "/assets/crests/basketball/ncaa-251.png",
-            "score": 76
+            "name": "Perth Glory",
+            "logo": "/assets/crests/football/perth-glory.png",
+            "score": 1
           },
           "winner": "away",
-          "kickoff": "2026-12-29T01:00:00Z"
+          "kickoff": "2026-12-30T05:50:00Z"
+        },
+        {
+          "league": "NCAA",
+          "home": {
+            "name": "#16 Washington",
+            "logo": "/assets/crests/basketball/ncaa-264.png",
+            "score": 75
+          },
+          "away": {
+            "name": "#25 Nebraska",
+            "logo": "/assets/crests/basketball/ncaa-158.png",
+            "score": 73
+          },
+          "winner": "home",
+          "kickoff": "2026-12-30T01:00:00Z"
+        },
+        {
+          "league": "NCAA",
+          "home": {
+            "name": "Oregon",
+            "logo": "/assets/crests/basketball/ncaa-2483.png",
+            "score": 43
+          },
+          "away": {
+            "name": "#17 Ohio State",
+            "logo": "/assets/crests/basketball/ncaa-194.png",
+            "score": 81
+          },
+          "winner": "away",
+          "kickoff": "2026-12-29T23:30:00Z"
+        },
+        {
+          "league": "NCAA",
+          "home": {
+            "name": "Michigan State",
+            "logo": "/assets/crests/basketball/ncaa-127.png",
+            "score": 78
+          },
+          "away": {
+            "name": "#2 Michigan",
+            "logo": "/assets/crests/basketball/ncaa-130.png",
+            "score": 89
+          },
+          "winner": "away",
+          "kickoff": "2026-12-29T23:00:00Z"
         },
         {
           "league": "A-League",
@@ -612,36 +611,6 @@
           },
           "winner": "away",
           "kickoff": "2026-12-28T06:00:00Z"
-        },
-        {
-          "league": "A-League",
-          "home": {
-            "name": "Adelaide United",
-            "logo": "/assets/crests/football/adelaide-united.png",
-            "score": 2
-          },
-          "away": {
-            "name": "Central Coast Mariners",
-            "logo": "/assets/crests/football/central-coast-mariners.png",
-            "score": 1
-          },
-          "winner": "home",
-          "kickoff": "2026-12-27T05:50:00Z"
-        },
-        {
-          "league": "A-League",
-          "home": {
-            "name": "Melbourne City",
-            "logo": "/assets/crests/football/melbourne-city.png",
-            "score": 5
-          },
-          "away": {
-            "name": "Sydney FC",
-            "logo": "/assets/crests/football/sydney-fc.png",
-            "score": 0
-          },
-          "winner": "home",
-          "kickoff": "2026-12-27T04:15:00Z"
         }
       ],
       "livegame": [],
@@ -649,38 +618,26 @@
         {
           "league": "NCAA",
           "home": {
-            "name": "Oregon",
-            "logo": "/assets/crests/basketball/ncaa-2483.png"
+            "name": "#12 Minnesota",
+            "logo": "/assets/crests/basketball/ncaa-135.png"
           },
           "away": {
-            "name": "#17 Ohio State",
-            "logo": "/assets/crests/basketball/ncaa-194.png"
+            "name": "#20 Maryland",
+            "logo": "/assets/crests/basketball/ncaa-120.png"
           },
-          "kickoff": "2026-12-29T23:30:00Z"
+          "kickoff": "2026-12-30T21:00:00Z"
         },
         {
           "league": "NCAA",
           "home": {
-            "name": "#16 Washington",
-            "logo": "/assets/crests/basketball/ncaa-264.png"
+            "name": "Kansas",
+            "logo": "/assets/crests/basketball/ncaa-2305.png"
           },
           "away": {
-            "name": "#25 Nebraska",
-            "logo": "/assets/crests/basketball/ncaa-158.png"
+            "name": "#23 West Virginia",
+            "logo": "/assets/crests/basketball/ncaa-277.png"
           },
-          "kickoff": "2026-12-30T01:00:00Z"
-        },
-        {
-          "league": "A-League",
-          "home": {
-            "name": "Brisbane Roar",
-            "logo": "/assets/crests/football/brisbane-roar.png"
-          },
-          "away": {
-            "name": "Perth Glory",
-            "logo": "/assets/crests/football/perth-glory.png"
-          },
-          "kickoff": "2026-12-30T05:50:00Z"
+          "kickoff": "2026-12-31T00:00:00Z"
         },
         {
           "league": "A-League",
@@ -693,6 +650,18 @@
             "logo": "/assets/crests/football/melbourne-city.png"
           },
           "kickoff": "2026-12-31T05:15:00Z"
+        },
+        {
+          "league": "A-League",
+          "home": {
+            "name": "Newcastle Jets",
+            "logo": "/assets/crests/football/newcastle-jets.png"
+          },
+          "away": {
+            "name": "Wellington Phoenix",
+            "logo": "/assets/crests/football/wellington-phoenix.png"
+          },
+          "kickoff": "2027-01-01T06:00:00Z"
         }
       ]
     }
