@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T13:58:05Z",
+  "updated": "2026-12-30T23:28:18Z",
   "version": 2,
   "rules": {
     "results_days": 3,
@@ -208,6 +208,22 @@
       "sport": "basketball",
       "results": [
         {
+          "kickoff": "2026-12-30T21:00:00Z",
+          "date": "2026-12-30",
+          "tbc": false,
+          "top": {
+            "name": "#12 Minnesota",
+            "logo": "/assets/crests/basketball/ncaa-135.png",
+            "score": 81
+          },
+          "bottom": {
+            "name": "#20 Maryland",
+            "logo": "/assets/crests/basketball/ncaa-120.png",
+            "score": 84
+          },
+          "winner": "bottom"
+        },
+        {
           "kickoff": "2026-12-30T01:00:00Z",
           "date": "2026-12-30",
           "tbc": false,
@@ -350,39 +366,9 @@
             "score": 107
           },
           "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-28T23:00:00Z",
-          "date": "2026-12-28",
-          "tbc": false,
-          "top": {
-            "name": "Syracuse",
-            "logo": "/assets/crests/basketball/ncaa-183.png",
-            "score": 55
-          },
-          "bottom": {
-            "name": "#15 Duke",
-            "logo": "/assets/crests/basketball/ncaa-150.png",
-            "score": 74
-          },
-          "winner": "bottom"
         }
       ],
       "upcoming": [
-        {
-          "kickoff": "2026-12-30T21:00:00Z",
-          "date": "2026-12-30",
-          "tbc": false,
-          "top": {
-            "name": "#12 Minnesota",
-            "logo": "/assets/crests/basketball/ncaa-135.png"
-          },
-          "bottom": {
-            "name": "#20 Maryland",
-            "logo": "/assets/crests/basketball/ncaa-120.png"
-          },
-          "winner": null
-        },
         {
           "kickoff": "2026-12-31T00:00:00Z",
           "date": "2026-12-31",
@@ -508,9 +494,23 @@
             "logo": "/assets/crests/basketball/ncaa-87.png"
           },
           "winner": null
+        },
+        {
+          "kickoff": "2026-12-31T22:00:00Z",
+          "date": "2026-12-31",
+          "tbc": false,
+          "top": {
+            "name": "#11 UConn",
+            "logo": "/assets/crests/basketball/ncaa-41.png"
+          },
+          "bottom": {
+            "name": "Xavier",
+            "logo": "/assets/crests/basketball/ncaa-2752.png"
+          },
+          "winner": null
         }
       ],
-      "next_date": "2026-12-30"
+      "next_date": "2026-12-31"
     },
     {
       "id": "ucl-women",
@@ -527,7 +527,78 @@
       "short": "EuroLeague",
       "sport": "basketball",
       "results": [],
-      "upcoming": [],
+      "upcoming": [
+        {
+          "kickoff": "2027-01-06T16:00:00Z",
+          "date": "2027-01-06",
+          "tbc": false,
+          "top": {
+            "name": "Emlak Konut",
+            "logo": ""
+          },
+          "bottom": {
+            "name": "Fenerbahçe",
+            "logo": ""
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2027-01-06T17:00:00Z",
+          "date": "2027-01-06",
+          "tbc": false,
+          "top": {
+            "name": "Crvena Zvezda",
+            "logo": ""
+          },
+          "bottom": {
+            "name": "Basket Landes",
+            "logo": ""
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2027-01-06T18:00:00Z",
+          "date": "2027-01-06",
+          "tbc": false,
+          "top": {
+            "name": "USK Praha",
+            "logo": ""
+          },
+          "bottom": {
+            "name": "Valencia",
+            "logo": ""
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2027-01-06T19:00:00Z",
+          "date": "2027-01-06",
+          "tbc": false,
+          "top": {
+            "name": "Schio",
+            "logo": ""
+          },
+          "bottom": {
+            "name": "Kibirkstis",
+            "logo": ""
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2027-01-06T19:00:00Z",
+          "date": "2027-01-06",
+          "tbc": false,
+          "top": {
+            "name": "Bourges",
+            "logo": ""
+          },
+          "bottom": {
+            "name": "Flammes Carolo",
+            "logo": ""
+          },
+          "winner": null
+        }
+      ],
       "next_date": "2027-01-06"
     }
   ],
@@ -537,6 +608,21 @@
       "sport": "mixed",
       "slug": "all",
       "postgame": [
+        {
+          "league": "NCAA",
+          "home": {
+            "name": "#12 Minnesota",
+            "logo": "/assets/crests/basketball/ncaa-135.png",
+            "score": 81
+          },
+          "away": {
+            "name": "#20 Maryland",
+            "logo": "/assets/crests/basketball/ncaa-120.png",
+            "score": 84
+          },
+          "winner": "away",
+          "kickoff": "2026-12-30T21:00:00Z"
+        },
         {
           "league": "A-League",
           "home": {
@@ -583,21 +669,6 @@
           "kickoff": "2026-12-29T23:30:00Z"
         },
         {
-          "league": "NCAA",
-          "home": {
-            "name": "Michigan State",
-            "logo": "/assets/crests/basketball/ncaa-127.png",
-            "score": 78
-          },
-          "away": {
-            "name": "#2 Michigan",
-            "logo": "/assets/crests/basketball/ncaa-130.png",
-            "score": 89
-          },
-          "winner": "away",
-          "kickoff": "2026-12-29T23:00:00Z"
-        },
-        {
           "league": "A-League",
           "home": {
             "name": "Western Sydney Wanderers",
@@ -618,18 +689,6 @@
         {
           "league": "NCAA",
           "home": {
-            "name": "#12 Minnesota",
-            "logo": "/assets/crests/basketball/ncaa-135.png"
-          },
-          "away": {
-            "name": "#20 Maryland",
-            "logo": "/assets/crests/basketball/ncaa-120.png"
-          },
-          "kickoff": "2026-12-30T21:00:00Z"
-        },
-        {
-          "league": "NCAA",
-          "home": {
             "name": "Kansas",
             "logo": "/assets/crests/basketball/ncaa-2305.png"
           },
@@ -638,6 +697,18 @@
             "logo": "/assets/crests/basketball/ncaa-277.png"
           },
           "kickoff": "2026-12-31T00:00:00Z"
+        },
+        {
+          "league": "NCAA",
+          "home": {
+            "name": "#10 TCU",
+            "logo": "/assets/crests/basketball/ncaa-2628.png"
+          },
+          "away": {
+            "name": "Iowa State",
+            "logo": "/assets/crests/basketball/ncaa-66.png"
+          },
+          "kickoff": "2026-12-31T00:30:00Z"
         },
         {
           "league": "A-League",
