@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T14:47:28Z",
+  "updated": "2027-01-01T23:26:57Z",
   "version": 2,
   "rules": {
     "results_days": 3,
@@ -196,6 +196,38 @@
       "sport": "basketball",
       "results": [
         {
+          "kickoff": "2027-01-01T19:00:00Z",
+          "date": "2027-01-01",
+          "tbc": false,
+          "top": {
+            "name": "#8 Iowa",
+            "logo": "/assets/crests/basketball/ncaa-2294.png",
+            "score": 75
+          },
+          "bottom": {
+            "name": "Michigan State",
+            "logo": "/assets/crests/basketball/ncaa-127.png",
+            "score": 67
+          },
+          "winner": "top"
+        },
+        {
+          "kickoff": "2027-01-01T17:00:00Z",
+          "date": "2027-01-01",
+          "tbc": false,
+          "top": {
+            "name": "#2 Michigan",
+            "logo": "/assets/crests/basketball/ncaa-130.png",
+            "score": 81
+          },
+          "bottom": {
+            "name": "Purdue",
+            "logo": "/assets/crests/basketball/ncaa-2509.png",
+            "score": 53
+          },
+          "winner": "top"
+        },
+        {
           "kickoff": "2027-01-01T02:00:00Z",
           "date": "2027-01-01",
           "tbc": false,
@@ -322,69 +354,9 @@
             "score": 59
           },
           "winner": "top"
-        },
-        {
-          "kickoff": "2026-12-31T19:00:00Z",
-          "date": "2026-12-31",
-          "tbc": false,
-          "top": {
-            "name": "#3 Texas",
-            "logo": "/assets/crests/basketball/ncaa-251.png",
-            "score": 70
-          },
-          "bottom": {
-            "name": "Georgia",
-            "logo": "/assets/crests/basketball/ncaa-61.png",
-            "score": 50
-          },
-          "winner": "top"
-        },
-        {
-          "kickoff": "2026-12-31T19:00:00Z",
-          "date": "2026-12-31",
-          "tbc": false,
-          "top": {
-            "name": "#18 Virginia Tech",
-            "logo": "/assets/crests/basketball/ncaa-259.png",
-            "score": 98
-          },
-          "bottom": {
-            "name": "Pittsburgh",
-            "logo": "/assets/crests/basketball/ncaa-221.png",
-            "score": 70
-          },
-          "winner": "top"
         }
       ],
       "upcoming": [
-        {
-          "kickoff": "2027-01-01T17:00:00Z",
-          "date": "2027-01-01",
-          "tbc": false,
-          "top": {
-            "name": "#2 Michigan",
-            "logo": "/assets/crests/basketball/ncaa-130.png"
-          },
-          "bottom": {
-            "name": "Purdue",
-            "logo": "/assets/crests/basketball/ncaa-2509.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2027-01-01T19:00:00Z",
-          "date": "2027-01-01",
-          "tbc": false,
-          "top": {
-            "name": "#8 Iowa",
-            "logo": "/assets/crests/basketball/ncaa-2294.png"
-          },
-          "bottom": {
-            "name": "Michigan State",
-            "logo": "/assets/crests/basketball/ncaa-127.png"
-          },
-          "winner": null
-        },
         {
           "kickoff": "2027-01-02T18:00:00Z",
           "date": "2027-01-02",
@@ -496,9 +468,37 @@
             "logo": "/assets/crests/basketball/ncaa-26.png"
           },
           "winner": null
+        },
+        {
+          "kickoff": "2027-01-03T17:00:00Z",
+          "date": "2027-01-03",
+          "tbc": false,
+          "top": {
+            "name": "Auburn",
+            "logo": "/assets/crests/basketball/ncaa-2.png"
+          },
+          "bottom": {
+            "name": "#5 Kentucky",
+            "logo": "/assets/crests/basketball/ncaa-96.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2027-01-03T18:00:00Z",
+          "date": "2027-01-03",
+          "tbc": false,
+          "top": {
+            "name": "#13 Vanderbilt",
+            "logo": "/assets/crests/basketball/ncaa-238.png"
+          },
+          "bottom": {
+            "name": "#6 LSU",
+            "logo": "/assets/crests/basketball/ncaa-99.png"
+          },
+          "winner": null
         }
       ],
-      "next_date": "2027-01-01"
+      "next_date": "2027-01-02"
     },
     {
       "id": "ucl-women",
@@ -611,6 +611,36 @@
       "slug": "all",
       "postgame": [
         {
+          "league": "NCAA",
+          "home": {
+            "name": "#8 Iowa",
+            "logo": "/assets/crests/basketball/ncaa-2294.png",
+            "score": 75
+          },
+          "away": {
+            "name": "Michigan State",
+            "logo": "/assets/crests/basketball/ncaa-127.png",
+            "score": 67
+          },
+          "winner": "home",
+          "kickoff": "2027-01-01T19:00:00Z"
+        },
+        {
+          "league": "NCAA",
+          "home": {
+            "name": "#2 Michigan",
+            "logo": "/assets/crests/basketball/ncaa-130.png",
+            "score": 81
+          },
+          "away": {
+            "name": "Purdue",
+            "logo": "/assets/crests/basketball/ncaa-2509.png",
+            "score": 53
+          },
+          "winner": "home",
+          "kickoff": "2027-01-01T17:00:00Z"
+        },
+        {
           "league": "A-League",
           "home": {
             "name": "Newcastle Jets",
@@ -639,36 +669,6 @@
           },
           "winner": "away",
           "kickoff": "2027-01-01T02:00:00Z"
-        },
-        {
-          "league": "NCAA",
-          "home": {
-            "name": "#22 Oklahoma",
-            "logo": "/assets/crests/basketball/ncaa-201.png",
-            "score": 77
-          },
-          "away": {
-            "name": "#21 Ole Miss",
-            "logo": "/assets/crests/basketball/ncaa-145.png",
-            "score": 85
-          },
-          "winner": "away",
-          "kickoff": "2027-01-01T01:00:00Z"
-        },
-        {
-          "league": "NCAA",
-          "home": {
-            "name": "#15 Duke",
-            "logo": "/assets/crests/basketball/ncaa-150.png",
-            "score": 90
-          },
-          "away": {
-            "name": "Virginia",
-            "logo": "/assets/crests/basketball/ncaa-258.png",
-            "score": 88
-          },
-          "winner": "home",
-          "kickoff": "2027-01-01T01:00:00Z"
         },
         {
           "league": "A-League",
@@ -704,30 +704,6 @@
       "livegame": [],
       "pregame": [
         {
-          "league": "NCAA",
-          "home": {
-            "name": "#2 Michigan",
-            "logo": "/assets/crests/basketball/ncaa-130.png"
-          },
-          "away": {
-            "name": "Purdue",
-            "logo": "/assets/crests/basketball/ncaa-2509.png"
-          },
-          "kickoff": "2027-01-01T17:00:00Z"
-        },
-        {
-          "league": "NCAA",
-          "home": {
-            "name": "#8 Iowa",
-            "logo": "/assets/crests/basketball/ncaa-2294.png"
-          },
-          "away": {
-            "name": "Michigan State",
-            "logo": "/assets/crests/basketball/ncaa-127.png"
-          },
-          "kickoff": "2027-01-01T19:00:00Z"
-        },
-        {
           "league": "A-League",
           "home": {
             "name": "Sydney FC",
@@ -750,6 +726,30 @@
             "logo": "/assets/crests/football/melbourne-victory.png"
           },
           "kickoff": "2027-01-02T06:00:00Z"
+        },
+        {
+          "league": "NCAA",
+          "home": {
+            "name": "#24 Arizona State",
+            "logo": "/assets/crests/basketball/ncaa-9.png"
+          },
+          "away": {
+            "name": "UCF",
+            "logo": "/assets/crests/basketball/ncaa-2116.png"
+          },
+          "kickoff": "2027-01-02T18:00:00Z"
+        },
+        {
+          "league": "NCAA",
+          "home": {
+            "name": "#19 Illinois",
+            "logo": "/assets/crests/basketball/ncaa-356.png"
+          },
+          "away": {
+            "name": "Rutgers",
+            "logo": "/assets/crests/basketball/ncaa-164.png"
+          },
+          "kickoff": "2027-01-02T19:00:00Z"
         }
       ]
     }
