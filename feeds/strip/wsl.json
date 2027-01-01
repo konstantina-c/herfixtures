@@ -1,1 +1,12 @@
-{}
+{
+ "espn-wsl-401902833@herfixtures.com": {
+  "away": {
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19975.png",
+   "name": "West Ham"
+  },
+  "home": {
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21053.png",
+   "name": "London City"
+  }
+ }
+}
