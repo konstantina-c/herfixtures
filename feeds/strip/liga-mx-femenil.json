@@ -1,1 +1,22 @@
-{}
+{
+ "af-liga-mx-femenil-1666790@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/14869.png",
+   "name": "FC Juárez"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/14873.png",
+   "name": "Atlas"
+  }
+ },
+ "af-liga-mx-femenil-1666791@herfixtures.com": {
+  "away": {
+   "logo": "https://media.api-sports.io/football/teams/28036.png",
+   "name": "Atlante"
+  },
+  "home": {
+   "logo": "https://media.api-sports.io/football/teams/14874.png",
+   "name": "Atlético de San Luis"
+  }
+ }
+}

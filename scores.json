@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T23:26:57Z",
+  "updated": "2027-01-02T13:24:58Z",
   "version": 2,
   "rules": {
     "results_days": 3,
@@ -35,7 +35,22 @@
       "short": "WSL",
       "sport": "football",
       "results": [],
-      "upcoming": [],
+      "upcoming": [
+        {
+          "kickoff": "2027-01-09T12:45:00Z",
+          "date": "2027-01-09",
+          "tbc": false,
+          "top": {
+            "name": "London City",
+            "logo": "/assets/crests/football/london-city-lionesses.png"
+          },
+          "bottom": {
+            "name": "West Ham",
+            "logo": "/assets/crests/football/west-ham-united.png"
+          },
+          "winner": null
+        }
+      ],
       "next_date": "2027-01-09"
     },
     {
@@ -53,6 +68,54 @@
       "short": "A-League",
       "sport": "football",
       "results": [
+        {
+          "kickoff": "2027-01-02T07:00:00Z",
+          "date": "2027-01-02",
+          "tbc": false,
+          "top": {
+            "name": "Western Sydney Wanderers",
+            "logo": "/assets/crests/football/western-sydney-wanderers.png",
+            "score": 0
+          },
+          "bottom": {
+            "name": "Adelaide United",
+            "logo": "/assets/crests/football/adelaide-united.png",
+            "score": 2
+          },
+          "winner": "bottom"
+        },
+        {
+          "kickoff": "2027-01-02T06:00:00Z",
+          "date": "2027-01-02",
+          "tbc": false,
+          "top": {
+            "name": "Canberra United",
+            "logo": "/assets/crests/football/canberra-united.svg",
+            "score": 2
+          },
+          "bottom": {
+            "name": "Melbourne Victory",
+            "logo": "/assets/crests/football/melbourne-victory.png",
+            "score": 0
+          },
+          "winner": "top"
+        },
+        {
+          "kickoff": "2027-01-02T05:50:00Z",
+          "date": "2027-01-02",
+          "tbc": false,
+          "top": {
+            "name": "Sydney FC",
+            "logo": "/assets/crests/football/sydney-fc.png",
+            "score": 1
+          },
+          "bottom": {
+            "name": "Brisbane Roar",
+            "logo": "/assets/crests/football/brisbane-roar.png",
+            "score": 1
+          },
+          "winner": "draw"
+        },
         {
           "kickoff": "2027-01-01T06:00:00Z",
           "date": "2027-01-01",
@@ -84,67 +147,9 @@
             "score": 1
           },
           "winner": "bottom"
-        },
-        {
-          "kickoff": "2026-12-30T05:50:00Z",
-          "date": "2026-12-30",
-          "tbc": false,
-          "top": {
-            "name": "Brisbane Roar",
-            "logo": "/assets/crests/football/brisbane-roar.png",
-            "score": 0
-          },
-          "bottom": {
-            "name": "Perth Glory",
-            "logo": "/assets/crests/football/perth-glory.png",
-            "score": 1
-          },
-          "winner": "bottom"
         }
       ],
       "upcoming": [
-        {
-          "kickoff": "2027-01-02T05:50:00Z",
-          "date": "2027-01-02",
-          "tbc": false,
-          "top": {
-            "name": "Sydney FC",
-            "logo": "/assets/crests/football/sydney-fc.png"
-          },
-          "bottom": {
-            "name": "Brisbane Roar",
-            "logo": "/assets/crests/football/brisbane-roar.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2027-01-02T06:00:00Z",
-          "date": "2027-01-02",
-          "tbc": false,
-          "top": {
-            "name": "Canberra United",
-            "logo": "/assets/crests/football/canberra-united.svg"
-          },
-          "bottom": {
-            "name": "Melbourne Victory",
-            "logo": "/assets/crests/football/melbourne-victory.png"
-          },
-          "winner": null
-        },
-        {
-          "kickoff": "2027-01-02T07:00:00Z",
-          "date": "2027-01-02",
-          "tbc": false,
-          "top": {
-            "name": "Western Sydney Wanderers",
-            "logo": "/assets/crests/football/western-sydney-wanderers.png"
-          },
-          "bottom": {
-            "name": "Adelaide United",
-            "logo": "/assets/crests/football/adelaide-united.png"
-          },
-          "winner": null
-        },
         {
           "kickoff": "2027-01-06T06:30:00Z",
           "date": "2027-01-06",
@@ -158,9 +163,51 @@
             "logo": "/assets/crests/football/western-sydney-wanderers.png"
           },
           "winner": null
+        },
+        {
+          "kickoff": "2027-01-09T04:00:00Z",
+          "date": "2027-01-09",
+          "tbc": false,
+          "top": {
+            "name": "Wellington Phoenix",
+            "logo": "/assets/crests/football/wellington-phoenix.png"
+          },
+          "bottom": {
+            "name": "Central Coast Mariners",
+            "logo": "/assets/crests/football/central-coast-mariners.png"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2027-01-09T05:50:00Z",
+          "date": "2027-01-09",
+          "tbc": false,
+          "top": {
+            "name": "Adelaide United",
+            "logo": "/assets/crests/football/adelaide-united.png"
+          },
+          "bottom": {
+            "name": "Canberra United",
+            "logo": "/assets/crests/football/canberra-united.svg"
+          },
+          "winner": null
+        },
+        {
+          "kickoff": "2027-01-09T06:00:00Z",
+          "date": "2027-01-09",
+          "tbc": false,
+          "top": {
+            "name": "Melbourne Victory",
+            "logo": "/assets/crests/football/melbourne-victory.png"
+          },
+          "bottom": {
+            "name": "Western Sydney Wanderers",
+            "logo": "/assets/crests/football/western-sydney-wanderers.png"
+          },
+          "winner": null
         }
       ],
-      "next_date": "2027-01-02"
+      "next_date": "2027-01-06"
     },
     {
       "id": "liga-mx-femenil",
@@ -611,6 +658,51 @@
       "slug": "all",
       "postgame": [
         {
+          "league": "A-League",
+          "home": {
+            "name": "Western Sydney Wanderers",
+            "logo": "/assets/crests/football/western-sydney-wanderers.png",
+            "score": 0
+          },
+          "away": {
+            "name": "Adelaide United",
+            "logo": "/assets/crests/football/adelaide-united.png",
+            "score": 2
+          },
+          "winner": "away",
+          "kickoff": "2027-01-02T07:00:00Z"
+        },
+        {
+          "league": "A-League",
+          "home": {
+            "name": "Canberra United",
+            "logo": "/assets/crests/football/canberra-united.svg",
+            "score": 2
+          },
+          "away": {
+            "name": "Melbourne Victory",
+            "logo": "/assets/crests/football/melbourne-victory.png",
+            "score": 0
+          },
+          "winner": "home",
+          "kickoff": "2027-01-02T06:00:00Z"
+        },
+        {
+          "league": "A-League",
+          "home": {
+            "name": "Sydney FC",
+            "logo": "/assets/crests/football/sydney-fc.png",
+            "score": 1
+          },
+          "away": {
+            "name": "Brisbane Roar",
+            "logo": "/assets/crests/football/brisbane-roar.png",
+            "score": 1
+          },
+          "winner": "draw",
+          "kickoff": "2027-01-02T05:50:00Z"
+        },
+        {
           "league": "NCAA",
           "home": {
             "name": "#8 Iowa",
@@ -641,21 +733,6 @@
           "kickoff": "2027-01-01T17:00:00Z"
         },
         {
-          "league": "A-League",
-          "home": {
-            "name": "Newcastle Jets",
-            "logo": "/assets/crests/football/newcastle-jets.png",
-            "score": 1
-          },
-          "away": {
-            "name": "Wellington Phoenix",
-            "logo": "/assets/crests/football/wellington-phoenix.png",
-            "score": 2
-          },
-          "winner": "away",
-          "kickoff": "2027-01-01T06:00:00Z"
-        },
-        {
           "league": "NCAA",
           "home": {
             "name": "Arkansas",
@@ -669,64 +746,10 @@
           },
           "winner": "away",
           "kickoff": "2027-01-01T02:00:00Z"
-        },
-        {
-          "league": "A-League",
-          "home": {
-            "name": "Central Coast Mariners",
-            "logo": "/assets/crests/football/central-coast-mariners.png",
-            "score": 0
-          },
-          "away": {
-            "name": "Melbourne City",
-            "logo": "/assets/crests/football/melbourne-city.png",
-            "score": 1
-          },
-          "winner": "away",
-          "kickoff": "2026-12-31T05:15:00Z"
-        },
-        {
-          "league": "A-League",
-          "home": {
-            "name": "Brisbane Roar",
-            "logo": "/assets/crests/football/brisbane-roar.png",
-            "score": 0
-          },
-          "away": {
-            "name": "Perth Glory",
-            "logo": "/assets/crests/football/perth-glory.png",
-            "score": 1
-          },
-          "winner": "away",
-          "kickoff": "2026-12-30T05:50:00Z"
         }
       ],
       "livegame": [],
       "pregame": [
-        {
-          "league": "A-League",
-          "home": {
-            "name": "Sydney FC",
-            "logo": "/assets/crests/football/sydney-fc.png"
-          },
-          "away": {
-            "name": "Brisbane Roar",
-            "logo": "/assets/crests/football/brisbane-roar.png"
-          },
-          "kickoff": "2027-01-02T05:50:00Z"
-        },
-        {
-          "league": "A-League",
-          "home": {
-            "name": "Canberra United",
-            "logo": "/assets/crests/football/canberra-united.svg"
-          },
-          "away": {
-            "name": "Melbourne Victory",
-            "logo": "/assets/crests/football/melbourne-victory.png"
-          },
-          "kickoff": "2027-01-02T06:00:00Z"
-        },
         {
           "league": "NCAA",
           "home": {
